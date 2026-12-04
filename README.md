@@ -1,14 +1,26 @@
-# CalcLens Showcase
+# CalcLens v3.4 Showcase
 
-CalcLens is a desktop workbench for inspecting crystals, editing molecular structures, preparing calculation inputs and reviewing calculation outputs alongside their source data.
+CalcLens is a native desktop workbench for atomic and crystal modeling, Materials & Solid-State Studio workflows, local calculations & ORCA GOAT preparation, integrated HPC SSH/SFTP, and provenance-linked electronic structure analysis — built on **Tauri v2**, a **Three.js 3D engine**, and a **native Python 3.12 scientific backend**.
 
-> **Closed Beta Notice:** Public CalcLens binary downloads are currently closed. CalcLens now operates as an **invite-only Closed Beta**. Approved participants receive a personal activation code and a short-lived private download link for either the **Standard (Public)** or **Research** build, with offline signed license support after activation. The application development repository remains private.
+> **Closed Beta Notice:** Public CalcLens binary downloads are closed. CalcLens v3.4 operates as an **invite-only Closed Beta** targeting macOS Apple Silicon (Tauri v2). Approved participants receive a personal activation code and a short-lived private download link (with SHA-256) for either the **Standard (Public)** or **Research** edition. After one-time activation, the personal Ed25519 signed license is stored in macOS Keychain for 100% offline operation. Structures, calculation inputs/outputs, projects, SSH credentials, and AI keys are **never sent to the auth server**. Apply directly via the embedded form on the showcase site. The application development repository remains private.
 
-[한국어 쇼케이스](https://a123qsd.github.io/calclens-showcase/) · [English Showcase](https://a123qsd.github.io/calclens-showcase/en.html) · [Closed Beta](https://a123qsd.github.io/calclens-showcase/en.html#closed-beta) · [Features & Guide](https://a123qsd.github.io/calclens-showcase/guide-en.html) · [Platform History](https://a123qsd.github.io/calclens-showcase/history-en.html) · [Licenses & Source Compliance](https://a123qsd.github.io/calclens-showcase/licenses-en.html)
+[한국어 쇼케이스](https://a123qsd.github.io/calclens-showcase/) · [English Showcase](https://a123qsd.github.io/calclens-showcase/en.html) · [Apply for Closed Beta](https://a123qsd.github.io/calclens-showcase/en.html#closed-beta) · [Features & Guide](https://a123qsd.github.io/calclens-showcase/guide-en.html) · [Platform History](https://a123qsd.github.io/calclens-showcase/history-en.html) · [Licenses & LGPL Compliance](https://a123qsd.github.io/calclens-showcase/licenses-en.html)
 
 ---
 
-## Showcase Highlights & Feature Scope
+## CalcLens v3.4 Highlights & Verification
+
+- **3D Structure Viewer & Volumetric Rendering:** Interactive Three.js 3D viewport, FCHK/Cube isosurfaces, molecular orbitals, 2D slice planes, Publication Studio, and Path Tracer.
+- **Materials & Solid-State Studio:** Crystals & simulated XRD, Miller slab/surface builder, adsorption & point defects, Band/DOS, Bader charges & work function, phonons, elasticity, and phase diagrams.
+- **Local Calculations & ORCA GOAT:** RDKit UFF/MMFF94s and GFN2-xTB local CPU calculations, ORCA 6.1.1+ & GOAT conformer workflows, and Gaussian 16 input/checkpoint preparation.
+- **Integrated HPC SSH Terminal & SFTP:** Single persistent SSH terminal surviving tab switches, remote SFTP file browser, explicit connection lobby, and job monitoring.
+- **Advanced Electronic Structure Analysis:** ELF, NCI, QTAIM, NTO, EDA, Structure Diff, and Gaussian/ORCA/VASP output parsers preserving exact source-line links.
+- **Scientific Integrity & Offline-First Architecture:** Immutable original structure files (`AtomicDocument` SHA-256), no silent option substitution, cross-method energy comparison guards, and 100% offline operation after activation.
+- **Current Automated Verification:** Local E2E Ed25519 license & auth-outage offline tests passing, 192 project compatibility tests, 136 desktop UI tests, and 9 Tauri Rust tests.
+
+---
+
+## Historical Baselines & Verification Records
 
 ### macOS 1.3.0 Baseline (Apple Silicon · macOS 15+)
 - **Resizable console & persistent sessions:** Drag the 7 px divider or use Maximize/Restore/Hide while retaining the existing console, structure camera and SSH session.

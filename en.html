@@ -1,39 +1,426 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f8f8f3"><meta name="description" content="Edit crystal and molecular structures, prepare calculation inputs and inspect the results. CalcLens showcase, supported workflows, actual app screenshots and invite-only Closed Beta access."><link rel="icon" href="data:,">
-<title>CalcLens · Structure and calculation in one workspace</title><link rel="stylesheet" href="site.css?v=1.3.1">
-<link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="en.html">
-<script src="site.js?v=1.3.1" defer></script>
-</head><body class="landing">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b12">
+<meta name="description" content="CalcLens v3.4 Closed Beta — From atomic geometry to HPC workflows and electronic structure analysis in one native workbench. Tauri v2, Three.js 3D engine, offline-first scientific integrity.">
+<link rel="icon" href="data:,">
+<title>CalcLens v3.4 · One Native Workbench for Atomic Modeling, HPC &amp; Electronic Structure</title>
+<link rel="stylesheet" href="site.css?v=3.4.0">
+<link rel="alternate" hreflang="ko" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<script src="site.js?v=3.4.0" defer></script>
+</head>
+<body class="landing">
 <a class="skip" href="#content">Skip to content</a>
-<header class="mast"><div class="shell mast-inner">
-<a href="en.html" class="brand" aria-label="CalcLens"><svg class="brand-line" viewBox="0 0 58 27" fill="none" aria-hidden="true"><path d="M2 24 22 8c4-3 6-3 9 1l5 6c2 3 5 3 8 1l3-2c3-2 5 0 9 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>CalcLens</span></a>
-<nav class="nav" aria-label="Main navigation"><a href="en.html#product">Product</a><a href="en.html#workflows">Workflow</a><a href="en.html#closed-beta">Closed Beta</a><a href="guide-en.html">Docs</a></nav>
-<nav class="locale" aria-label="Language"><a href="index.html" lang="ko" hreflang="ko">한국어</a><a href="en.html" lang="en" hreflang="en" class="chosen" aria-current="page">EN</a></nav>
-</div></header>
+
+<header class="mast">
+  <div class="shell mast-inner">
+    <a href="en.html" class="brand" aria-label="CalcLens Home">
+      <svg class="brand-mark-svg" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="8" fill="rgba(16,185,129,0.12)" stroke="rgba(52,211,153,0.45)" stroke-width="1.5"/>
+        <path d="M5 23 13.5 12c1.8-2.2 3.2-2.2 4.8 0.4l2.4 3.4c1.1 1.6 2.6 1.6 4.1 0.3L27 14" stroke="url(#cl-grad-en)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="15.8" cy="11.2" r="2" fill="#34d399"/>
+        <defs><linearGradient id="cl-grad-en" x1="5" y1="23" x2="27" y2="12" gradientUnits="userSpaceOnUse"><stop stop-color="#10b981"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+      </svg>
+      <span>CalcLens</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="en.html#features">Features</a>
+      <a href="guide-en.html">Guide</a>
+      <a href="history-en.html">History</a>
+      <a href="licenses-en.html">Licenses</a>
+    </nav>
+    <div class="mast-actions">
+      <nav class="locale" aria-label="Language">
+        <a href="index.html" lang="ko" hreflang="ko">한국어</a>
+        <a href="en.html" lang="en" hreflang="en" class="chosen" aria-current="page">EN</a>
+      </nav>
+      <a class="nav-cta" href="en.html#closed-beta">Request Beta</a>
+    </div>
+  </div>
+</header>
+
 <main id="content">
-<section class="hero shell" id="product">
- <div class="hero-intro"><div><p class="eyebrow">Crystals · Molecules · Calculation results</p><h1>Structure and calculation.<br>One workspace.</h1></div>
- <div class="hero-copy"><p>Edit crystal and molecular structures and prepare calculation inputs. When the calculation is done, inspect the results and their source data in the same workspace.</p><div class="buttonrow"><a class="button" href="#closed-beta">Request Closed Beta <span aria-hidden="true">→</span></a><a class="button secondary" href="guide-en.html">Explore Features <span aria-hidden="true">↗</span></a></div><p class="hero-meta">Invite-only Closed Beta · macOS (Apple Silicon) · Windows (x64, 0.17.1 baseline)</p></div></div>
- <figure class="product-shot"><a class="screen-link" href="assets/calclens-macos-1.3.0-en.png" aria-label="View at full size"><img width="2880" height="1660" src="assets/calclens-macos-1.3.0-en.png" alt="The actual CalcLens macOS 1.3.0 Cocoa window in the English light theme, showing the graphene example fitted to its complete cell, one file-location selector and the disconnected remote terminal." fetchpriority="high"></a><figcaption><span>macOS 1.3.0 · English light theme · Whole-cell fit · Native Cocoa window</span><a href="assets/calclens-macos-1.3.0-en.png">View at full size <span aria-hidden="true">↗</span></a></figcaption></figure>
-</section>
-<div class="shell">
-<section class="section workflow-section" id="workflows"><div class="section-head"><div><p class="eyebrow">The workflow</p><h2>Open a structure.<br>Carry the work forward.</h2></div><p class="section-intro">Prepare inputs from the structure you are editing. After the calculation, check which geometry and conditions produced each result.</p></div><div class="flow-grid"><article class="flow"><span class="step">01</span><h3>Edit the structure</h3><p>Open CIFs and molecules. Select, move or add atoms; inspect distances, angles and neighboring cells, and undo your edits.</p><a class="text-link" href="guide-en.html#features">Editing and structure review <span aria-hidden="true">↗</span></a></article>
-<article class="flow"><span class="step">02</span><h3>Prepare the calculation</h3><p>Review methods with Auto recommend and preflight checks. Prepare inputs, job folders and run examples for Gaussian and other calculation programs.</p><a class="text-link" href="guide-en.html#gaussian-advanced">Inputs and server jobs <span aria-hidden="true">↗</span></a></article>
-<article class="flow"><span class="step">03</span><h3>Inspect the results</h3><p>Review optimized geometries, energies, vibration modes and electronic surfaces. Follow result rows to the source and save the structure with its conditions.</p><a class="text-link" href="guide-en.html#gaussian-advanced">Results and source data <span aria-hidden="true">↗</span></a></article></div></section>
-<section class="section scope-section" id="scope"><div class="section-head"><div><p class="eyebrow">Examples and scope</p><h2>Inspect the structure.<br>Keep the evidence in view.</h2></div></div><div class="scope-grid"><div class="examples"><article class="example"><p class="eyebrow">01 / Crystal structure</p><h3>Layer spacing in graphite</h3><p>In the expanded graphite cell from COD 9011577, the shortest periodic distance is 1.42258 Å and the gap between nuclear planes is 3.3555 Å. Inspect neighboring-cell images and shifts alongside the measurement.</p><a class="text-link" href="https://doi.org/10.1038/258136a0">Original diffraction study <span aria-hidden="true">↗</span></a></article>
-<article class="example"><p class="eyebrow">02 / Calculation output</p><h3>Trace a Gaussian frame</h3><p>In the public cclib divinylbenzene output, optimizer step 3 points to the energy on source line 1857. Prepare a follow-up input from that geometry.</p><a class="text-link" href="https://github.com/cclib/cclib/blob/0c6e08e0a0d04b308201666793030ef3b77b2973/data/Gaussian/basicGaussian16/dvb_gopt.out">Public example output <span aria-hidden="true">↗</span></a></article></div><aside class="support-scope"><h3>Supported scope</h3><dl><div><dt>Structure files</dt><dd>13 formats including CIF, XYZ and MOL/SDF. Export support varies by format.</dd></div><div><dt>Local calculations</dt><dd>CPU calculations for finite small molecules. Extract selected atoms as a finite cluster from a periodic structure.</dd></div><div><dt>External calculations</dt><dd>Prepare inputs for Gaussian, ORCA, Q-Chem, NWChem DFT, Psi4 and xTB. The execution programs require separate installation.</dd></div></dl><p class="fine">Local periodic DFT and GPU DFT are outside the supported scope. Compare energies within their categories and compatible conditions; optimizer convergence does not establish a global minimum.</p><a class="text-link" href="guide-en.html#geometry-formats">Check file formats and calculation limits <span aria-hidden="true">↗</span></a></aside></div></section>
-</div>
-<section class="download-section" id="closed-beta"><span id="downloads" class="anchor-alias" aria-hidden="true"></span><div class="shell"><div class="section-head"><div><p class="eyebrow">Invite-only Closed Beta</p><h2>Public binaries are closed.<br>Join the Closed Beta.</h2></div><p class="section-intro">Public CalcLens binary downloads are currently closed. CalcLens now operates as an invite-only Closed Beta: approved users receive a personal activation code and a short-lived private download link for either the Standard (Public) or Research build, with offline signed license support after activation.</p></div>
-<div class="beta-callout"><div class="beta-callout-copy"><p class="eyebrow" style="margin-bottom:8px;"><span class="beta-badge">Invite-Only</span></p><h3>Request Closed Beta access</h3><p>Share your affiliation, operating system (macOS Apple Silicon / Windows x64), build preference (Standard / Research) and primary workflow. Approved requests receive a personal activation code and private download instructions. (This button is ready to point directly to the deployed Cloud Run application portal.)</p></div><div class="buttonrow"><!-- TODO: Replace href with deployed Cloud Run Closed Beta portal URL --><a class="button" data-closed-beta-portal="" href="https://github.com/a123qsd/calclens-showcase/issues/new?title=%5BClosed+Beta%5D+Access+Request&amp;body=Affiliation+%2F+research+area%3A+%0AOperating+system+%28macOS+Apple+Silicon+%2F+Windows+x64%29%3A+%0ABuild+track+%28Standard+%2F+Research%29%3A+%0APrimary+workflow%3A+">Request Beta Access <span aria-hidden="true">↗</span></a><a class="button secondary" href="guide-en.html">Explore features first <span aria-hidden="true">↗</span></a></div></div>
-<div class="platforms"><article class="platform"><div class="platform-title"><h3>macOS</h3><span class="version">1.3.0 baseline</span></div><p class="system">Apple Silicon · macOS 15 or later</p><p>Validated baseline featuring the updated console, file-location selector, Gaussian result summaries and local calculation engines. Closed Beta distinguishes Standard (Public) and Research builds.</p><dl class="engine-list"><dt>Default local engines</dt><dd>RDKit UFF / MMFF94s, GFN2-xTB, PySCF DFT</dd></dl><div class="text-links"><a href="guide-en.html#workspace-1-3-0">1.3.0 workspace guide</a><a href="guide-en.html#viewport-1-2-3">1.2.3 viewport verification</a><a href="history-en.html#history-macos">macOS history</a></div></article>
-<article class="platform"><div class="platform-title"><h3>Windows</h3><span class="version">0.17.1 baseline</span></div><p class="system">Windows 10 / 11 · x64</p><p>Historical baseline covering structure editing, 13-format interchange and Gaussian input/result workflows. Verified locally on Windows 11 (2,555 source passes; 946 compiled-module passes).</p><dl class="engine-list"><dt>Default local engines</dt><dd>RDKit UFF / MMFF94s</dd></dl><p class="platform-note">Editing, interchange and Gaussian workflows use the 0.17.1 baseline. Local PySCF and GFN2-xTB are not included in the default Windows environment.</p><div class="text-links"><a href="history-en.html#history-windows">Windows history</a><a href="history-en.html#download-notes">Windows validation scope</a></div></article></div>
-<div class="download-notes"><p>Gaussian requires a separate license and execution environment. Saving an input or job folder does not start a calculation. Live laboratory Gaussian and SSH calculations need separate validation.</p><p>Even after public binary downloads closed, all historical CalcLens license texts, third-party notices and LGPL corresponding source archives remain preserved.</p><div class="text-links"><a href="licenses-en.html">Licenses and third-party source materials</a><a href="history-en.html#download-notes">Historical validation records</a></div></div>
-</div></section>
-<div class="shell"><section class="section latest-section" id="history"><div><p class="eyebrow">Latest update</p><h2>macOS 1.3.0</h2></div><div class="latest-copy"><p>This update revises console sizing, connection states, file locations and access to Gaussian results. The Windows baseline remains at 0.17.1.</p><ul><li>Drag the 7 px divider to resize the console, or maximize, restore and hide it. The structure camera and SSH session stay in place.</li><li>The connection lobby distinguishes server selection, login checks and an active shell. Tab leaves the remote terminal normally while disconnected.</li><li>One location selector switches between the current project, a local folder and server files. Examples use a compact menu; short panels scroll.</li><li>The scene header shows Fit atoms, Fit cell and the current fitting target. Actions wrap in narrow panes; long status text has ellipsis and tooltips.</li><li>Open Gaussian results or use Command+Shift+G. Inspect the selected job step's reported summary and expand its source excerpt.</li></ul><div class="text-links"><a href="guide-en.html#workspace-1-3-0">Workspace guide</a><a href="history-en.html">All updates <span aria-hidden="true">↗</span></a></div></div></section>
-<section class="section resource-section" id="docs"><h2>Take a closer look</h2><div class="resource-grid"><a class="resource" href="guide-en.html"><h3>Features and guide<span aria-hidden="true">↗</span></h3><p>Structure formats, input preparation, result review and current and earlier app screenshots.</p></a><a class="resource" href="history-en.html"><h3>Platform history<span aria-hidden="true">↗</span></h3><p>Complete macOS and Windows release records, with earlier validation materials.</p></a><a class="resource" href="licenses-en.html"><h3>Licenses and distribution<span aria-hidden="true">↗</span></h3><p>Terms for use and sharing, component notices and Qt source materials.</p></a></div></section></div>
+  <section class="hero shell" id="product">
+    <div class="hero-header">
+      <div class="hero-badge"><span class="status-dot" aria-hidden="true"></span>CalcLens v3.4 · Closed Beta</div>
+      <h1>From Atomic Geometry to HPC &amp; Electronic Structure — One Native Workbench.</h1>
+      <p class="hero-sub">Built on a Tauri v2 native shell, Three.js 3D visualization engine, and a native Python 3.12 scientific backend. Engineered for offline-first scientific integrity, immutable source files, and zero data telemetry.</p>
+      <div class="buttonrow hero-actions">
+        <a class="button" href="#closed-beta">Request Closed Beta <span aria-hidden="true">→</span></a>
+        <a class="button secondary" href="guide-en.html">Explore Features &amp; Screens <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="metric-strip" aria-label="Key verified specifications">
+        <span class="metric-pill"><strong>13+</strong> Structure Formats</span>
+        <span class="metric-pill"><strong>Offline-First</strong> Execution</span>
+        <span class="metric-pill"><strong>Ed25519</strong> Signed License</span>
+        <span class="metric-pill"><strong>macOS Apple Silicon</strong> (Tauri v2)</span>
+      </div>
+    </div>
+
+    <figure>
+      <div class="window-frame">
+        <div class="window-chrome">
+          <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="window-title">CalcLens — Verified Capture (macOS 1.3.0 Native Cocoa Baseline · English)</span>
+        </div>
+        <a class="window-body" href="assets/calclens-macos-1.3.0-en.png" aria-label="View macOS 1.3.0 native capture at full size">
+          <img width="2880" height="1660" src="assets/calclens-macos-1.3.0-en.png" alt="Actual CalcLens macOS 1.3.0 Cocoa window in English showing the graphene example fitted to its complete cell, unified file-location selector, and remote terminal lobby." fetchpriority="high">
+        </a>
+      </div>
+      <figcaption class="shot-caption">
+        <span>Real capture · macOS 1.3.0 native Cocoa window (graphene example · whole-cell fit · unified file selector &amp; remote terminal)</span>
+        <a href="assets/calclens-macos-1.3.0-en.png">View at full size <span aria-hidden="true">↗</span></a>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="section" id="features">
+    <div class="shell">
+      <div class="section-header split">
+        <div>
+          <p class="eyebrow">CalcLens v3.4 Capabilities</p>
+          <h2>Six Core Scientific Workflows<br>Unified in One Window.</h2>
+        </div>
+        <p class="section-desc">Move seamlessly from atomic structure editing and surface construction to local engines, remote HPC clusters, and provenance-linked electronic structure analysis — without juggling disconnected scripts.</p>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="M3 7l9 5 9-5"/><path d="M12 22V12"/></svg>
+          </div>
+          <span class="bento-tag">01 · 3D Engine</span>
+          <h3>3D Structure Viewer &amp; Volumetric Rendering</h3>
+          <p>Inspect and edit crystals and molecules in an interactive Three.js 3D viewport. Render FCHK and Cube isosurfaces, molecular orbitals, 2D slice planes, and publication-grade figures with Publication Studio and Path Tracer.</p>
+          <div class="bento-chips"><span>Three.js 3D</span><span>FCHK / Cube</span><span>2D Slice</span><span>Path Tracer</span></div>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+          </div>
+          <span class="bento-tag">02 · Solid-State</span>
+          <h3>Materials &amp; Solid-State Studio</h3>
+          <p>Analyze crystals and simulated XRD, cleave Miller slabs and surfaces, and build adsorption or point-defect models. Explore Band/DOS, Bader charges, work function, phonons, elasticity, and phase diagrams together.</p>
+          <div class="bento-chips"><span>XRD / Miller Slab</span><span>Band / DOS</span><span>Bader · Φ</span><span>Phonon / Phase</span></div>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+          </div>
+          <span class="bento-tag">03 · Compute</span>
+          <h3>Local Calculations &amp; ORCA GOAT</h3>
+          <p>Run local CPU calculations with RDKit UFF/MMFF94s and GFN2-xTB. Prepare structured workflows for ORCA 6.1.1+ and GOAT conformer exploration alongside Gaussian 16 inputs and checkpoint postprocessing.</p>
+          <div class="bento-chips"><span>RDKit / GFN2-xTB</span><span>ORCA 6.1.1+</span><span>GOAT</span><span>Gaussian 16</span></div>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+          </div>
+          <span class="bento-tag">04 · Remote HPC</span>
+          <h3>Integrated HPC SSH Terminal &amp; SFTP</h3>
+          <p>Stay connected through a single persistent SSH terminal that survives tab switches, paired with a remote SFTP file browser, explicit connection lobby, and job monitoring for laboratory clusters.</p>
+          <div class="bento-chips"><span>Persistent SSH</span><span>SFTP Browser</span><span>Job Monitor</span><span>Explicit Connect</span></div>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+          </div>
+          <span class="bento-tag">05 · Bonding &amp; Parsing</span>
+          <h3>Advanced Electronic Structure Analysis</h3>
+          <p>Inspect ELF, NCI, QTAIM, NTO, EDA, and Structure Diff. Built-in Gaussian, ORCA, and VASP output parsers preserve exact source-line provenance so every energy and convergence check traces directly to the raw log.</p>
+          <div class="bento-chips"><span>ELF · NCI · QTAIM</span><span>NTO · EDA</span><span>Structure Diff</span><span>Source-Line Links</span></div>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <span class="bento-tag">06 · Scientific Rigor</span>
+          <h3>Scientific Integrity &amp; Offline-First Design</h3>
+          <p>Original structure files are never overwritten (<code>AtomicDocument</code> SHA-256 provenance), unsupported options are never silently substituted, incompatible method energies are never mixed, and the app runs fully offline after activation.</p>
+          <div class="bento-chips"><span>Immutable Source</span><span>No Silent Fallback</span><span>Method Guard</span><span>100% Offline</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="workflows">
+    <div class="shell">
+      <div class="section-header split">
+        <div>
+          <p class="eyebrow">Verified App Captures</p>
+          <h2>Unedited Real Captures.<br>Evidence Kept in View.</h2>
+        </div>
+        <p class="section-desc">Every screenshot below is an unedited capture from verified CalcLens macOS releases, clearly labeled with its capture version and example dataset.</p>
+      </div>
+
+      <div class="highlight-grid">
+        <article class="highlight-card">
+          <div class="window-frame compact">
+            <div class="window-chrome">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="window-title">Gaussian Results · macOS 1.3.0</span>
+            </div>
+            <a class="window-body" href="assets/calclens-gaussian-results-1.3.0.png">
+              <img src="assets/calclens-gaussian-results-1.3.0.png" width="2440" height="1560" alt="CalcLens macOS 1.3.0 dark theme showing a Gaussian result summary alongside numbered source excerpts" loading="lazy">
+            </a>
+          </div>
+          <div class="highlight-meta">
+            <span class="version-pill">macOS 1.3.0</span>
+            <span class="form-hint">Native Cocoa capture</span>
+          </div>
+          <h3>Gaussian Results &amp; Source Excerpts</h3>
+          <p>Inspect reported energies, convergence metrics, and frequencies for each calculation step alongside expandable numbered source excerpts.</p>
+          <a class="card-link" href="guide-en.html#workspace-1-3-0">Explore workspace guide <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="highlight-card">
+          <div class="window-frame compact">
+            <div class="window-chrome">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="window-title">Orbital Analysis · Mac 0.17.0</span>
+            </div>
+            <a class="window-body" href="assets/gaussian-orbitals-0.17.0.png">
+              <img src="assets/gaussian-orbitals-0.17.0.png" width="2400" height="1040" alt="HOMO/LUMO orbital energies and source lines from a public cclib Gaussian example in Mac 0.17.0" loading="lazy">
+            </a>
+          </div>
+          <div class="highlight-meta">
+            <span class="version-pill">Mac 0.17.0</span>
+            <span class="form-hint">Public cclib example</span>
+          </div>
+          <h3>HOMO/LUMO Orbitals &amp; Density Review</h3>
+          <p>Trace orbital energies directly to log and FCHK source lines and continue smoothly into Cube isosurface preparation and rendering.</p>
+          <a class="card-link" href="guide-en.html#gaussian-advanced">Gaussian analysis guide <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="highlight-card">
+          <div class="window-frame compact">
+            <div class="window-chrome">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="window-title">External Inputs · Mac 0.16.0</span>
+            </div>
+            <a class="window-body" href="assets/interchange-0.16.0.png">
+              <img src="assets/interchange-0.16.0.png" width="850" height="760" alt="Preparing external calculation inputs and run commands for ORCA, Q-Chem, NWChem DFT, Psi4 and xTB in Mac 0.16.0" loading="lazy">
+            </a>
+          </div>
+          <div class="highlight-meta">
+            <span class="version-pill">Mac 0.16.0</span>
+            <span class="form-hint">Multi-engine interchange</span>
+          </div>
+          <h3>ORCA, Q-Chem, Psi4 &amp; xTB Input Bundles</h3>
+          <p>Export clean finite-molecule inputs, launch scripts, settings records, and optional Slurm/PBS templates into dedicated job folders.</p>
+          <a class="card-link" href="guide-en.html#external-inputs">Formats &amp; input guide <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="verification">
+    <div class="shell">
+      <div class="section-header split">
+        <div>
+          <p class="eyebrow">Verification &amp; Scientific Honesty</p>
+          <h2>Backed by Automated Tests<br>and Clear Scientific Scope.</h2>
+        </div>
+        <p class="section-desc">Instead of inflated benchmarks, we publish concrete automated test coverage, offline license resilience checks, and preserved validation records from earlier releases.</p>
+      </div>
+
+      <div class="trust-stats">
+        <div class="trust-stat">
+          <div class="trust-value accent">E2E Pass</div>
+          <div class="trust-label">Ed25519 License &amp; Outage Tests</div>
+          <div class="trust-sub">Local end-to-end cryptographic license verification and offline continuity during auth-server outages</div>
+        </div>
+        <div class="trust-stat">
+          <div class="trust-value">192</div>
+          <div class="trust-label">Project Compatibility Tests</div>
+          <div class="trust-sub">Regression coverage for geometry, metadata, and project save/reopen integrity</div>
+        </div>
+        <div class="trust-stat">
+          <div class="trust-value">136</div>
+          <div class="trust-label">Desktop UI Tests</div>
+          <div class="trust-sub">Automated verification across workbench interactions, file selectors, and analysis panels</div>
+        </div>
+        <div class="trust-stat">
+          <div class="trust-value">9</div>
+          <div class="trust-label">Tauri Rust Tests</div>
+          <div class="trust-sub">Native shell bridge, Keychain credential storage, and process boundary checks</div>
+        </div>
+      </div>
+
+      <div class="scope-banner">
+        <p><strong>Scientific scope notice:</strong> External engines such as Gaussian and ORCA require separate licenses and installations. Saving an input or job folder never starts or submits a calculation automatically. Energies from distinct method families (force field, xTB, DFT) are never mixed in rankings, and optimizer convergence does not establish a global minimum.</p>
+        <div class="text-links">
+          <a href="history-en.html">macOS &amp; Windows validation history ↗</a>
+          <a href="licenses-en.html">Licenses &amp; LGPL sources ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="beta-section" id="closed-beta">
+    <span id="downloads" class="anchor-alias" aria-hidden="true"></span>
+    <div class="shell">
+      <div class="section-header split">
+        <div>
+          <p class="eyebrow">Invite-Only Closed Beta</p>
+          <h2>Apply for CalcLens v3.4<br>Closed Beta Access.</h2>
+        </div>
+        <p class="section-desc">Public binary downloads are now closed. Approved Closed Beta participants receive a personal activation code and a short-lived private download link with SHA-256 verification.</p>
+      </div>
+
+      <div class="beta-grid">
+        <div class="beta-card">
+          <h3>Edition Comparison &amp; Privacy Promise</h3>
+          <p>Closed Beta access is offered in two tracks tailored to general users and academic research workflows.</p>
+
+          <div class="edition-compare">
+            <div class="edition-box">
+              <div class="edition-head">
+                <strong>Standard (Public)</strong>
+                <span class="edition-tag">General · Teaching</span>
+              </div>
+              <ul>
+                <li>3D structure editing &amp; volumetric visualization</li>
+                <li>Materials &amp; Solid-State Studio</li>
+                <li>Local engines (RDKit, xTB) &amp; ORCA/Gaussian prep</li>
+                <li>Persistent SSH terminal, SFTP &amp; output parsers</li>
+              </ul>
+            </div>
+
+            <div class="edition-box research">
+              <div class="edition-head">
+                <strong>Research</strong>
+                <span class="edition-tag">Lab · Collaboration</span>
+              </div>
+              <ul>
+                <li>Includes every capability of Standard</li>
+                <li>Extended track for laboratory &amp; research evaluation</li>
+                <li>Individually reviewed by affiliation &amp; purpose</li>
+                <li>Direct feedback loop &amp; compatibility review</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="privacy-box">
+            <div class="privacy-head">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span>Strict Zero-Upload Guarantee &amp; Offline Ed25519 License</span>
+            </div>
+            <p>Your atomic structures, calculation inputs/outputs, projects, SSH credentials, and AI API keys are <strong>NEVER sent to the authentication server.</strong></p>
+            <p>After one-time activation, your personal Ed25519 signed offline license is stored securely in macOS Keychain — enabling 100% offline operation with zero telemetry.</p>
+          </div>
+
+          <p class="platform-footnote">
+            CalcLens v3.4 Closed Beta targets <strong>macOS Apple Silicon (Tauri v2)</strong>. Complete historical validation records for macOS 1.3.0 and Windows 0.17.1, plus all LGPL corresponding source archives, remain preserved on the <a href="history-en.html">History</a> and <a href="licenses-en.html">Licenses</a> pages.
+          </p>
+        </div>
+
+        <div class="beta-card form-card">
+          <h3>Closed Beta Application</h3>
+          <p>Submit this form directly to the official CalcLens Closed Beta application endpoint.</p>
+
+          <form class="beta-form" id="beta-apply-form" novalidate>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="beta-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="beta-name" name="name" type="text" required maxlength="120" autocomplete="name" placeholder="Jane Doe">
+              </div>
+              <div class="field">
+                <label for="beta-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input id="beta-email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="researcher@university.edu">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="beta-affiliation">Affiliation / Research Group <span class="req" aria-hidden="true">*</span></label>
+              <input id="beta-affiliation" name="affiliation" type="text" required maxlength="200" autocomplete="organization" placeholder="e.g. Department of Chemistry, Computational Materials Lab">
+            </div>
+
+            <div class="field">
+              <label>Requested Edition <span class="req" aria-hidden="true">*</span></label>
+              <div class="edition-radios" role="radiogroup" aria-label="Choose requested edition">
+                <label class="radio-option">
+                  <input type="radio" name="requested_edition" value="public" checked>
+                  <span class="radio-copy">
+                    <strong>Standard (Public)</strong>
+                    <span>General &amp; educational workbench</span>
+                  </span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="requested_edition" value="research">
+                  <span class="radio-copy">
+                    <strong>Research</strong>
+                    <span>Research lab evaluation track</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="beta-purpose">Primary Purpose &amp; Environment <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="beta-purpose" name="purpose" required maxlength="1000" placeholder="Share your platform (e.g. macOS Apple Silicon), primary quantum/materials codes (ORCA, Gaussian, VASP, etc.), and intended workflows."></textarea>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="button">Submit Beta Application <span aria-hidden="true">→</span></button>
+            </div>
+
+            <div id="beta-form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-fallback">
+            <span>Submitted details are used solely to review and issue Closed Beta access.</span>
+            <a href="https://github.com/a123qsd/calclens-showcase/issues/new?title=%5BClosed+Beta%5D+Access+Request&amp;body=Name%3A+%0AEmail%3A+%0AAffiliation%3A+%0ARequested+Edition+%28Standard+%2F+Research%29%3A+%0APurpose%3A+" target="_blank" rel="noopener noreferrer">GitHub Issue fallback ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="docs">
+    <div class="shell">
+      <div class="section-header">
+        <p class="eyebrow">Documentation &amp; Compliance</p>
+        <h2>Take a Closer Look</h2>
+      </div>
+      <div class="resource-grid">
+        <a class="resource" href="guide-en.html">
+          <h3>Features &amp; Guide <span aria-hidden="true">↗</span></h3>
+          <p>13 structure formats, Gaussian &amp; external engine inputs, viewport verification, and real app screenshots.</p>
+        </a>
+        <a class="resource" href="history-en.html">
+          <h3>Platform History <span aria-hidden="true">↗</span></h3>
+          <p>Complete macOS and Windows release records along with historical validation summaries.</p>
+        </a>
+        <a class="resource" href="licenses-en.html">
+          <h3>Licenses &amp; LGPL Sources <span aria-hidden="true">↗</span></h3>
+          <p>Full license texts, third-party review records, and preserved Qt &amp; LGPL corresponding source archives.</p>
+        </a>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="footer"><div class="shell footer-inner"><a class="brand" href="en.html">CalcLens</a><div><a href="https://github.com/a123qsd">a123qsd</a><a href="https://github.com/a123qsd/calclens-showcase">Public repository</a><a href="https://github.com/a123qsd/calclens-showcase/issues">Report an issue</a><a href="licenses-en.html">Licenses</a></div></div></footer>
-</body></html>
+
+<footer class="footer">
+  <div class="shell footer-inner">
+    <a class="brand" href="en.html">CalcLens</a>
+    <div class="footer-links">
+      <a href="https://github.com/a123qsd">a123qsd</a>
+      <a href="https://github.com/a123qsd/calclens-showcase">Public repository</a>
+      <a href="https://github.com/a123qsd/calclens-showcase/issues">Report an issue</a>
+      <a href="guide-en.html">Guide</a>
+      <a href="history-en.html">History</a>
+      <a href="licenses-en.html">Licenses</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

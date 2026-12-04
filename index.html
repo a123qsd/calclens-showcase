@@ -1,39 +1,426 @@
 <!doctype html>
 <html lang="ko">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f8f8f3"><meta name="description" content="결정·분자 구조 편집부터 계산 입력 준비와 결과 검토까지. CalcLens 실제 앱 화면, 지원 범위와 초대 기반 Closed Beta 안내."><link rel="icon" href="data:,">
-<title>CalcLens · 구조와 계산을 한 화면에서</title><link rel="stylesheet" href="site.css?v=1.3.1">
-<link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="en.html">
-<script src="site.js?v=1.3.1" defer></script>
-</head><body class="landing">
-<a class="skip" href="#content">본문으로</a>
-<header class="mast"><div class="shell mast-inner">
-<a href="index.html" class="brand" aria-label="CalcLens"><svg class="brand-line" viewBox="0 0 58 27" fill="none" aria-hidden="true"><path d="M2 24 22 8c4-3 6-3 9 1l5 6c2 3 5 3 8 1l3-2c3-2 5 0 9 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>CalcLens</span></a>
-<nav class="nav" aria-label="주 메뉴"><a href="index.html#product">제품</a><a href="index.html#workflows">작업 흐름</a><a href="index.html#closed-beta">베타 신청</a><a href="guide.html">문서</a></nav>
-<nav class="locale" aria-label="언어"><a href="index.html" lang="ko" hreflang="ko" class="chosen" aria-current="page">한국어</a><a href="en.html" lang="en" hreflang="en">EN</a></nav>
-</div></header>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b12">
+<meta name="description" content="CalcLens v3.4 Closed Beta — 결정·분자 모델링부터 HPC 계산·전자구조 분석까지 하나의 네이티브 워크벤치. Tauri v2, Three.js 3D 엔진, 오프라인 우선 과학 무결성.">
+<link rel="icon" href="data:,">
+<title>CalcLens v3.4 · 결정·분자 모델링과 HPC 계산을 하나의 네이티브 워크벤치에서</title>
+<link rel="stylesheet" href="site.css?v=3.4.0">
+<link rel="alternate" hreflang="ko" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<script src="site.js?v=3.4.0" defer></script>
+</head>
+<body class="landing">
+<a class="skip" href="#content">본문으로 바로가기</a>
+
+<header class="mast">
+  <div class="shell mast-inner">
+    <a href="index.html" class="brand" aria-label="CalcLens 홈">
+      <svg class="brand-mark-svg" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="8" fill="rgba(16,185,129,0.12)" stroke="rgba(52,211,153,0.45)" stroke-width="1.5"/>
+        <path d="M5 23 13.5 12c1.8-2.2 3.2-2.2 4.8 0.4l2.4 3.4c1.1 1.6 2.6 1.6 4.1 0.3L27 14" stroke="url(#cl-grad)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="15.8" cy="11.2" r="2" fill="#34d399"/>
+        <defs><linearGradient id="cl-grad" x1="5" y1="23" x2="27" y2="12" gradientUnits="userSpaceOnUse"><stop stop-color="#10b981"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+      </svg>
+      <span>CalcLens</span>
+    </a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="index.html#features">기능</a>
+      <a href="guide.html">가이드</a>
+      <a href="history.html">연혁</a>
+      <a href="licenses.html">라이선스</a>
+    </nav>
+    <div class="mast-actions">
+      <nav class="locale" aria-label="언어 전환">
+        <a href="index.html" lang="ko" hreflang="ko" class="chosen" aria-current="page">한국어</a>
+        <a href="en.html" lang="en" hreflang="en">EN</a>
+      </nav>
+      <a class="nav-cta" href="index.html#closed-beta">베타 신청</a>
+    </div>
+  </div>
+</header>
+
 <main id="content">
-<section class="hero shell" id="product">
- <div class="hero-intro"><div><p class="eyebrow">결정 · 분자 · 계산 결과</p><h1>구조와 계산을,<br>한 화면에서.</h1></div>
- <div class="hero-copy"><p>결정·분자 구조를 편집하고 계산 입력을 준비하세요. 계산이 끝나면 결과와 원본 데이터를 같은 작업공간에서 확인합니다.</p><div class="buttonrow"><a class="button" href="#closed-beta">베타 신청 <span aria-hidden="true">→</span></a><a class="button secondary" href="guide.html">화면·기능 살펴보기 <span aria-hidden="true">↗</span></a></div><p class="hero-meta">초대 기반 Closed Beta · macOS (Apple Silicon) · Windows (x64, 0.17.1 기준)</p></div></div>
- <figure class="product-shot"><a class="screen-link" href="assets/calclens-macos-1.3.0-ko.png" aria-label="원본 크기로 보기"><img width="2880" height="1660" src="assets/calclens-macos-1.3.0-ko.png" alt="CalcLens macOS 1.3.0의 실제 Cocoa 창. 한국어 밝은 테마에서 그래핀 예제, 파일 위치 선택기, 원자 맞춤·셀 전체 맞춤과 연결 전 원격 터미널을 표시합니다." fetchpriority="high"></a><figcaption><span>macOS 1.3.0 · 한국어·밝은 테마 · 그래핀 예제·원자 맞춤 · 실제 Cocoa 창</span><a href="assets/calclens-macos-1.3.0-ko.png">원본 크기로 보기 <span aria-hidden="true">↗</span></a></figcaption></figure>
-</section>
-<div class="shell">
-<section class="section workflow-section" id="workflows"><div class="section-head"><div><p class="eyebrow">작업 흐름</p><h2>구조를 열고,<br>다음 작업을 이어가세요.</h2></div><p class="section-intro">편집하던 구조에서 입력을 만들고, 계산 후에는 해당 결과가 어느 구조와 조건에서 나왔는지 확인합니다.</p></div><div class="flow-grid"><article class="flow"><span class="step">01</span><h3>구조 편집</h3><p>CIF와 분자를 열고 원자를 선택·이동·추가합니다. 거리와 각도, 이웃 셀을 확인하고 편집을 되돌릴 수 있습니다.</p><a class="text-link" href="guide.html#features">편집과 구조 검토 <span aria-hidden="true">↗</span></a></article>
-<article class="flow"><span class="step">02</span><h3>계산 준비</h3><p>자동 추천과 사전 검사로 방법을 검토합니다. Gaussian과 다른 계산 프로그램의 입력, 작업 폴더와 실행 예시를 준비합니다.</p><a class="text-link" href="guide.html#gaussian-advanced">입력과 서버 작업 <span aria-hidden="true">↗</span></a></article>
-<article class="flow"><span class="step">03</span><h3>결과 확인</h3><p>최적화 구조와 에너지, 진동 모드와 전자 표면을 살펴봅니다. 결과 표에서 원본 행을 찾고 구조와 조건을 함께 저장합니다.</p><a class="text-link" href="guide.html#gaussian-advanced">결과와 원본 확인 <span aria-hidden="true">↗</span></a></article></div></section>
-<section class="section scope-section" id="scope"><div class="section-head"><div><p class="eyebrow">사용 예시와 범위</p><h2>구조와 결과를,<br>근거와 함께 확인합니다.</h2></div></div><div class="scope-grid"><div class="examples"><article class="example"><p class="eyebrow">01 / 결정 구조</p><h3>흑연의 층 간격</h3><p>COD 9011577의 흑연 구조를 확장한 셀에서 가장 짧은 주기 거리는 1.42258 Å, 층 사이 핵 간격은 3.3555 Å입니다. 이웃 셀의 이미지와 이동값을 함께 확인합니다.</p><a class="text-link" href="https://doi.org/10.1038/258136a0">원본 회절 연구 <span aria-hidden="true">↗</span></a></article>
-<article class="example"><p class="eyebrow">02 / 계산 결과</p><h3>Gaussian 프레임의 출처</h3><p>cclib의 공개 디비닐벤젠 출력에서 최적화 3단계를 선택하면 에너지의 원본 1857행을 확인할 수 있습니다. 해당 좌표로 후속 입력을 준비합니다.</p><a class="text-link" href="https://github.com/cclib/cclib/blob/0c6e08e0a0d04b308201666793030ef3b77b2973/data/Gaussian/basicGaussian16/dvb_gopt.out">공개 예제 출력 <span aria-hidden="true">↗</span></a></article></div><aside class="support-scope"><h3>지원 범위</h3><dl><div><dt>구조 파일</dt><dd>CIF, XYZ, MOL/SDF 등 13가지 형식. 내보내기 범위는 형식마다 다릅니다.</dd></div><div><dt>로컬 계산</dt><dd>유한 소분자의 CPU 계산. 주기 구조는 선택한 원자를 유한 클러스터로 추출합니다.</dd></div><div><dt>외부 계산</dt><dd>Gaussian, ORCA, Q-Chem, NWChem DFT, Psi4, xTB 입력 준비. 실행 프로그램은 별도 설치가 필요합니다.</dd></div></dl><p class="fine">로컬 주기 DFT와 GPU DFT는 지원하지 않습니다. 에너지는 종류와 계산 조건을 확인해 비교하며, 최적화 수렴이 전역 최소점을 보장하지는 않습니다.</p><a class="text-link" href="guide.html#geometry-formats">파일 형식과 계산 제한 확인 <span aria-hidden="true">↗</span></a></aside></div></section>
-</div>
-<section class="download-section" id="closed-beta"><span id="downloads" class="anchor-alias" aria-hidden="true"></span><div class="shell"><div class="section-head"><div><p class="eyebrow">초대 기반 Closed Beta</p><h2>공개 바이너리 배포를 마치고,<br>Closed Beta로 운영합니다.</h2></div><p class="section-intro">현재 CalcLens 공개 설치 파일 배포는 종료되었습니다. 승인된 사용자에게 개인 활성화 코드와 유효기간이 제한된 비공개 다운로드 링크를 발급하며, 일반(Standard/Public) 빌드와 연구(Research) 빌드를 구분해 제공합니다. 활성화 이후에는 오프라인 서명 라이선스로 사용할 수 있습니다.</p></div>
-<div class="beta-callout"><div class="beta-callout-copy"><p class="eyebrow" style="margin-bottom:8px;"><span class="beta-badge">Invite-Only</span></p><h3>Closed Beta 이용 신청</h3><p>소속·사용 환경(macOS Apple Silicon / Windows x64)과 주된 계산 워크플로우를 적어 신청해 주세요. 승인 시 개인 활성화 코드와 비공개 설치 안내를 전달합니다. (Cloud Run 신청 포털 배포 시 아래 링크를 연결할 수 있습니다.)</p></div><div class="buttonrow"><!-- TODO: Replace href with deployed Cloud Run Closed Beta portal URL --><a class="button" data-closed-beta-portal="" href="https://github.com/a123qsd/calclens-showcase/issues/new?title=%5BClosed+Beta%5D+%EC%8B%A0%EC%B2%AD&amp;body=%EC%86%8C%EC%86%8D%2F%EC%97%B0%EA%B5%AC+%EB%B6%84%EC%95%BC%3A+%0A%EC%82%AC%EC%9A%A9+%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C+%28macOS+Apple+Silicon+%2F+Windows+x64%29%3A+%0A%ED%9D%AC%EB%A7%9D+%EB%B9%8C%EB%93%9C+%28Standard+%2F+Research%29%3A+%0A%EC%A3%BC%EC%9A%94+%EC%82%AC%EC%9A%A9+%EB%AA%A9%EC%A0%81%3A+">베타 신청하기 <span aria-hidden="true">↗</span></a><a class="button secondary" href="guide.html">기능·화면 먼저 보기 <span aria-hidden="true">↗</span></a></div></div>
-<div class="platforms"><article class="platform"><div class="platform-title"><h3>macOS</h3><span class="version">1.3.0 기준</span></div><p class="system">Apple Silicon · macOS 15 이상</p><p>최신 작업공간·콘솔·파일 선택기·Gaussian 결과 요약과 로컬 계산 환경을 검증한 기준선입니다. Closed Beta에서는 일반(Standard) 빌드와 연구(Research) 빌드를 구분해 배포합니다.</p><dl class="engine-list"><dt>기본 로컬 엔진</dt><dd>RDKit UFF·MMFF94s, GFN2-xTB, PySCF DFT</dd></dl><div class="text-links"><a href="guide.html#workspace-1-3-0">1.3.0 작업공간 안내</a><a href="guide.html#viewport-1-2-3">1.2.3 뷰포트 검증 요약</a><a href="history.html#history-macos">macOS 연혁</a></div></article>
-<article class="platform"><div class="platform-title"><h3>Windows</h3><span class="version">0.17.1 기준</span></div><p class="system">Windows 10 / 11 · x64</p><p>구조 편집, 13가지 파일 교환과 Gaussian 입력·결과 검토를 포함한 역사적 기준선입니다. Windows 11 실기기 기준 전체 소스 2,555건 통과·배포 모듈 946건 통과를 기록했습니다.</p><dl class="engine-list"><dt>기본 로컬 엔진</dt><dd>RDKit UFF·MMFF94s</dd></dl><p class="platform-note">편집·파일 교환·Gaussian 작업은 0.17.1 기준입니다. 로컬 PySCF·GFN2-xTB는 기본 Windows 환경에 포함되지 않습니다.</p><div class="text-links"><a href="history.html#history-windows">Windows 연혁</a><a href="history.html#download-notes">Windows 검증 범위</a></div></article></div>
-<div class="download-notes"><p>Gaussian은 별도 라이선스와 실행 환경이 필요합니다. 입력이나 작업 폴더를 저장하는 것만으로 계산이 시작되지는 않습니다. 실제 연구실 Gaussian·SSH 서버 계산은 별도 검증이 필요합니다.</p><p>공개 바이너리 배포가 종료된 이후에도 기존 이용 조건, 제3자 고지와 LGPL 대응 소스 자료는 그대로 보존합니다.</p><div class="text-links"><a href="licenses.html">라이선스와 제3자 소스 자료</a><a href="history.html#download-notes">이전 검증 기록과 범위</a></div></div>
-</div></section>
-<div class="shell"><section class="section latest-section" id="history"><div><p class="eyebrow">최근 업데이트</p><h2>macOS 1.3.0</h2></div><div class="latest-copy"><p>콘솔 크기 조절, 서버 연결 상태, 파일 위치와 Gaussian 결과를 여는 동선을 정리했습니다. Windows 기준선은 0.17.1을 유지합니다.</p><ul><li>콘솔 위 7 px 경계선을 끌어 높이를 조절하고 최대화·복원·접기를 실행합니다. 구조 시점과 SSH 세션은 이어집니다.</li><li>연결 로비가 서버 선택·로그인 확인·실제 셸 연결을 구분합니다. 연결하지 않은 원격 터미널에서는 Tab으로 다른 컨트롤로 이동합니다.</li><li>현재 프로젝트·로컬 폴더·서버 파일을 위치 선택기 하나로 전환합니다. 예제는 작은 메뉴에 모으고 낮은 패널은 스크롤합니다.</li><li>원자 맞춤·셀 전체 맞춤과 현재 중심을 바로 확인합니다. 공간이 좁으면 헤더 버튼을 다음 줄에 표시하고 긴 상태 문구는 툴팁과 함께 생략합니다.</li><li>Gaussian 결과 열기와 Command+Shift+G를 제공합니다. 선택한 계산 단계의 기록을 요약하고 원본 발췌를 펼쳐 봅니다.</li></ul><div class="text-links"><a href="guide.html#workspace-1-3-0">새 작업공간 사용 안내</a><a href="history.html">전체 업데이트 기록 <span aria-hidden="true">↗</span></a></div></div></section>
-<section class="section resource-section" id="docs"><h2>더 자세히 살펴보기</h2><div class="resource-grid"><a class="resource" href="guide.html"><h3>기능과 사용 안내<span aria-hidden="true">↗</span></h3><p>구조 파일, 계산 준비, 결과 검토와 현재·이전 버전의 실제 화면.</p></a><a class="resource" href="history.html"><h3>운영체제별 연혁<span aria-hidden="true">↗</span></h3><p>macOS·Windows의 전체 배포 기록과 이전 검증 자료.</p></a><a class="resource" href="licenses.html"><h3>라이선스와 배포<span aria-hidden="true">↗</span></h3><p>사용·공유 조건, 구성 요소 고지와 Qt 소스 자료.</p></a></div></section></div>
+  <section class="hero shell" id="product">
+    <div class="hero-header">
+      <div class="hero-badge"><span class="status-dot" aria-hidden="true"></span>CalcLens v3.4 · Closed Beta</div>
+      <h1>결정·분자 모델링부터 HPC 계산·전자구조 분석까지, 하나의 네이티브 워크벤치.</h1>
+      <p class="hero-sub">Tauri v2 네이티브 데스크톱 셸, Three.js 3D 가시화 엔진, 네이티브 Python 3.12 과학 백엔드를 하나로 통합했습니다. 활성화 이후 완전한 오프라인 실행, 원본 구조 불변성, 무전송(Zero Telemetry) 프라이버시를 원칙으로 설계했습니다.</p>
+      <div class="buttonrow hero-actions">
+        <a class="button" href="#closed-beta">Closed Beta 신청하기 <span aria-hidden="true">→</span></a>
+        <a class="button secondary" href="guide.html">기능·화면 둘러보기 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="metric-strip" aria-label="핵심 사양 요약">
+        <span class="metric-pill"><strong>13+</strong> 구조 형식</span>
+        <span class="metric-pill"><strong>Offline-First</strong> 로컬 실행</span>
+        <span class="metric-pill"><strong>Ed25519</strong> 서명 라이선스</span>
+        <span class="metric-pill"><strong>macOS Apple Silicon</strong> (Tauri v2)</span>
+      </div>
+    </div>
+
+    <figure>
+      <div class="window-frame">
+        <div class="window-chrome">
+          <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="window-title">CalcLens — 실제 앱 캡처 (macOS 1.3.0 네이티브 Cocoa 기준선 · 한국어)</span>
+        </div>
+        <a class="window-body" href="assets/calclens-macos-1.3.0-ko.png" aria-label="macOS 1.3.0 실제 작업공간 화면 원본 크기로 보기">
+          <img width="2880" height="1660" src="assets/calclens-macos-1.3.0-ko.png" alt="CalcLens macOS 1.3.0의 실제 Cocoa 창. 한국어 테마에서 그래핀 예제, 파일 위치 선택기, 원자 맞춤·셀 전체 맞춤과 원격 터미널 로비를 표시합니다." fetchpriority="high">
+        </a>
+      </div>
+      <figcaption class="shot-caption">
+        <span>실제 캡처 · macOS 1.3.0 네이티브 Cocoa 창 (그래핀 예제 · 원자 맞춤 · 통합 파일 위치 선택기 및 원격 터미널)</span>
+        <a href="assets/calclens-macos-1.3.0-ko.png">원본 크기로 보기 <span aria-hidden="true">↗</span></a>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="section" id="features">
+    <div class="shell">
+      <div class="section-header split">
+        <div>
+          <p class="eyebrow">CalcLens v3.4 Capabilities</p>
+          <h2>하나의 창에서 이어지는<br>6가지 핵심 과학 워크플로우.</h2>
+        </div>
+        <p class="section-desc">구조 편집기, 결정·표면 빌더, 로컬 양자화학 엔진, 원격 HPC SSH 터미널, 고급 전자구조 파서를 흩어진 스크립트 없이 한곳에 통합했습니다.</p>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="M3 7l9 5 9-5"/><path d="M12 22V12"/></svg>
+          </div>
+          <span class="bento-tag">01 · 3D Engine</span>
+          <h3>3D 구조 뷰어 &amp; Volumetric 가시화</h3>
+          <p>Three.js 기반 인터랙티브 3D 렌더링으로 결정과 분자를 탐색하고 편집합니다. FCHK·Cube 등가면, 분자 오비탈, 2D 단면 슬라이스부터 Publication Studio와 Path Tracer 고품질 출력까지 지원합니다.</p>
+          <div class="bento-chips"><span>Three.js 3D</span><span>FCHK / Cube</span><span>2D Slice</span><span>Path Tracer</span></div>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+          </div>
+          <span class="bento-tag">02 · Solid-State</span>
+          <h3>Materials &amp; Solid-State Studio</h3>
+          <p>결정 구조와 모의 XRD 패턴, Miller 지수 기반 슬랩·표면 빌더, 흡착 및 점결함 모델을 구성합니다. Band/DOS, Bader 전하·일함수(Work Function), 포논·탄성·상평형도 분석을 한 화면에서 다룹니다.</p>
+          <div class="bento-chips"><span>XRD / Miller Slab</span><span>Band / DOS</span><span>Bader · Φ</span><span>Phonon / Phase</span></div>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+          </div>
+          <span class="bento-tag">03 · Compute</span>
+          <h3>로컬 계산 &amp; ORCA GOAT</h3>
+          <p>RDKit UFF/MMFF94s 역장과 GFN2-xTB 로컬 계산으로 구조를 빠르게 검토합니다. ORCA 6.1.1+ 및 GOAT 이형태체 탐색과 Gaussian 16 입력·체크포인트 후처리 워크플로우를 체계적으로 준비합니다.</p>
+          <div class="bento-chips"><span>RDKit / GFN2-xTB</span><span>ORCA 6.1.1+</span><span>GOAT</span><span>Gaussian 16</span></div>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+          </div>
+          <span class="bento-tag">04 · Remote HPC</span>
+          <h3>통합 HPC SSH 터미널 &amp; SFTP</h3>
+          <p>작업 탭을 전환해도 끊기지 않는 단일 영구 SSH 터미널과 원격 SFTP 파일 브라우저를 제공합니다. 명시적 연결 로비와 작업 모니터링으로 연구실 클러스터 워크플로우를 안전하게 제어합니다.</p>
+          <div class="bento-chips"><span>Persistent SSH</span><span>SFTP Browser</span><span>Job Monitor</span><span>Explicit Connect</span></div>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+          </div>
+          <span class="bento-tag">05 · Spectroscopy &amp; Bonding</span>
+          <h3>고급 전자구조 분석</h3>
+          <p>ELF, NCI, QTAIM, NTO, EDA와 구조 Diff를 직관적으로 해석합니다. Gaussian·ORCA·VASP 결과 파서는 모든 에너지와 수렴 수치를 원본 로그의 정확한 행 번호에 연결해 근거를 보존합니다.</p>
+          <div class="bento-chips"><span>ELF · NCI · QTAIM</span><span>NTO · EDA</span><span>Structure Diff</span><span>Source-Line Links</span></div>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <span class="bento-tag">06 · Scientific Rigor</span>
+          <h3>과학적 무결성 &amp; 오프라인 우선 설계</h3>
+          <p>원본 구조 파일은 절대 덮어쓰지 않으며(<code>AtomicDocument</code> SHA-256 추적), 미지원 옵션을 임의로 대체하지 않습니다. 이종 계산 방법의 에너지 혼합 비교를 차단하며, 활성화 후 완전 오프라인으로 동작합니다.</p>
+          <div class="bento-chips"><span>Immutable Source</span><span>No Silent Fallback</span><span>Method Guard</span><span>100% Offline</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="workflows">
+    <div class="shell">
+      <div class="section-header split">
+        <div>
+          <p class="eyebrow">Verified App Captures</p>
+          <h2>꾸미지 않은 실제 앱 화면으로<br>근거 기반 워크플로우를 확인하세요.</h2>
+        </div>
+        <p class="section-desc">아래 이미지는 모두 가공이나 합성 없이 검증된 CalcLens macOS 릴리스에서 직접 촬영한 화면이며, 각 캡처의 버전을 명확히 표기했습니다.</p>
+      </div>
+
+      <div class="highlight-grid">
+        <article class="highlight-card">
+          <div class="window-frame compact">
+            <div class="window-chrome">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="window-title">Gaussian Results · macOS 1.3.0</span>
+            </div>
+            <a class="window-body" href="assets/calclens-gaussian-results-1.3.0.png">
+              <img src="assets/calclens-gaussian-results-1.3.0.png" width="2440" height="1560" alt="CalcLens macOS 1.3.0 어두운 테마에서 Gaussian 결과 요약과 행 번호가 보존된 원본 발췌를 표시한 화면" loading="lazy">
+            </a>
+          </div>
+          <div class="highlight-meta">
+            <span class="version-pill">macOS 1.3.0</span>
+            <span class="form-hint">실제 Cocoa 캡처</span>
+          </div>
+          <h3>Gaussian 결과 요약 &amp; 원본 행 추적</h3>
+          <p>선택한 계산 단계의 에너지·수렴·진동수를 정리하고, 클릭 한 번으로 원본 로그의 행 번호와 발췌 구간을 대조합니다.</p>
+          <a class="card-link" href="guide.html#workspace-1-3-0">작업공간 가이드 보기 <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="highlight-card">
+          <div class="window-frame compact">
+            <div class="window-chrome">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="window-title">Orbital Analysis · Mac 0.17.0</span>
+            </div>
+            <a class="window-body" href="assets/gaussian-orbitals-0.17.0.png">
+              <img src="assets/gaussian-orbitals-0.17.0.png" width="2400" height="1040" alt="공개 cclib Gaussian 예제에서 HOMO·LUMO 에너지와 원본 행을 확인하는 Mac 0.17.0 화면" loading="lazy">
+            </a>
+          </div>
+          <div class="highlight-meta">
+            <span class="version-pill">Mac 0.17.0</span>
+            <span class="form-hint">cclib 공개 예제</span>
+          </div>
+          <h3>HOMO·LUMO 오비탈 및 전자밀도 검토</h3>
+          <p>로그·FCHK에서 오비탈 에너지와 출처 행을 바로 확인하고, Cube 등가면 생성 및 시각화 흐름으로 자연스럽게 이어집니다.</p>
+          <a class="card-link" href="guide.html#gaussian-advanced">Gaussian 분석 가이드 <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="highlight-card">
+          <div class="window-frame compact">
+            <div class="window-chrome">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="window-title">External Inputs · Mac 0.16.0</span>
+            </div>
+            <a class="window-body" href="assets/interchange-0.16.0.png">
+              <img src="assets/interchange-0.16.0.png" width="850" height="760" alt="ORCA, Q-Chem, NWChem DFT, Psi4, xTB 계산 입력과 실행 명령 묶음을 준비하는 Mac 0.16.0 화면" loading="lazy">
+            </a>
+          </div>
+          <div class="highlight-meta">
+            <span class="version-pill">Mac 0.16.0</span>
+            <span class="form-hint">멀티 엔진 입력 교환</span>
+          </div>
+          <h3>ORCA·Q-Chem·Psi4·xTB 입력 묶음</h3>
+          <p>편집 중인 구조에서 외부 양자화학 프로그램용 입력 파일, 실행 스크립트, Slurm/PBS 제출 예시를 새 작업 폴더로 안전하게 생성합니다.</p>
+          <a class="card-link" href="guide.html#external-inputs">외부 입력·형식 가이드 <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="verification">
+    <div class="shell">
+      <div class="section-header split">
+        <div>
+          <p class="eyebrow">Verification &amp; Scientific Honesty</p>
+          <h2>검증된 테스트와 투명한 범위로<br>신뢰할 수 있는 계산 환경을 만듭니다.</h2>
+        </div>
+        <p class="section-desc">과장된 마케팅 수치 대신 실제 자동화 테스트 스위트, 오프라인 라이선스 장애 복원 시험, 그리고 과거 공개 릴리스의 검증 기록을 투명하게 공개합니다.</p>
+      </div>
+
+      <div class="trust-stats">
+        <div class="trust-stat">
+          <div class="trust-value accent">E2E Pass</div>
+          <div class="trust-label">Ed25519 라이선스 &amp; 장애 내성</div>
+          <div class="trust-sub">로컬 E2E 서명 검증 및 인증 서버 장애 시 오프라인 계속 실행 테스트 통과</div>
+        </div>
+        <div class="trust-stat">
+          <div class="trust-value">192</div>
+          <div class="trust-label">프로젝트 호환성 테스트</div>
+          <div class="trust-sub">구조·메타데이터·작업 상태 저장 및 재열기 회귀 검증</div>
+        </div>
+        <div class="trust-stat">
+          <div class="trust-value">136</div>
+          <div class="trust-label">데스크톱 UI 테스트</div>
+          <div class="trust-sub">워크벤치 인터랙션, 파일 선택기, 분석 뷰 및 편집 흐름 검증</div>
+        </div>
+        <div class="trust-stat">
+          <div class="trust-value">9</div>
+          <div class="trust-label">Tauri Rust 런타임 테스트</div>
+          <div class="trust-sub">네이티브 셸 브리지, Keychain 저장소 및 프로세스 경계 검증</div>
+        </div>
+      </div>
+
+      <div class="scope-banner">
+        <p><strong>과학적 범위 고지:</strong> Gaussian·ORCA 등 외부 계산 프로그램은 별도 라이선스와 설치가 필요하며, 입력·작업 폴더를 저장하는 것만으로 계산이나 서버 제출이 시작되지 않습니다. 서로 다른 계산 방법(역장·xTB·DFT)의 에너지는 혼합 순위 비교하지 않으며, 최적화 수렴이 전역 최소점을 보장하지는 않습니다.</p>
+        <div class="text-links">
+          <a href="history.html">macOS·Windows 검증 연혁 ↗</a>
+          <a href="licenses.html">라이선스 및 LGPL 소스 ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="beta-section" id="closed-beta">
+    <span id="downloads" class="anchor-alias" aria-hidden="true"></span>
+    <div class="shell">
+      <div class="section-header split">
+        <div>
+          <p class="eyebrow">Invite-Only Closed Beta</p>
+          <h2>CalcLens v3.4 Closed Beta에<br>지금 참여 신청하세요.</h2>
+        </div>
+        <p class="section-desc">공개 바이너리 배포를 종료하고 초대 기반 Closed Beta로 전환했습니다. 신청이 승인되면 개인 활성화 코드와 유효기간이 제한된 비공개 다운로드 링크(SHA-256 검증 포함)를 이메일로 전달합니다.</p>
+      </div>
+
+      <div class="beta-grid">
+        <div class="beta-card">
+          <h3>에디션 비교 &amp; 프라이버시 약속</h3>
+          <p>연구 목적과 사용 환경에 맞춰 두 가지 Closed Beta 트랙을 구분해 제공합니다.</p>
+
+          <div class="edition-compare">
+            <div class="edition-box">
+              <div class="edition-head">
+                <strong>Standard (Public)</strong>
+                <span class="edition-tag">일반 · 교육</span>
+              </div>
+              <ul>
+                <li>3D 구조 편집·Volumetric 가시화</li>
+                <li>Materials &amp; Solid-State Studio</li>
+                <li>로컬 계산(RDKit·xTB) 및 ORCA/Gaussian 워크플로우</li>
+                <li>통합 SSH 터미널·SFTP 및 결과 파서</li>
+              </ul>
+            </div>
+
+            <div class="edition-box research">
+              <div class="edition-head">
+                <strong>Research</strong>
+                <span class="edition-tag">공동연구 · 심화</span>
+              </div>
+              <ul>
+                <li>Standard 에디션의 모든 핵심 기능 포함</li>
+                <li>학술·연구실 집중 평가용 고급 워크플로우 트랙</li>
+                <li>소속·연구 목적 검토 후 개별 승인 발급</li>
+                <li>피드백 채널 및 우선 호환성 점검 지원</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="privacy-box">
+            <div class="privacy-head">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span>엄격한 무전송(Zero-Upload) &amp; 오프라인 서명 라이선스</span>
+            </div>
+            <p>분자·결정 구조 파일, 계산 입력 및 출력, 프로젝트 데이터, SSH 자격 증명, AI API 키는 <strong>인증 서버로 절대 전송되지 않습니다.</strong></p>
+            <p>최초 1회 활성화 시 발급된 개인 Ed25519 오프라인 라이선스 토큰은 macOS Keychain에 안전하게 저장되며, 이후 인증 서버 연결 없이도 완전 오프라인으로 동작합니다.</p>
+          </div>
+
+          <p class="platform-footnote">
+            현재 v3.4 Closed Beta는 <strong>macOS Apple Silicon (Tauri v2)</strong>을 중심으로 운영하며, 과거 macOS 1.3.0 및 Windows 0.17.1 기준선의 검증 기록과 모든 LGPL 대응 소스 자료는 <a href="history.html">연혁</a> 및 <a href="licenses.html">라이선스 페이지</a>에 그대로 보존되어 있습니다.
+          </p>
+        </div>
+
+        <div class="beta-card form-card">
+          <h3>Closed Beta 참여 신청서</h3>
+          <p>아래 양식을 제출하면 공식 Closed Beta 신청 서버에 즉시 접수됩니다.</p>
+
+          <form class="beta-form" id="beta-apply-form" novalidate>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="beta-name">이름 <span class="req" aria-hidden="true">*</span></label>
+                <input id="beta-name" name="name" type="text" required maxlength="120" autocomplete="name" placeholder="홍길동 / Gildong Hong">
+              </div>
+              <div class="field">
+                <label for="beta-email">이메일 <span class="req" aria-hidden="true">*</span></label>
+                <input id="beta-email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="researcher@university.ac.kr">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="beta-affiliation">소속 기관 / 연구실 <span class="req" aria-hidden="true">*</span></label>
+              <input id="beta-affiliation" name="affiliation" type="text" required maxlength="200" autocomplete="organization" placeholder="예: OO대학교 화학과 계산화학연구실 / 개인 연구자">
+            </div>
+
+            <div class="field">
+              <label>희망 에디션 <span class="req" aria-hidden="true">*</span></label>
+              <div class="edition-radios" role="radiogroup" aria-label="희망 에디션 선택">
+                <label class="radio-option">
+                  <input type="radio" name="requested_edition" value="public" checked>
+                  <span class="radio-copy">
+                    <strong>Standard (Public)</strong>
+                    <span>일반·교육·표준 워크벤치</span>
+                  </span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="requested_edition" value="research">
+                  <span class="radio-copy">
+                    <strong>Research</strong>
+                    <span>연구실·공동연구 평가 트랙</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="beta-purpose">주요 사용 목적 및 계산 환경 <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="beta-purpose" name="purpose" required maxlength="1000" placeholder="사용 중인 운영체제(예: macOS Apple Silicon), 주로 다루는 계산 프로그램(ORCA, Gaussian, VASP 등)과 기대하는 워크플로우를 간단히 적어 주세요."></textarea>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="button">Closed Beta 신청 제출 <span aria-hidden="true">→</span></button>
+            </div>
+
+            <div id="beta-form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-fallback">
+            <span>신청 정보는 베타 승인 및 초대 코드 발급 목적에만 사용됩니다.</span>
+            <a href="https://github.com/a123qsd/calclens-showcase/issues/new?title=%5BClosed+Beta%5D+%EC%8B%A0%EC%B2%AD&amp;body=%EC%9D%B4%EB%A6%84%3A+%0A%EC%9D%B4%EB%A9%94%EC%9D%BC%3A+%0A%EC%86%8C%EC%86%8D%3A+%0A%ED%9D%AC%EB%A7%9D+%EC%97%90%EB%94%94%EC%85%98+%28Standard+%2F+Research%29%3A+%0A%EC%82%AC%EC%9A%A9+%EB%AA%A9%EC%A0%81%3A+" target="_blank" rel="noopener noreferrer">GitHub Issues 대체 신청 ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="docs">
+    <div class="shell">
+      <div class="section-header">
+        <p class="eyebrow">Documentation &amp; Compliance</p>
+        <h2>더 자세히 살펴보기</h2>
+      </div>
+      <div class="resource-grid">
+        <a class="resource" href="guide.html">
+          <h3>기능과 사용 안내 <span aria-hidden="true">↗</span></h3>
+          <p>13가지 구조 파일 형식, Gaussian·외부 엔진 입력 준비, 뷰포트 검증과 실제 앱 화면 모음.</p>
+        </a>
+        <a class="resource" href="history.html">
+          <h3>운영체제별 연혁 <span aria-hidden="true">↗</span></h3>
+          <p>macOS·Windows의 전체 릴리스 기록과 이전 검증 수치 및 범위 자료.</p>
+        </a>
+        <a class="resource" href="licenses.html">
+          <h3>라이선스와 LGPL 소스 <span aria-hidden="true">↗</span></h3>
+          <p>이용 조건 원문, 제3자 구성요소 검토 기록과 보존된 Qt·LGPL 대응 소스 아카이브.</p>
+        </a>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="footer"><div class="shell footer-inner"><a class="brand" href="index.html">CalcLens</a><div><a href="https://github.com/a123qsd">a123qsd</a><a href="https://github.com/a123qsd/calclens-showcase">공개 저장소</a><a href="https://github.com/a123qsd/calclens-showcase/issues">문제 제보</a><a href="licenses.html">라이선스</a></div></div></footer>
-</body></html>
+
+<footer class="footer">
+  <div class="shell footer-inner">
+    <a class="brand" href="index.html">CalcLens</a>
+    <div class="footer-links">
+      <a href="https://github.com/a123qsd">a123qsd</a>
+      <a href="https://github.com/a123qsd/calclens-showcase">공개 저장소</a>
+      <a href="https://github.com/a123qsd/calclens-showcase/issues">문제 제보</a>
+      <a href="guide.html">가이드</a>
+      <a href="history.html">연혁</a>
+      <a href="licenses.html">라이선스</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
