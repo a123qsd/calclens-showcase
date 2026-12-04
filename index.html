@@ -7,7 +7,7 @@
 <meta name="description" content="CalcLens v3.4.0 Closed Beta — Tauri v2, Three.js 3D 엔진, Materials Studio·분말 XRD, ORCA 6.1.1+ GOAT, 고급 전자구조 분석(ELF·NCI·QTAIM·EDA)을 하나의 네이티브 워크벤치에서.">
 <link rel="icon" href="data:,">
 <title>CalcLens v3.4 · 결정·분자 모델링과 HPC 계산을 하나의 네이티브 워크벤치에서</title>
-<link rel="stylesheet" href="site.css?v=3.5.3">
+<link rel="stylesheet" href="site.css?v=3.5.4">
 <link rel="alternate" hreflang="ko" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
 <script src="site.js?v=3.5.0" defer></script>
@@ -58,8 +58,8 @@
       <div class="metric-strip" aria-label="핵심 사양 요약" data-reveal="fade" data-delay="320">
         <span class="metric-pill"><strong>100% 무료</strong> 유료 플랜 없음</span>
         <span class="metric-pill"><strong>06</strong> Public Workspaces</span>
-        <span class="metric-pill"><strong>299 / 300</strong> Numerical Gates</span>
-        <span class="metric-pill"><strong>166 / 166</strong> ORCA / PySCF Match</span>
+        <a class="metric-pill" href="#qualification-3-4-0"><strong>299 / 300</strong> 공개 표준 수치 검증 ↓</a>
+        <a class="metric-pill" href="#qualification-3-4-0"><strong>166 / 166</strong> ORCA / PySCF 일치 ↓</a>
       </div>
     </div>
 
@@ -205,147 +205,12 @@
     </div>
   </section>
 
-  <section class="section" id="features">
-    <div class="shell">
-      <div class="section-header split" data-reveal="up">
-        <div>
-          <p class="eyebrow">02 — Capabilities</p>
-          <h2>하나의 창에서 이어지는<br>6가지 핵심 과학 워크플로우.</h2>
-        </div>
-        <p class="section-desc">구조 편집기, 결정·표면 빌더, 로컬 양자화학 엔진, 원격 HPC SSH 터미널, 고급 전자구조 파서를 흩어진 스크립트 없이 한곳에 통합했습니다.</p>
-      </div>
-
-      <div class="bento-grid">
-        <article class="bento-card" data-reveal="up" data-delay="0">
-          <div class="bento-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="M3 7l9 5 9-5"/><path d="M12 22V12"/></svg>
-          </div>
-          <span class="bento-tag">01 · 3D Engine</span>
-          <h3>3D 구조 뷰어 &amp; Volumetric 가시화</h3>
-          <p>Three.js 기반 인터랙티브 3D 렌더링으로 결정과 분자를 탐색하고 편집합니다. FCHK·Cube 이중 로브 오비탈 등가면, 2D 단면 슬라이스부터 Publication Studio와 Path Tracer 고품질 출력까지 지원합니다.</p>
-          <div class="bento-chips"><span>Three.js 3D</span><span>FCHK / Cube</span><span>2D Slice</span><span>Path Tracer</span></div>
-        </article>
-
-        <article class="bento-card" data-reveal="up" data-delay="80">
-          <div class="bento-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
-          </div>
-          <span class="bento-tag">02 · Solid-State</span>
-          <h3>Materials &amp; Solid-State Studio</h3>
-          <p>10종 표준 결정 프로토타입과 모의 분말 XRD 패턴, Miller 지수 기반 슬랩·표면 빌더, 흡착 및 점결함 모델을 구성합니다. Band/DOS, Bader 전하·일함수(Work Function), 포논·탄성·상평형도 분석을 한 화면에서 다룹니다.</p>
-          <div class="bento-chips"><span>XRD / Miller Slab</span><span>Band / DOS</span><span>Bader · Φ</span><span>Phonon / Phase</span></div>
-        </article>
-
-        <article class="bento-card" data-reveal="up" data-delay="160">
-          <div class="bento-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
-          </div>
-          <span class="bento-tag">03 · Compute</span>
-          <h3>로컬 계산 &amp; ORCA GOAT</h3>
-          <p>RDKit UFF/MMFF94s 역장과 GFN2-xTB 로컬 계산으로 구조를 빠르게 검토합니다. ORCA 6.1.1+ 및 GOAT 이형태체 탐색과 백엔드 검증 Gaussian 16 <code>.gjf</code> 입력·체크포인트 후처리 워크플로우를 체계적으로 준비합니다.</p>
-          <div class="bento-chips"><span>RDKit / GFN2-xTB</span><span>ORCA 6.1.1+</span><span>GOAT</span><span>Gaussian 16</span></div>
-        </article>
-
-        <article class="bento-card" data-reveal="up" data-delay="240">
-          <div class="bento-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
-          </div>
-          <span class="bento-tag">04 · Remote HPC</span>
-          <h3>통합 HPC SSH 터미널 &amp; SFTP</h3>
-          <p>작업 탭을 전환해도 끊기지 않는 단일 영구 SSH 터미널과 원격 SFTP 파일 브라우저를 제공합니다. 명시적 연결 로비와 통합 작업 큐 모니터링으로 연구실 클러스터 워크플로우를 안전하게 제어합니다.</p>
-          <div class="bento-chips"><span>Persistent SSH</span><span>SFTP Browser</span><span>Job Queue</span><span>Explicit Connect</span></div>
-        </article>
-
-        <article class="bento-card" data-reveal="up" data-delay="320">
-          <div class="bento-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
-          </div>
-          <span class="bento-tag">05 · Electronic Structure</span>
-          <h3>고급 전자구조 분석</h3>
-          <p>2D Volume Slice, 3D 오비탈 등가면, ELF, NCI/RDG, QTAIM, Mayer/Wiberg 결합차수, NTO, Politzer ESP, EDA와 Kabsch 구조 Diff를 직관적으로 해석합니다. Gaussian·ORCA·VASP 결과 파서는 모든 수치를 원본 로그의 정확한 행 번호에 연결해 근거를 보존합니다.</p>
-          <div class="bento-chips"><span>ELF · NCI · QTAIM</span><span>Bond Order · NTO</span><span>ESP · EDA</span><span>Source-Line Links</span></div>
-        </article>
-
-        <article class="bento-card" data-reveal="up" data-delay="400">
-          <div class="bento-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
-          </div>
-          <span class="bento-tag">06 · Scientific Rigor</span>
-          <h3>과학적 무결성 &amp; 오프라인 우선 설계</h3>
-          <p>원본 구조 파일은 절대 덮어쓰지 않으며(<code>AtomicDocument</code> SHA-256 추적), 미지원 옵션을 임의로 대체하지 않습니다. 이종 계산 방법의 에너지 혼합 비교를 차단하며, 활성화 후 완전 오프라인으로 동작합니다.</p>
-          <div class="bento-chips"><span>Immutable Source</span><span>No Silent Fallback</span><span>Method Guard</span><span>100% Offline</span></div>
-        </article>
-      </div>
-
-      <aside class="research-direction-card" id="research-direction" data-reveal="up" data-delay="120" aria-label="현재 연구 개발 중인 주제">
-        <div>
-          <span class="bento-tag">In Active Research · Separate Academic Track</span>
-          <h3>현재 연구·개발 중인 차세대 주제: 다차원 PES &amp; 구조 탐색</h3>
-          <p>공개 Standard 워크벤치와 별도로, <strong>다차원 퍼텐셜 에너지 표면(PES) 탐색</strong>과 <strong>차세대 이형태체·전역 구조 탐색 워크플로우</strong>를 학술 Research 트랙에서 지속적으로 연구·개발하고 있습니다. 알고리즘 세부 사항과 미공개 검증 집합은 논문 공개 전까지 별도 연구 트랙으로 분리해 관리합니다.</p>
-        </div>
-        <div class="research-direction-meta">
-          <div class="bento-chips"><span>Multidimensional PES</span><span>Structure Search</span><span>Free Research Track</span></div>
-          <a class="button secondary" href="#closed-beta">무료 Research 트랙 안내 <span aria-hidden="true">→</span></a>
-        </div>
-      </aside>
-    </div>
-  </section>
-
-  <section class="section" id="history">
-    <div class="shell">
-      <div class="section-header split" data-reveal="up">
-        <div>
-          <p class="eyebrow">03 — Architecture Milestone</p>
-          <h2>CalcLens v3.4.0 · Closed Beta<br>v1.3 Qt/Cocoa에서 Tauri v2로의 도약.</h2>
-        </div>
-        <p class="section-desc">v1.3.0 Qt/Cocoa 데스크톱 기준선에서 검증한 과학적 무결성 원칙을 그대로 계승하면서, 차세대 네이티브 셸·3D 엔진·고체/전자구조 스튜디오로 전면 확장했습니다.</p>
-      </div>
-
-      <div class="release-leap-grid">
-        <article class="release-leap-card accent-card" data-reveal="up" data-delay="0">
-          <span class="version-pill">01 · Architecture</span>
-          <h3>Tauri v2 + React 19 + Three.js + Native Python 3.12</h3>
-          <p>기존 Qt/Cocoa 단일 셸에서 경량 Tauri v2 네이티브 셸, React 19 UI, Three.js 3D 엔진, 그리고 Cython으로 컴파일된 네이티브 Python 3.12 과학 사이드카로 아키텍처를 전환했습니다.</p>
-          <ul>
-            <li>6개 통합 워크스페이스: 3D 뷰어 · 재료·고체 · 서버 · 계산 작업 · GOAT · 데이터 분석</li>
-            <li>한국어·영어 즉시 전환 및 다크/라이트 스튜디오 테마</li>
-          </ul>
-        </article>
-
-        <article class="release-leap-card" data-reveal="up" data-delay="160">
-          <span class="version-pill">02 · Scientific Scope</span>
-          <h3>Materials Studio, ORCA GOAT &amp; 전자구조 분석</h3>
-          <p>분자·결정 편집을 넘어 고체물리·촉매 표면·고급 결합 해석까지 하나의 오프라인 워크벤치에서 이어갑니다.</p>
-          <ul>
-            <li>결정 프로토타입 10종, Miller 슬랩, 분말 XRD, Band/DOS, Bader·일함수, 포논·상평형도</li>
-            <li>ORCA 6.1.1+ &amp; GOAT 이형태체, 백엔드 검증 Gaussian <code>.gjf</code> 미리보기 및 오프라인 번들</li>
-            <li>전자장 2D 단면·3D 오비탈 등가면, ELF, NCI/RDG, QTAIM, Mayer/Wiberg 결합차수, NTO, ESP, EDA</li>
-          </ul>
-        </article>
-
-        <article class="release-leap-card" data-reveal="up" data-delay="320">
-          <span class="version-pill">03 · Offline Licensing</span>
-          <h3>Ed25519 오프라인 라이선스 &amp; 이전 기준선 보존</h3>
-          <p>초대 코드 또는 오프라인 서명 토큰 1회 활성화 후 macOS Keychain에 저장되어 네트워크 없이 계속 실행됩니다.</p>
-          <ul>
-            <li>macOS 1.3.0(Qt/Cocoa) 및 Windows 0.17.1 기준선의 검증 기록과 캡처는 문서에 그대로 보존</li>
-            <li>과거 배포본의 모든 LGPL·Qt 대응 소스 아카이브와 라이선스 원문 지속 유지</li>
-          </ul>
-          <div class="text-links">
-            <a href="guide.html#workspace-3-4-0">v3.4 상세 가이드 ↗</a>
-            <a href="history.html#macos-v3-4-0">전체 릴리스 연혁 ↗</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
   <section class="section" id="verification">
     <span id="qualification-3-4-0" class="anchor-alias" aria-hidden="true"></span>
     <div class="shell">
       <div class="section-header split" data-reveal="up">
         <div>
-          <p class="eyebrow">04 — Independent Qualification &amp; Accuracy</p>
+          <p class="eyebrow">02 — 공개 표준 시스템 독립 검증 · 정확도</p>
           <h2>독립 과학 검증과 실측 정확도로<br>신뢰할 수 있는 계산 환경을 증명합니다.</h2>
         </div>
         <p class="section-desc">2026-12-04 기준 사전 등록한 수치 게이트와 독립 계산기(ORCA · PySCF · Quantum ESPRESSO · ASE · CP2K)를 대조한 실측 결과입니다. 모든 통과율의 분모와 확인된 실패·한계 사례까지 투명하게 공개합니다.</p>
@@ -435,6 +300,142 @@
       </div>
     </div>
   </section>
+
+  <section class="section" id="features">
+    <div class="shell">
+      <div class="section-header split" data-reveal="up">
+        <div>
+          <p class="eyebrow">03 — Capabilities</p>
+          <h2>하나의 창에서 이어지는<br>6가지 핵심 과학 워크플로우.</h2>
+        </div>
+        <p class="section-desc">구조 편집기, 결정·표면 빌더, 로컬 양자화학 엔진, 원격 HPC SSH 터미널, 고급 전자구조 파서를 흩어진 스크립트 없이 한곳에 통합했습니다.</p>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card" data-reveal="up" data-delay="0">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="M3 7l9 5 9-5"/><path d="M12 22V12"/></svg>
+          </div>
+          <span class="bento-tag">01 · 3D Engine</span>
+          <h3>3D 구조 뷰어 &amp; Volumetric 가시화</h3>
+          <p>Three.js 기반 인터랙티브 3D 렌더링으로 결정과 분자를 탐색하고 편집합니다. FCHK·Cube 이중 로브 오비탈 등가면, 2D 단면 슬라이스부터 Publication Studio와 Path Tracer 고품질 출력까지 지원합니다.</p>
+          <div class="bento-chips"><span>Three.js 3D</span><span>FCHK / Cube</span><span>2D Slice</span><span>Path Tracer</span></div>
+        </article>
+
+        <article class="bento-card" data-reveal="up" data-delay="80">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+          </div>
+          <span class="bento-tag">02 · Solid-State</span>
+          <h3>Materials &amp; Solid-State Studio</h3>
+          <p>10종 표준 결정 프로토타입과 모의 분말 XRD 패턴, Miller 지수 기반 슬랩·표면 빌더, 흡착 및 점결함 모델을 구성합니다. Band/DOS, Bader 전하·일함수(Work Function), 포논·탄성·상평형도 분석을 한 화면에서 다룹니다.</p>
+          <div class="bento-chips"><span>XRD / Miller Slab</span><span>Band / DOS</span><span>Bader · Φ</span><span>Phonon / Phase</span></div>
+        </article>
+
+        <article class="bento-card" data-reveal="up" data-delay="160">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+          </div>
+          <span class="bento-tag">03 · Compute</span>
+          <h3>로컬 계산 &amp; ORCA GOAT</h3>
+          <p>RDKit UFF/MMFF94s 역장과 GFN2-xTB 로컬 계산으로 구조를 빠르게 검토합니다. ORCA 6.1.1+ 및 GOAT 이형태체 탐색과 백엔드 검증 Gaussian 16 <code>.gjf</code> 입력·체크포인트 후처리 워크플로우를 체계적으로 준비합니다.</p>
+          <div class="bento-chips"><span>RDKit / GFN2-xTB</span><span>ORCA 6.1.1+</span><span>GOAT</span><span>Gaussian 16</span></div>
+        </article>
+
+        <article class="bento-card" data-reveal="up" data-delay="240">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+          </div>
+          <span class="bento-tag">04 · Remote HPC</span>
+          <h3>통합 HPC SSH 터미널 &amp; SFTP</h3>
+          <p>작업 탭을 전환해도 끊기지 않는 단일 영구 SSH 터미널과 원격 SFTP 파일 브라우저를 제공합니다. 명시적 연결 로비와 통합 작업 큐 모니터링으로 연구실 클러스터 워크플로우를 안전하게 제어합니다.</p>
+          <div class="bento-chips"><span>Persistent SSH</span><span>SFTP Browser</span><span>Job Queue</span><span>Explicit Connect</span></div>
+        </article>
+
+        <article class="bento-card" data-reveal="up" data-delay="320">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+          </div>
+          <span class="bento-tag">05 · Electronic Structure</span>
+          <h3>고급 전자구조 분석</h3>
+          <p>2D Volume Slice, 3D 오비탈 등가면, ELF, NCI/RDG, QTAIM, Mayer/Wiberg 결합차수, NTO, Politzer ESP, EDA와 Kabsch 구조 Diff를 직관적으로 해석합니다. Gaussian·ORCA·VASP 결과 파서는 모든 수치를 원본 로그의 정확한 행 번호에 연결해 근거를 보존합니다.</p>
+          <div class="bento-chips"><span>ELF · NCI · QTAIM</span><span>Bond Order · NTO</span><span>ESP · EDA</span><span>Source-Line Links</span></div>
+        </article>
+
+        <article class="bento-card" data-reveal="up" data-delay="400">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <span class="bento-tag">06 · Scientific Rigor</span>
+          <h3>과학적 무결성 &amp; 오프라인 우선 설계</h3>
+          <p>원본 구조 파일은 절대 덮어쓰지 않으며(<code>AtomicDocument</code> SHA-256 추적), 미지원 옵션을 임의로 대체하지 않습니다. 이종 계산 방법의 에너지 혼합 비교를 차단하며, 활성화 후 완전 오프라인으로 동작합니다.</p>
+          <div class="bento-chips"><span>Immutable Source</span><span>No Silent Fallback</span><span>Method Guard</span><span>100% Offline</span></div>
+        </article>
+      </div>
+
+      <aside class="research-direction-card" id="research-direction" data-reveal="up" data-delay="120" aria-label="현재 연구 개발 중인 주제">
+        <div>
+          <span class="bento-tag">In Active Research · Separate Academic Track</span>
+          <h3>현재 연구·개발 중인 차세대 주제: 다차원 PES &amp; 구조 탐색</h3>
+          <p>공개 Standard 워크벤치와 별도로, <strong>다차원 퍼텐셜 에너지 표면(PES) 탐색</strong>과 <strong>차세대 이형태체·전역 구조 탐색 워크플로우</strong>를 학술 Research 트랙에서 지속적으로 연구·개발하고 있습니다. 알고리즘 세부 사항과 미공개 검증 집합은 논문 공개 전까지 별도 연구 트랙으로 분리해 관리합니다.</p>
+        </div>
+        <div class="research-direction-meta">
+          <div class="bento-chips"><span>Multidimensional PES</span><span>Structure Search</span><span>Free Research Track</span></div>
+          <a class="button secondary" href="#closed-beta">무료 Research 트랙 안내 <span aria-hidden="true">→</span></a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="history">
+    <div class="shell">
+      <div class="section-header split" data-reveal="up">
+        <div>
+          <p class="eyebrow">04 — Architecture Milestone</p>
+          <h2>CalcLens v3.4.0 · Closed Beta<br>v1.3 Qt/Cocoa에서 Tauri v2로의 도약.</h2>
+        </div>
+        <p class="section-desc">v1.3.0 Qt/Cocoa 데스크톱 기준선에서 검증한 과학적 무결성 원칙을 그대로 계승하면서, 차세대 네이티브 셸·3D 엔진·고체/전자구조 스튜디오로 전면 확장했습니다.</p>
+      </div>
+
+      <div class="release-leap-grid">
+        <article class="release-leap-card accent-card" data-reveal="up" data-delay="0">
+          <span class="version-pill">01 · Architecture</span>
+          <h3>Tauri v2 + React 19 + Three.js + Native Python 3.12</h3>
+          <p>기존 Qt/Cocoa 단일 셸에서 경량 Tauri v2 네이티브 셸, React 19 UI, Three.js 3D 엔진, 그리고 Cython으로 컴파일된 네이티브 Python 3.12 과학 사이드카로 아키텍처를 전환했습니다.</p>
+          <ul>
+            <li>6개 통합 워크스페이스: 3D 뷰어 · 재료·고체 · 서버 · 계산 작업 · GOAT · 데이터 분석</li>
+            <li>한국어·영어 즉시 전환 및 다크/라이트 스튜디오 테마</li>
+          </ul>
+        </article>
+
+        <article class="release-leap-card" data-reveal="up" data-delay="160">
+          <span class="version-pill">02 · Scientific Scope</span>
+          <h3>Materials Studio, ORCA GOAT &amp; 전자구조 분석</h3>
+          <p>분자·결정 편집을 넘어 고체물리·촉매 표면·고급 결합 해석까지 하나의 오프라인 워크벤치에서 이어갑니다.</p>
+          <ul>
+            <li>결정 프로토타입 10종, Miller 슬랩, 분말 XRD, Band/DOS, Bader·일함수, 포논·상평형도</li>
+            <li>ORCA 6.1.1+ &amp; GOAT 이형태체, 백엔드 검증 Gaussian <code>.gjf</code> 미리보기 및 오프라인 번들</li>
+            <li>전자장 2D 단면·3D 오비탈 등가면, ELF, NCI/RDG, QTAIM, Mayer/Wiberg 결합차수, NTO, ESP, EDA</li>
+          </ul>
+        </article>
+
+        <article class="release-leap-card" data-reveal="up" data-delay="320">
+          <span class="version-pill">03 · Offline Licensing</span>
+          <h3>Ed25519 오프라인 라이선스 &amp; 이전 기준선 보존</h3>
+          <p>초대 코드 또는 오프라인 서명 토큰 1회 활성화 후 macOS Keychain에 저장되어 네트워크 없이 계속 실행됩니다.</p>
+          <ul>
+            <li>macOS 1.3.0(Qt/Cocoa) 및 Windows 0.17.1 기준선의 검증 기록과 캡처는 문서에 그대로 보존</li>
+            <li>과거 배포본의 모든 LGPL·Qt 대응 소스 아카이브와 라이선스 원문 지속 유지</li>
+          </ul>
+          <div class="text-links">
+            <a href="guide.html#workspace-3-4-0">v3.4 상세 가이드 ↗</a>
+            <a href="history.html#macos-v3-4-0">전체 릴리스 연혁 ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
 
   <section class="beta-section" id="closed-beta">
     <span id="downloads" class="anchor-alias" aria-hidden="true"></span>

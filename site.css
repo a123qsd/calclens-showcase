@@ -2289,6 +2289,18 @@ html.js-motion [data-reveal].is-visible {
   gap: 12px;
 }
 
+a.metric-pill {
+  text-decoration: none;
+  transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+a.metric-pill:hover,
+a.metric-pill:focus-visible {
+  border-color: var(--border-strong);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fafafa;
+}
+
 @media (max-width: 900px) {
   .research-direction-card {
     grid-template-columns: 1fr;

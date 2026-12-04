@@ -7,7 +7,7 @@
 <meta name="description" content="CalcLens v3.4.0 Closed Beta — Tauri v2, Three.js 3D engine, Materials Studio &amp; Powder XRD, ORCA 6.1.1+ GOAT, and advanced electronic structure analysis (ELF, NCI/RDG, QTAIM, EDA) in one native workbench.">
 <link rel="icon" href="data:,">
 <title>CalcLens v3.4 · One Native Workbench for Atomic Modeling, HPC &amp; Electronic Structure</title>
-<link rel="stylesheet" href="site.css?v=3.5.3">
+<link rel="stylesheet" href="site.css?v=3.5.4">
 <link rel="alternate" hreflang="ko" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
 <script src="site.js?v=3.5.0" defer></script>
@@ -58,8 +58,8 @@
       <div class="metric-strip" aria-label="Key verified specifications" data-reveal="fade" data-delay="320">
         <span class="metric-pill"><strong>100% Free</strong> No Paid Tiers</span>
         <span class="metric-pill"><strong>06</strong> Public Workspaces</span>
-        <span class="metric-pill"><strong>299 / 300</strong> Numerical Gates</span>
-        <span class="metric-pill"><strong>166 / 166</strong> ORCA / PySCF Match</span>
+        <a class="metric-pill" href="#qualification-3-4-0"><strong>299 / 300</strong> Standard Numerical Gates ↓</a>
+        <a class="metric-pill" href="#qualification-3-4-0"><strong>166 / 166</strong> ORCA / PySCF Match ↓</a>
       </div>
     </div>
 
@@ -205,147 +205,12 @@
     </div>
   </section>
 
-  <section class="section" id="features">
-    <div class="shell">
-      <div class="section-header split" data-reveal="up">
-        <div>
-          <p class="eyebrow">02 — Capabilities</p>
-          <h2>Six Core Scientific Workflows<br>Unified in One Window.</h2>
-        </div>
-        <p class="section-desc">Move seamlessly from atomic structure editing and surface construction to local engines, remote HPC clusters, and provenance-linked electronic structure analysis — without juggling disconnected scripts.</p>
-      </div>
-
-      <div class="bento-grid">
-        <article class="bento-card" data-reveal="up" data-delay="0">
-          <div class="bento-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="M3 7l9 5 9-5"/><path d="M12 22V12"/></svg>
-          </div>
-          <span class="bento-tag">01 · 3D Engine</span>
-          <h3>3D Structure Viewer &amp; Volumetric Rendering</h3>
-          <p>Inspect and edit crystals and molecules in an interactive Three.js 3D viewport. Render FCHK and Cube dual-lobe orbital isosurfaces, 2D slice planes, and publication-grade figures with Publication Studio and Path Tracer.</p>
-          <div class="bento-chips"><span>Three.js 3D</span><span>FCHK / Cube</span><span>2D Slice</span><span>Path Tracer</span></div>
-        </article>
-
-        <article class="bento-card" data-reveal="up" data-delay="80">
-          <div class="bento-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
-          </div>
-          <span class="bento-tag">02 · Solid-State</span>
-          <h3>Materials &amp; Solid-State Studio</h3>
-          <p>Generate 10 standard crystal prototypes and live simulated Powder XRD, cleave Miller slabs and surfaces, and build adsorption or point-defect models. Explore Band/DOS, Bader charges, work function, phonons, elasticity, and phase diagrams together.</p>
-          <div class="bento-chips"><span>XRD / Miller Slab</span><span>Band / DOS</span><span>Bader · Φ</span><span>Phonon / Phase</span></div>
-        </article>
-
-        <article class="bento-card" data-reveal="up" data-delay="160">
-          <div class="bento-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
-          </div>
-          <span class="bento-tag">03 · Compute</span>
-          <h3>Local Calculations &amp; ORCA GOAT</h3>
-          <p>Run local CPU calculations with RDKit UFF/MMFF94s and GFN2-xTB. Prepare structured workflows for ORCA 6.1.1+ and GOAT conformer exploration alongside backend-verified Gaussian 16 <code>.gjf</code> inputs and checkpoint postprocessing.</p>
-          <div class="bento-chips"><span>RDKit / GFN2-xTB</span><span>ORCA 6.1.1+</span><span>GOAT</span><span>Gaussian 16</span></div>
-        </article>
-
-        <article class="bento-card" data-reveal="up" data-delay="240">
-          <div class="bento-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
-          </div>
-          <span class="bento-tag">04 · Remote HPC</span>
-          <h3>Integrated HPC SSH Terminal &amp; SFTP</h3>
-          <p>Stay connected through a single persistent SSH terminal that survives tab switches, paired with a remote SFTP file browser, explicit connection lobby, and unified job queue monitoring for laboratory clusters.</p>
-          <div class="bento-chips"><span>Persistent SSH</span><span>SFTP Browser</span><span>Job Queue</span><span>Explicit Connect</span></div>
-        </article>
-
-        <article class="bento-card" data-reveal="up" data-delay="320">
-          <div class="bento-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
-          </div>
-          <span class="bento-tag">05 · Electronic Structure</span>
-          <h3>Advanced Electronic Structure Analysis</h3>
-          <p>Inspect 2D volume slices, 3D orbital isosurfaces, ELF, NCI/RDG, QTAIM, Mayer/Wiberg bond orders, NTO, Politzer ESP, EDA, and Kabsch Structure Diff. Built-in Gaussian, ORCA, and VASP output parsers preserve exact source-line provenance for every energy and convergence metric.</p>
-          <div class="bento-chips"><span>ELF · NCI · QTAIM</span><span>Bond Order · NTO</span><span>ESP · EDA</span><span>Source-Line Links</span></div>
-        </article>
-
-        <article class="bento-card" data-reveal="up" data-delay="400">
-          <div class="bento-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
-          </div>
-          <span class="bento-tag">06 · Scientific Rigor</span>
-          <h3>Scientific Integrity &amp; Offline-First Design</h3>
-          <p>Original structure files are never overwritten (<code>AtomicDocument</code> SHA-256 provenance), unsupported options are never silently substituted, incompatible method energies are never mixed, and the app runs fully offline after activation.</p>
-          <div class="bento-chips"><span>Immutable Source</span><span>No Silent Fallback</span><span>Method Guard</span><span>100% Offline</span></div>
-        </article>
-      </div>
-
-      <aside class="research-direction-card" id="research-direction" data-reveal="up" data-delay="120" aria-label="Active research direction">
-        <div>
-          <span class="bento-tag">In Active Research · Separate Academic Track</span>
-          <h3>Ongoing Research Direction: Multidimensional PES &amp; Structure Search</h3>
-          <p>Alongside the free Standard workbench, we are actively researching and developing <strong>multidimensional potential energy surface (PES) exploration</strong> and <strong>next-generation conformer &amp; global structure-search workflows</strong> in a separate academic Research track. Methodological details and unpublished holdout benchmarks remain sealed until formal publication.</p>
-        </div>
-        <div class="research-direction-meta">
-          <div class="bento-chips"><span>Multidimensional PES</span><span>Structure Search</span><span>Free Research Track</span></div>
-          <a class="button secondary" href="#closed-beta">Free Research Track <span aria-hidden="true">→</span></a>
-        </div>
-      </aside>
-    </div>
-  </section>
-
-  <section class="section" id="history">
-    <div class="shell">
-      <div class="section-header split" data-reveal="up">
-        <div>
-          <p class="eyebrow">03 — Architecture Milestone</p>
-          <h2>CalcLens v3.4.0 · Closed Beta<br>From v1.3 Qt/Cocoa to Tauri v2.</h2>
-        </div>
-        <p class="section-desc">Carrying forward every scientific integrity invariant proven in the v1.3.0 Qt/Cocoa baseline while rebuilding the desktop stack into a modern native 3D, solid-state, and electronic-structure workbench.</p>
-      </div>
-
-      <div class="release-leap-grid">
-        <article class="release-leap-card accent-card" data-reveal="up" data-delay="0">
-          <span class="version-pill">01 · Architecture</span>
-          <h3>Tauri v2 + React 19 + Three.js + Native Python 3.12</h3>
-          <p>Transitions from the v1.3 Qt/Cocoa shell to a lightweight Tauri v2 native shell, React 19 interface, Three.js 3D engine, and a Cython-compiled native Python 3.12 scientific sidecar.</p>
-          <ul>
-            <li>6 Public Workspaces: 3D Viewer · Materials · Server · Compute · GOAT · Analysis</li>
-            <li>Instant Korean / English switching and dark/light studio themes</li>
-          </ul>
-        </article>
-
-        <article class="release-leap-card" data-reveal="up" data-delay="160">
-          <span class="version-pill">02 · Scientific Scope</span>
-          <h3>Materials Studio, ORCA GOAT &amp; Electronic Analysis</h3>
-          <p>Extends molecular and crystal editing into full solid-state modeling, conformer workflows, and deep electronic bonding analysis.</p>
-          <ul>
-            <li>10 crystal prototypes, Miller slabs, live Powder XRD, Band/DOS, Bader/work function, phonons &amp; phase hulls</li>
-            <li>ORCA 6.1.1+ &amp; GOAT conformers, backend-verified Gaussian <code>.gjf</code> preview, and offline job bundles</li>
-            <li>2D volume slices, 3D orbital isosurfaces, ELF, NCI/RDG, QTAIM, Mayer/Wiberg bond orders, NTO, Politzer ESP, and EDA</li>
-          </ul>
-        </article>
-
-        <article class="release-leap-card" data-reveal="up" data-delay="320">
-          <span class="version-pill">03 · Offline Licensing</span>
-          <h3>Ed25519 Offline Licensing &amp; Preserved Baselines</h3>
-          <p>One-time activation with an invite code or offline signed token seals the Ed25519 license in macOS Keychain for offline-first daily use.</p>
-          <ul>
-            <li>Historical macOS 1.3.0 (Qt/Cocoa) and Windows 0.17.1 captures and validation records remain fully documented</li>
-            <li>All historical LGPL/Qt corresponding source archives and license texts remain preserved</li>
-          </ul>
-          <div class="text-links">
-            <a href="guide-en.html#workspace-3-4-0">Explore v3.4 guide ↗</a>
-            <a href="history-en.html#macos-v3-4-0">Full release history ↗</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
   <section class="section" id="verification">
     <span id="qualification-3-4-0" class="anchor-alias" aria-hidden="true"></span>
     <div class="shell">
       <div class="section-header split" data-reveal="up">
         <div>
-          <p class="eyebrow">04 — Independent Qualification &amp; Accuracy</p>
+          <p class="eyebrow">02 — Standard-System Benchmarks &amp; Accuracy</p>
           <h2>Measured Accuracy Against<br>Independent Scientific References.</h2>
         </div>
         <p class="section-desc">Measured as of 2026-12-04 against preregistered numerical gates and independent codes (ORCA, PySCF, Quantum ESPRESSO, ASE, CP2K). Every denominator, failure case, and scope limit is published openly.</p>
@@ -435,6 +300,142 @@
       </div>
     </div>
   </section>
+
+  <section class="section" id="features">
+    <div class="shell">
+      <div class="section-header split" data-reveal="up">
+        <div>
+          <p class="eyebrow">03 — Capabilities</p>
+          <h2>Six Core Scientific Workflows<br>Unified in One Window.</h2>
+        </div>
+        <p class="section-desc">Move seamlessly from atomic structure editing and surface construction to local engines, remote HPC clusters, and provenance-linked electronic structure analysis — without juggling disconnected scripts.</p>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card" data-reveal="up" data-delay="0">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="M3 7l9 5 9-5"/><path d="M12 22V12"/></svg>
+          </div>
+          <span class="bento-tag">01 · 3D Engine</span>
+          <h3>3D Structure Viewer &amp; Volumetric Rendering</h3>
+          <p>Inspect and edit crystals and molecules in an interactive Three.js 3D viewport. Render FCHK and Cube dual-lobe orbital isosurfaces, 2D slice planes, and publication-grade figures with Publication Studio and Path Tracer.</p>
+          <div class="bento-chips"><span>Three.js 3D</span><span>FCHK / Cube</span><span>2D Slice</span><span>Path Tracer</span></div>
+        </article>
+
+        <article class="bento-card" data-reveal="up" data-delay="80">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+          </div>
+          <span class="bento-tag">02 · Solid-State</span>
+          <h3>Materials &amp; Solid-State Studio</h3>
+          <p>Generate 10 standard crystal prototypes and live simulated Powder XRD, cleave Miller slabs and surfaces, and build adsorption or point-defect models. Explore Band/DOS, Bader charges, work function, phonons, elasticity, and phase diagrams together.</p>
+          <div class="bento-chips"><span>XRD / Miller Slab</span><span>Band / DOS</span><span>Bader · Φ</span><span>Phonon / Phase</span></div>
+        </article>
+
+        <article class="bento-card" data-reveal="up" data-delay="160">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+          </div>
+          <span class="bento-tag">03 · Compute</span>
+          <h3>Local Calculations &amp; ORCA GOAT</h3>
+          <p>Run local CPU calculations with RDKit UFF/MMFF94s and GFN2-xTB. Prepare structured workflows for ORCA 6.1.1+ and GOAT conformer exploration alongside backend-verified Gaussian 16 <code>.gjf</code> inputs and checkpoint postprocessing.</p>
+          <div class="bento-chips"><span>RDKit / GFN2-xTB</span><span>ORCA 6.1.1+</span><span>GOAT</span><span>Gaussian 16</span></div>
+        </article>
+
+        <article class="bento-card" data-reveal="up" data-delay="240">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+          </div>
+          <span class="bento-tag">04 · Remote HPC</span>
+          <h3>Integrated HPC SSH Terminal &amp; SFTP</h3>
+          <p>Stay connected through a single persistent SSH terminal that survives tab switches, paired with a remote SFTP file browser, explicit connection lobby, and unified job queue monitoring for laboratory clusters.</p>
+          <div class="bento-chips"><span>Persistent SSH</span><span>SFTP Browser</span><span>Job Queue</span><span>Explicit Connect</span></div>
+        </article>
+
+        <article class="bento-card" data-reveal="up" data-delay="320">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+          </div>
+          <span class="bento-tag">05 · Electronic Structure</span>
+          <h3>Advanced Electronic Structure Analysis</h3>
+          <p>Inspect 2D volume slices, 3D orbital isosurfaces, ELF, NCI/RDG, QTAIM, Mayer/Wiberg bond orders, NTO, Politzer ESP, EDA, and Kabsch Structure Diff. Built-in Gaussian, ORCA, and VASP output parsers preserve exact source-line provenance for every energy and convergence metric.</p>
+          <div class="bento-chips"><span>ELF · NCI · QTAIM</span><span>Bond Order · NTO</span><span>ESP · EDA</span><span>Source-Line Links</span></div>
+        </article>
+
+        <article class="bento-card" data-reveal="up" data-delay="400">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <span class="bento-tag">06 · Scientific Rigor</span>
+          <h3>Scientific Integrity &amp; Offline-First Design</h3>
+          <p>Original structure files are never overwritten (<code>AtomicDocument</code> SHA-256 provenance), unsupported options are never silently substituted, incompatible method energies are never mixed, and the app runs fully offline after activation.</p>
+          <div class="bento-chips"><span>Immutable Source</span><span>No Silent Fallback</span><span>Method Guard</span><span>100% Offline</span></div>
+        </article>
+      </div>
+
+      <aside class="research-direction-card" id="research-direction" data-reveal="up" data-delay="120" aria-label="Active research direction">
+        <div>
+          <span class="bento-tag">In Active Research · Separate Academic Track</span>
+          <h3>Ongoing Research Direction: Multidimensional PES &amp; Structure Search</h3>
+          <p>Alongside the free Standard workbench, we are actively researching and developing <strong>multidimensional potential energy surface (PES) exploration</strong> and <strong>next-generation conformer &amp; global structure-search workflows</strong> in a separate academic Research track. Methodological details and unpublished holdout benchmarks remain sealed until formal publication.</p>
+        </div>
+        <div class="research-direction-meta">
+          <div class="bento-chips"><span>Multidimensional PES</span><span>Structure Search</span><span>Free Research Track</span></div>
+          <a class="button secondary" href="#closed-beta">Free Research Track <span aria-hidden="true">→</span></a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="history">
+    <div class="shell">
+      <div class="section-header split" data-reveal="up">
+        <div>
+          <p class="eyebrow">04 — Architecture Milestone</p>
+          <h2>CalcLens v3.4.0 · Closed Beta<br>From v1.3 Qt/Cocoa to Tauri v2.</h2>
+        </div>
+        <p class="section-desc">Carrying forward every scientific integrity invariant proven in the v1.3.0 Qt/Cocoa baseline while rebuilding the desktop stack into a modern native 3D, solid-state, and electronic-structure workbench.</p>
+      </div>
+
+      <div class="release-leap-grid">
+        <article class="release-leap-card accent-card" data-reveal="up" data-delay="0">
+          <span class="version-pill">01 · Architecture</span>
+          <h3>Tauri v2 + React 19 + Three.js + Native Python 3.12</h3>
+          <p>Transitions from the v1.3 Qt/Cocoa shell to a lightweight Tauri v2 native shell, React 19 interface, Three.js 3D engine, and a Cython-compiled native Python 3.12 scientific sidecar.</p>
+          <ul>
+            <li>6 Public Workspaces: 3D Viewer · Materials · Server · Compute · GOAT · Analysis</li>
+            <li>Instant Korean / English switching and dark/light studio themes</li>
+          </ul>
+        </article>
+
+        <article class="release-leap-card" data-reveal="up" data-delay="160">
+          <span class="version-pill">02 · Scientific Scope</span>
+          <h3>Materials Studio, ORCA GOAT &amp; Electronic Analysis</h3>
+          <p>Extends molecular and crystal editing into full solid-state modeling, conformer workflows, and deep electronic bonding analysis.</p>
+          <ul>
+            <li>10 crystal prototypes, Miller slabs, live Powder XRD, Band/DOS, Bader/work function, phonons &amp; phase hulls</li>
+            <li>ORCA 6.1.1+ &amp; GOAT conformers, backend-verified Gaussian <code>.gjf</code> preview, and offline job bundles</li>
+            <li>2D volume slices, 3D orbital isosurfaces, ELF, NCI/RDG, QTAIM, Mayer/Wiberg bond orders, NTO, Politzer ESP, and EDA</li>
+          </ul>
+        </article>
+
+        <article class="release-leap-card" data-reveal="up" data-delay="320">
+          <span class="version-pill">03 · Offline Licensing</span>
+          <h3>Ed25519 Offline Licensing &amp; Preserved Baselines</h3>
+          <p>One-time activation with an invite code or offline signed token seals the Ed25519 license in macOS Keychain for offline-first daily use.</p>
+          <ul>
+            <li>Historical macOS 1.3.0 (Qt/Cocoa) and Windows 0.17.1 captures and validation records remain fully documented</li>
+            <li>All historical LGPL/Qt corresponding source archives and license texts remain preserved</li>
+          </ul>
+          <div class="text-links">
+            <a href="guide-en.html#workspace-3-4-0">Explore v3.4 guide ↗</a>
+            <a href="history-en.html#macos-v3-4-0">Full release history ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
 
   <section class="beta-section" id="closed-beta">
     <span id="downloads" class="anchor-alias" aria-hidden="true"></span>
