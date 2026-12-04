@@ -2222,6 +2222,38 @@ html.js-motion [data-reveal].is-visible {
   line-height: 1.65;
 }
 
+.landing .qual-table-wrap {
+  margin-top: 24px;
+}
+
+.landing .qual-footnote {
+  margin-top: 16px;
+  margin-bottom: 20px;
+}
+
+.qual-sync-bar {
+  margin-top: 18px;
+  padding: 16px 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: #0d0d10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.qual-sync-bar p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+.qual-sync-bar strong {
+  color: var(--ink);
+}
+
 /* ── Responsive Breakpoints ── */
 @media (max-width: 1080px) {
   .qual-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#09090b"><meta name="description" content="Edit crystal and molecular structures, prepare calculation inputs and inspect the results. CalcLens v3.4 showcase, supported workflows, actual app screenshots and invite-only Closed Beta access."><link rel="icon" href="data:,">
-<title>Features and guide · CalcLens v3.4</title><link rel="stylesheet" href="site.css?v=3.5.0">
+<title>Features and guide · CalcLens v3.4</title><link rel="stylesheet" href="site.css?v=3.5.2">
 <link rel="alternate" hreflang="ko" href="guide.html"><link rel="alternate" hreflang="en" href="guide-en.html">
 <script src="site.js?v=3.5.0" defer></script>
 </head><body class="document-page guide-page">
@@ -11,7 +11,7 @@
 <a class="skip" href="#content">Skip to content</a>
 <header class="mast"><div class="shell mast-inner">
 <a href="en.html" class="brand" aria-label="CalcLens Home"><svg class="brand-mark-svg" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="rgba(255,255,255,0.035)" stroke="rgba(255,255,255,0.18)" stroke-width="1.25"/><path d="M5.5 22.5 13.5 12c1.7-2.1 3.1-2.1 4.6 0.4l2.3 3.3c1.1 1.5 2.5 1.5 4 0.3L26.5 14" stroke="#f4f4f5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="15.8" cy="11.2" r="1.8" fill="#fafafa"/></svg><span>CalcLens</span></a>
-<nav class="nav" aria-label="Main navigation"><a href="en.html#spotlight">Tour</a><a href="en.html#features">Features</a><a href="guide-en.html" aria-current="page">Guide</a><a href="history-en.html">History</a><a href="licenses-en.html">Licenses</a><a href="en.html#support">Support</a></nav>
+<nav class="nav" aria-label="Main navigation"><a href="en.html#spotlight">Tour</a><a href="en.html#features">Features</a><a href="en.html#qualification-3-4-0">Benchmarks</a><a href="guide-en.html" aria-current="page">Guide</a><a href="history-en.html">History</a><a href="licenses-en.html">Licenses</a><a href="en.html#support">Support</a></nav>
 <div class="mast-actions"><nav class="locale" aria-label="Language"><a href="guide.html" lang="ko" hreflang="ko">한국어</a><a href="guide-en.html" lang="en" hreflang="en" class="chosen" aria-current="page">EN</a></nav><a class="nav-cta" href="en.html#closed-beta">Request Beta</a></div>
 </div></header>
 <main id="content"><div class="shell"><section class="page-intro" data-reveal="up"><p class="eyebrow">CalcLens v3.4 / Documentation</p><h1>Features and guide</h1><p class="intro">Explore six authentic English CalcLens v3.4.0 screens (Tauri v2 · Three.js · Materials Studio · 2D/3D electronic fields &amp; orbitals) alongside clearly labeled historical reference guides for macOS 1.3.0 and Windows 0.17.1.</p><div class="text-links"><a href="#workspace-3-4-0">v3.4.0 live screens (6)</a><a href="en.html#closed-beta">Request Closed Beta</a><a href="history-en.html">All updates</a></div></section><section class="section" id="project" data-reveal="up"><div class="section-head"><h2>Why CalcLens?</h2><div><p>A short distance in a CIF only makes sense once you know which atoms and cell images it connects. A Gaussian, ORCA, or VASP energy value is easier to interpret when you can trace the exact geometry and source line that produced it.</p><p>CalcLens keeps selected atoms, coordinates, cell parameters, and source lines together without ever overwriting your original structure files. Reopening a project restores the exact structures and calculation conditions you were reviewing.</p></div></div></section>
@@ -30,32 +30,32 @@
 
   <article class="v34-gallery-card" data-reveal="up" data-delay="80">
     <div class="window-frame compact">
-      <a class="window-body" href="assets/calclens-v34-materials-en.png"><img src="assets/calclens-v34-materials-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Materials &amp; Solid-State Studio showing simulated MoS2 Powder XRD with 40 Bragg peaks and 1.518 g/cm3 density." loading="lazy"></a>
+      <a class="window-body" href="assets/calclens-v34-materials-en.png"><img src="assets/calclens-v34-materials-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Materials &amp; Solid-State Studio showing simulated MoS2 Powder XRD with 40 Bragg peaks and all 9 Materials studios." loading="lazy"></a>
       <div class="frame-meta-bar"><span class="frame-title">02 / MATERIALS STUDIO · MoS₂ POWDER XRD</span><a href="assets/calclens-v34-materials-en.png">Full size ↗</a></div>
     </div>
     <div class="highlight-meta"><span class="version-pill">v3.4.0 · 02 / Materials Studio</span><a href="assets/calclens-v34-materials-en.png">Full size ↗</a></div>
-    <h3>Crystal Prototypes &amp; Live Powder XRD Simulation</h3>
-    <p>Generate 10 standard crystal prototypes or custom JSON sites, then run non-destructive Bragg-Brentano Powder XRD simulations (40 Bragg peaks, 1.518 g/cm³ on MoS₂) with Niggli cell reduction alongside Miller slabs, adsorption, defects, Band/DOS, Bader/work function, phonons, and phase hulls.</p>
+    <h3>Crystal Prototypes, Powder XRD &amp; 9 Materials Studios</h3>
+    <p>Generate 10 standard crystal prototypes and run non-destructive Bragg-Brentano Powder XRD simulations (40 Bragg peaks, 1.518 g/cm³ on MoS₂) alongside Miller slabs, adsorption, defects, Band/DOS, Bader/work function, phonons, phase diagrams, and Advanced Materials (2D heterostructures, Pourbaix, Rietveld, symmetry).</p>
   </article>
 
   <article class="v34-gallery-card" data-reveal="up" data-delay="160">
     <div class="window-frame compact">
-      <a class="window-body" href="assets/calclens-v34-compute-en.png"><img src="assets/calclens-v34-compute-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace displaying Gaussian Input &amp; Jobs with Periodic Single-Point PBC backend-verified gjf preview." loading="lazy"></a>
+      <a class="window-body" href="assets/calclens-v34-compute-en.png"><img src="assets/calclens-v34-compute-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace displaying Gaussian Input &amp; Jobs Periodic Single-Point PBC backend-verified gjf preview and 10 Compute studios." loading="lazy"></a>
       <div class="frame-meta-bar"><span class="frame-title">03 / COMPUTE · GAUSSIAN PBC (.gjf)</span><a href="assets/calclens-v34-compute-en.png">Full size ↗</a></div>
     </div>
     <div class="highlight-meta"><span class="version-pill">v3.4.0 · 03 / Compute Workbench</span><a href="assets/calclens-v34-compute-en.png">Full size ↗</a></div>
-    <h3>Backend-Verified Gaussian .gjf (PBC) &amp; ORCA/xTB/RDKit</h3>
-    <p>Monitor live ORCA, xTB, and RDKit engine availability while preparing local calculations, GOAT conformer runs, or Periodic Single-Point (PBC) Gaussian inputs with live backend-verified <code>.gjf</code> preview and SHA-256 original-file protection.</p>
+    <h3>Gaussian .gjf (PBC), 12-Engine Adapters &amp; 10 Compute Studios</h3>
+    <p>Monitor live ORCA, xTB, and RDKit availability and prepare Periodic Single-Point (PBC) backend-verified <code>.gjf</code> inputs alongside 12-Engine Adapters (VASP, QE, CP2K, MLIP), Reaction &amp; Chemistry, Workflows &amp; HTC, 2D Chem &amp; Similarity, MD/PLUMED/Polymer, MLIP &amp; Calc Cache, and Python Scripting &amp; Plugins.</p>
   </article>
 
   <article class="v34-gallery-card" data-reveal="up" data-delay="240">
     <div class="window-frame compact">
-      <a class="window-body" href="assets/calclens-v34-analysis-en.png"><img src="assets/calclens-v34-analysis-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields showing H2O HOMO homo.cube 2D Volume Slice RdBu heatmap and Planar Average Profile." loading="lazy"></a>
+      <a class="window-body" href="assets/calclens-v34-analysis-en.png"><img src="assets/calclens-v34-analysis-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields showing H2O HOMO homo.cube 2D Volume Slice RdBu heatmap, Planar Average Profile, and 10 Analysis studios." loading="lazy"></a>
       <div class="frame-meta-bar"><span class="frame-title">04 / ELECTRONIC FIELDS · 2D VOLUME SLICE</span><a href="assets/calclens-v34-analysis-en.png">Full size ↗</a></div>
     </div>
     <div class="highlight-meta"><span class="version-pill">v3.4.0 · 04 / Electronic Fields</span><a href="assets/calclens-v34-analysis-en.png">Full size ↗</a></div>
-    <h3>2D Volume Slice Heatmap &amp; Planar Average Profile</h3>
-    <p>Inspect H₂O HOMO (<code>homo.cube</code>), Gaussian FCHK, VASP ELFCAR/CHGCAR, and Molden wavefunctions with RdBu 2D Volume Slice heatmaps and Planar Average Profiles alongside ELF, NCI/RDG, QTAIM, Mayer/Wiberg bond orders, NTO, Politzer ESP, and EDA.</p>
+    <h3>2D Volume Slice Heatmap &amp; 10 Analysis Studios</h3>
+    <p>Inspect H₂O HOMO (<code>homo.cube</code>), Gaussian FCHK, VASP ELFCAR/CHGCAR, and Molden wavefunctions with RdBu 2D Volume Slice heatmaps and Planar Average Profiles alongside ELF, NCI/RDG, QTAIM, bond orders, NTO, Politzer ESP, EDA, NMR/Phonon/BSSE/MO, Thermo &amp; Benchmark, Kabsch diffs, and Results DB.</p>
   </article>
 
   <article class="v34-gallery-card" data-reveal="up" data-delay="320">
@@ -78,7 +78,7 @@
     <p>Activate once via personal invite code (<code>CLB-XXXX-XXXX-XXXX</code>) or offline signed token. The Ed25519 license is stored in macOS Keychain for 100% offline local operation — structures, projects, outputs, and server credentials are never uploaded.</p>
   </article>
 </div>
-<div class="text-links"><a href="history-en.html#macos-v3-4-0">v3.4.0 update history</a><a href="en.html#closed-beta">Apply for Closed Beta ↗</a></div>
+<div class="text-links"><a href="en.html#qualification-3-4-0">Qualification &amp; accuracy table ↗</a><a href="history-en.html#macos-v3-4-0">v3.4.0 update history</a><a href="en.html#closed-beta">Apply for Closed Beta ↗</a></div>
 </section>
 <section class="section workspace-review" id="workspace-1-3-0" data-reveal="up">
 <div class="section-head"><div><span class="historical-badge">Historical Reference · macOS 1.3.0 (Qt/Cocoa)</span><h2>macOS 1.3.0<br>Console, files and results</h2></div><div><p>Resize the console, change file locations and inspect connection states or Gaussian results alongside the structure. Existing documents, calculation drafts and sessions remain in the same workspace.</p><p>Choosing a file location does not connect a shell or submit a research-server job. Connection, disconnection and job execution each use their explicit actions.</p></div></div>

@@ -7,7 +7,7 @@
 <meta name="description" content="CalcLens v3.4.0 Closed Beta — Tauri v2, Three.js 3D engine, Materials Studio &amp; Powder XRD, ORCA 6.1.1+ GOAT, and advanced electronic structure analysis (ELF, NCI/RDG, QTAIM, EDA) in one native workbench.">
 <link rel="icon" href="data:,">
 <title>CalcLens v3.4 · One Native Workbench for Atomic Modeling, HPC &amp; Electronic Structure</title>
-<link rel="stylesheet" href="site.css?v=3.5.1">
+<link rel="stylesheet" href="site.css?v=3.5.2">
 <link rel="alternate" hreflang="ko" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
 <script src="site.js?v=3.5.0" defer></script>
@@ -29,6 +29,7 @@
     <nav class="nav" aria-label="Main navigation">
       <a href="en.html#spotlight">Tour</a>
       <a href="en.html#features">Features</a>
+      <a href="en.html#qualification-3-4-0">Benchmarks</a>
       <a href="guide-en.html">Guide</a>
       <a href="history-en.html">History</a>
       <a href="licenses-en.html">Licenses</a>
@@ -56,9 +57,9 @@
       </div>
       <div class="metric-strip" aria-label="Key verified specifications" data-reveal="fade" data-delay="320">
         <span class="metric-pill"><strong>06</strong> Public Workspaces</span>
-        <span class="metric-pill"><strong>Three.js</strong> 3D Engine</span>
+        <span class="metric-pill"><strong>299 / 300</strong> Numerical Gates</span>
+        <span class="metric-pill"><strong>166 / 166</strong> ORCA / PySCF Match</span>
         <span class="metric-pill"><strong>Ed25519</strong> Offline License</span>
-        <span class="metric-pill"><strong>macOS Apple Silicon</strong> · Tauri v2</span>
       </div>
     </div>
 
@@ -114,43 +115,43 @@
             data-href="assets/calclens-v34-materials-en.png">
             <span class="spotlight-step-num">02 / MATERIALS &amp; POWDER XRD</span>
             <h3>Crystal Prototypes, Miller Slabs &amp; Live Powder XRD</h3>
-            <p>Build 10 standard crystal prototypes (FCC, BCC, HCP, Diamond, Perovskite, Graphene, MoS₂, h-BN) or custom JSON sites, then run Bragg-Brentano Powder XRD simulations (40 Bragg peaks, 1.518 g/cm³ theoretical density on MoS₂) with Niggli cell reduction alongside Miller slabs, adsorption, defects, Band/DOS, Bader, and phonons.</p>
-            <div class="spotlight-step-meta"><span>10 Prototypes</span><span>40 Bragg Peaks</span><span>1.518 g/cm³</span><span>Band · Bader · Phonon</span></div>
+            <p>Build 10 standard crystal prototypes (FCC, BCC, HCP, Diamond, Perovskite, Graphene, MoS₂, h-BN) or custom JSON sites, then run Bragg-Brentano Powder XRD simulations (40 Bragg peaks, 1.518 g/cm³ theoretical density on MoS₂) with Niggli cell reduction alongside Miller slabs, adsorption, defects, Band/DOS, Bader, phonons, phase diagrams, and Advanced Materials (2D heterostructures, Pourbaix, Rietveld, symmetry) across 9 integrated studios.</p>
+            <div class="spotlight-step-meta"><span>9 Materials Studios</span><span>40 Bragg Peaks</span><span>1.518 g/cm³</span><span>Advanced Materials</span></div>
             <figure class="spotlight-mobile-shot">
               <div class="window-frame compact">
-                <a class="window-body" href="assets/calclens-v34-materials-en.png"><img src="assets/calclens-v34-materials-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Materials &amp; Solid-State Studio with simulated MoS2 Powder XRD showing 40 Bragg peaks and 1.518 g/cm3 density" loading="lazy"></a>
+                <a class="window-body" href="assets/calclens-v34-materials-en.png"><img src="assets/calclens-v34-materials-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Materials &amp; Solid-State Studio with simulated MoS2 Powder XRD showing 40 Bragg peaks and all 9 Materials studios" loading="lazy"></a>
                 <div class="frame-meta-bar"><span class="frame-title">02 / MATERIALS &amp; XRD · v3.4.0</span><a href="assets/calclens-v34-materials-en.png">Full size ↗</a></div>
               </div>
             </figure>
           </article>
 
           <article class="spotlight-step" role="listitem" tabindex="0" data-spotlight-step="2"
-            data-title="03 / COMPUTE — GAUSSIAN PBC INPUT &amp; ORCA/xTB/RDKIT"
-            data-caption="Authentic capture · Compute Workspace — Gaussian Input &amp; Jobs, Periodic Single-Point (PBC) backend-verified .gjf &amp; ORCA/xTB/RDKit"
+            data-title="03 / COMPUTE — GAUSSIAN PBC, 12-ENGINE ADAPTERS &amp; WORKFLOWS"
+            data-caption="Authentic capture · Compute Workspace — Periodic Single-Point (PBC) backend-verified .gjf preview alongside 12-Engine Adapters, Reaction, Workflows, 2D Chem, MD/PLUMED, MLIP/Cache &amp; Scripting SDK"
             data-href="assets/calclens-v34-compute-en.png">
-            <span class="spotlight-step-num">03 / COMPUTE &amp; GAUSSIAN / ORCA</span>
-            <h3>Backend-Verified Gaussian .gjf (PBC), ORCA 6.1.1+, xTB &amp; GOAT</h3>
-            <p>Detect local RDKit, GFN2-xTB, and external ORCA 6.1.1+ availability directly in the workspace and orchestrate GOAT conformer workflows. Configure Gaussian Input &amp; Jobs including Periodic Single-Point (PBC) with live backend-verified <code>.gjf</code> preview and SHA-256 original-file protection before exporting offline bundles.</p>
-            <div class="spotlight-step-meta"><span>Verified .gjf</span><span>Periodic PBC</span><span>ORCA 6.1.1+ / GOAT</span><span>SHA-256 Guard</span></div>
+            <span class="spotlight-step-num">03 / COMPUTE &amp; 12-ENGINE HUB</span>
+            <h3>Backend-Verified Gaussian .gjf (PBC), 12-Engine Adapters &amp; Workflows</h3>
+            <p>Detect local RDKit, GFN2-xTB, and ORCA 6.1.1+ availability and prepare Periodic Single-Point (PBC) Gaussian inputs with live backend-verified <code>.gjf</code> preview and SHA-256 protection — alongside 12-Engine Adapters (VASP, QE, CP2K, MLIP), Reaction &amp; Chemistry, Workflows &amp; HTC, 2D Chem &amp; Similarity, MD/PLUMED/Polymer, MLIP &amp; Calc Cache, and the Python Scripting &amp; Plugin SDK.</p>
+            <div class="spotlight-step-meta"><span>Verified .gjf (PBC)</span><span>12-Engine Adapters</span><span>MD · PLUMED · MLIP</span><span>Scripting SDK</span></div>
             <figure class="spotlight-mobile-shot">
               <div class="window-frame compact">
-                <a class="window-body" href="assets/calclens-v34-compute-en.png"><img src="assets/calclens-v34-compute-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace displaying Gaussian Input &amp; Jobs with Periodic Single-Point PBC backend-verified gjf preview" loading="lazy"></a>
+                <a class="window-body" href="assets/calclens-v34-compute-en.png"><img src="assets/calclens-v34-compute-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace displaying Gaussian Input &amp; Jobs Periodic Single-Point PBC backend-verified gjf preview and 10 Compute studios" loading="lazy"></a>
                 <div class="frame-meta-bar"><span class="frame-title">03 / COMPUTE WORKSPACE · v3.4.0</span><a href="assets/calclens-v34-compute-en.png">Full size ↗</a></div>
               </div>
             </figure>
           </article>
 
           <article class="spotlight-step" role="listitem" tabindex="0" data-spotlight-step="3"
-            data-title="04 / ELECTRONIC FIELDS — H₂O HOMO 2D SLICE &amp; 3D ORBITALS"
-            data-caption="Authentic capture · Electronic Fields — H₂O HOMO (homo.cube) 2D Volume Slice RdBu heatmap + Planar Average Profile"
+            data-title="04 / ELECTRONIC FIELDS — H₂O HOMO 2D SLICE &amp; 10 ANALYSIS STUDIOS"
+            data-caption="Authentic capture · Electronic Fields — H₂O HOMO (homo.cube) 2D Volume Slice RdBu heatmap, Planar Average Profile &amp; all 10 Analysis studios"
             data-href="assets/calclens-v34-analysis-en.png">
-            <span class="spotlight-step-num">04 / ELECTRONIC FIELDS &amp; 2D/3D ORBITALS</span>
-            <h3>2D Volume Slices, 3D Orbital Isosurfaces &amp; Bonding Analysis</h3>
-            <p>Inspect Gaussian Cube (<code>homo.cube</code>), FCHK, VASP ELFCAR/CHGCAR, and Molden wavefunctions with 2D Volume Slice RdBu heatmaps, Planar Average Profiles, and dual-lobe 3D orbital isosurfaces. Extend into ELF, NCI/RDG, QTAIM, Mayer/Wiberg bond orders, TD-DFT/NTO, Politzer ESP, EDA, and Kabsch structural diffs.</p>
-            <div class="spotlight-step-meta"><span>2D RdBu Slice</span><span>Planar Profile</span><span>3D HOMO Isosurface</span><span>ELF · NCI · QTAIM</span></div>
+            <span class="spotlight-step-num">04 / ELECTRONIC FIELDS &amp; 10 ANALYSIS STUDIOS</span>
+            <h3>2D Volume Slices, 3D Orbital Isosurfaces &amp; Spectroscopy Suite</h3>
+            <p>Inspect Gaussian Cube (<code>homo.cube</code>), FCHK, VASP ELFCAR/CHGCAR, and Molden wavefunctions with 2D Volume Slice RdBu heatmaps and Planar Average Profiles. Extend across 10 integrated studios: ELF, NCI/RDG, QTAIM, bond orders, TD-DFT/NTO, Politzer ESP, EDA, NMR/Phonon/BSSE/MO, Thermo &amp; Benchmark, Kabsch diffs, Results DB, and publication figures.</p>
+            <div class="spotlight-step-meta"><span>2D RdBu Slice</span><span>ELF · NCI · QTAIM</span><span>NMR · BSSE · MO</span><span>Results DB</span></div>
             <figure class="spotlight-mobile-shot">
               <div class="window-frame compact">
-                <a class="window-body" href="assets/calclens-v34-analysis-en.png"><img src="assets/calclens-v34-analysis-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields showing H2O HOMO homo.cube 2D Volume Slice RdBu heatmap and Planar Average Profile" loading="lazy"></a>
+                <a class="window-body" href="assets/calclens-v34-analysis-en.png"><img src="assets/calclens-v34-analysis-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields showing H2O HOMO homo.cube 2D Volume Slice RdBu heatmap, Planar Average Profile, and 10 Analysis studios" loading="lazy"></a>
                 <div class="frame-meta-bar"><span class="frame-title">04 / ELECTRONIC FIELDS · v3.4.0</span><a href="assets/calclens-v34-analysis-en.png">Full size ↗</a></div>
               </div>
             </figure>
@@ -177,9 +178,9 @@
           <div class="window-frame spotlight-stage">
             <a class="window-body spotlight-stage-body" href="assets/calclens-v34-viewer-en.png" data-spotlight-stage-link aria-label="View CalcLens v3.4.0 3D Viewer at full size">
               <img class="spotlight-layer is-active" data-spotlight-layer="0" src="assets/calclens-v34-viewer-en.png" width="1024" height="637" alt="CalcLens v3.4.0 English 3D Viewer — MoS2 3x3x1 crystal and cell parameters">
-              <img class="spotlight-layer" data-spotlight-layer="1" src="assets/calclens-v34-materials-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Materials Studio — simulated MoS2 Powder XRD with 40 Bragg peaks and 1.518 g/cm3 density" loading="lazy">
-              <img class="spotlight-layer" data-spotlight-layer="2" src="assets/calclens-v34-compute-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace — Gaussian Input &amp; Jobs Periodic Single-Point PBC backend-verified gjf preview" loading="lazy">
-              <img class="spotlight-layer" data-spotlight-layer="3" src="assets/calclens-v34-analysis-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields — H2O HOMO homo.cube 2D Volume Slice RdBu heatmap and Planar Average Profile" loading="lazy">
+              <img class="spotlight-layer" data-spotlight-layer="1" src="assets/calclens-v34-materials-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Materials Studio — simulated MoS2 Powder XRD with 40 Bragg peaks and all 9 Materials studios" loading="lazy">
+              <img class="spotlight-layer" data-spotlight-layer="2" src="assets/calclens-v34-compute-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace — Gaussian Input &amp; Jobs Periodic Single-Point PBC backend-verified gjf preview and 10 Compute studios" loading="lazy">
+              <img class="spotlight-layer" data-spotlight-layer="3" src="assets/calclens-v34-analysis-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields — H2O HOMO homo.cube 2D Volume Slice RdBu heatmap, Planar Average Profile, and 10 Analysis studios" loading="lazy">
               <img class="spotlight-layer" data-spotlight-layer="4" src="assets/calclens-v34-activation-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Closed Beta Activation — invite code and offline Ed25519 token UI" loading="lazy">
             </a>
             <div class="spotlight-stage-footer">
@@ -328,43 +329,95 @@
   </section>
 
   <section class="section" id="verification">
+    <span id="qualification-3-4-0" class="anchor-alias" aria-hidden="true"></span>
     <div class="shell">
       <div class="section-header split" data-reveal="up">
         <div>
-          <p class="eyebrow">04 — Verification &amp; Scope</p>
-          <h2>Backed by Automated Tests<br>and Clear Scientific Scope.</h2>
+          <p class="eyebrow">04 — Independent Qualification &amp; Accuracy</p>
+          <h2>Measured Accuracy Against<br>Independent Scientific References.</h2>
         </div>
-        <p class="section-desc">Instead of inflated benchmarks, we publish concrete automated test coverage, offline license resilience checks, and preserved validation records from earlier releases.</p>
+        <p class="section-desc">Measured as of 2026-12-04 against preregistered numerical gates and independent codes (ORCA, PySCF, Quantum ESPRESSO, ASE, CP2K). Every denominator, failure case, and scope limit is published openly.</p>
       </div>
 
       <div class="trust-stats">
         <div class="trust-stat" data-reveal="up" data-delay="0">
           <div class="trust-value accent">299 / 300</div>
-          <div class="trust-label">Scientific Numerical Gates (99.7%)</div>
-          <div class="trust-sub">320 distinct inputs: 299 numerical &amp; 20 parser passes (1 ELF 25³ failure disclosed; passed at ≥33³)</div>
+          <div class="trust-label">Numerical Reference Gates (99.7%)</div>
+          <div class="trust-sub">320 distinct scientific inputs: 299 numerical &amp; 20 parser passes (1 ELF 25³ failure disclosed; passed at ≥33³)</div>
         </div>
         <div class="trust-stat" data-reveal="up" data-delay="80">
           <div class="trust-value">166 / 166</div>
           <div class="trust-label">Quantum Cross-Checks (100%)</div>
-          <div class="trust-sub">Matched-theory, matched-basis ORCA/PySCF agreement plus 72/72 Quantum ESPRESSO output matches</div>
+          <div class="trust-sub">Exact matched-theory, matched-basis agreement across independent ORCA &amp; PySCF runs (173 ORCA normal exits)</div>
         </div>
         <div class="trust-stat" data-reveal="up" data-delay="160">
-          <div class="trust-value">192 + 136</div>
-          <div class="trust-label">Project &amp; Desktop UI Tests</div>
-          <div class="trust-sub">192 project compatibility tests, 136 desktop UI checks, and 9 Tauri Rust runtime tests passed</div>
+          <div class="trust-value">72 / 72</div>
+          <div class="trust-label">Materials &amp; QE Verification (100%)</div>
+          <div class="trust-sub">72 Quantum ESPRESSO runs matched raw outputs · 7 crystal lattices passed · Si 48-mode phonon max delta 0.01196 THz</div>
         </div>
         <div class="trust-stat" data-reveal="up" data-delay="240">
           <div class="trust-value">721 / 721</div>
           <div class="trust-label">6h Stability &amp; Offline E2E</div>
-          <div class="trust-sub">6-hour continuous health checks (721/721) plus Ed25519 offline license outage continuity</div>
+          <div class="trust-sub">6-hour continuous health checks (721/721), frozen-build 1h live checks (121/121) &amp; Ed25519 offline resilience</div>
         </div>
       </div>
 
-      <div class="scope-banner" data-reveal="up" data-delay="160">
+      <div class="qual-table-wrap" data-reveal="up" data-delay="120">
+        <table class="qual-table">
+          <thead>
+            <tr>
+              <th>Benchmark Track</th>
+              <th>Measured Accuracy &amp; Pass Rate</th>
+              <th>Reference Scope, Failures &amp; Limits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Scientific Numerical Qualification</td>
+              <td><strong>299 / 300</strong> numerical gates (99.7%)<br>Parser checks <strong>20 / 20</strong> · Repeat runs <strong>16 / 16</strong></td>
+              <td>Initial 25³-grid ELF failure is retained as a failure; separate verification confirmed recovery on grids of 33³ and above.</td>
+            </tr>
+            <tr>
+              <td>High-Accuracy Quantum Chemistry</td>
+              <td>Matched-theory / basis <strong>166 / 166 (100%)</strong><br>DLPNO–CCSD(T) approx <strong>5 / 7</strong> (7 / 7 with TightPNO T₁)</td>
+              <td>173 ORCA runs terminated normally. Both DLPNO-T₀ tolerance misses remain visible alongside the TightPNO T₁ supplement.</td>
+            </tr>
+            <tr>
+              <td>Materials, Lattices &amp; Phonons</td>
+              <td>QE runs &amp; output match <strong>72 / 72 (100%)</strong><br><strong>7 / 7</strong> crystal lattices · Si 48-mode max delta <strong>0.01196 THz</strong></td>
+              <td>CP2K converged 6/7 under default settings (MoS₂ converged via alternate minimizer supplement); 4 high-res timeout retries recovered.</td>
+            </tr>
+            <tr>
+              <td>Periodicity &amp; Engine Precision</td>
+              <td>37° rotated Ar pair: <strong>−0.010128736 eV</strong> (matches analytic)<br>Skewed triclinic MSD: <strong>1.1365 Å²</strong> (matches ASE)</td>
+              <td>Held-out periodicity probes caught and fixed LAMMPS rotated-cell transforms and skewed triclinic minimum-image wrapping.</td>
+            </tr>
+            <tr>
+              <td>Large Volumetric &amp; Trajectories</td>
+              <td>512³ Cube (1.208 GB) analytic field: <strong>0 sample error</strong><br>10.00 GB XYZ (64,206 frames): index <strong>122.05s</strong> · read <strong>1.14s</strong></td>
+              <td>512³ preview 20.84s, planar profile 23.77s (Linux CPU). Zero full-file upload during browser streaming indexing.</td>
+            </tr>
+            <tr>
+              <td>Force-Field &amp; OOD Boundary</td>
+              <td>In-family held-out structures: <strong>14 / 14</strong> passed<br>Compressed OOD Ar₂ (10): force RMSE <strong>0.5065 eV/Å</strong></td>
+              <td>Out-of-distribution compression errors are explicitly recorded to prevent overconfidence outside trained domains.</td>
+            </tr>
+            <tr>
+              <td>v3.4 Compatibility &amp; Offline Auth</td>
+              <td>Projects <strong>192 / 192</strong> · UI <strong>136 / 136</strong> · Rust <strong>9 / 9</strong><br>Ed25519 auth, race &amp; outage E2E: <strong>100% pass</strong></td>
+              <td>Verified offline continuity during server outage, 16-thread concurrent invite-code race lock, and 0 private-module leaks in Public builds.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="qual-footnote" data-reveal="up" data-delay="160"><strong>Scope &amp; Integrity Notice:</strong> All figures above reflect measured results on registered finite benchmark sets under stated engines and tolerances as of 2026-12-04. Gaussian and VASP native runs were not executed due to external license restrictions (verified via parsers and fixtures). Known limits — including off-diagonal silicon transport interpolation, low-resolution 25³ ELF grids, and non-guarantee of global minima — are preserved openly. Separate unpublished research holdout sets remain sealed and excluded from public claims.</p>
+
+      <div class="scope-banner" data-reveal="up" data-delay="200">
         <p><strong>Scientific scope notice:</strong> External engines such as Gaussian and ORCA require separate licenses and installations. Saving an input or job folder never starts or submits a calculation automatically. Energies from distinct method families (force field, xTB, DFT) are never mixed in rankings, and optimizer convergence does not establish a global minimum.</p>
         <div class="text-links">
-          <a href="history-en.html#qualification-3-4-0">Full qualification &amp; accuracy table (2026-12-04) ↗</a>
-          <a href="history-en.html">macOS &amp; Windows validation history ↗</a>
+          <a href="history-en.html#qualification-3-4-0">Full benchmark &amp; release archive ↗</a>
+          <a href="guide-en.html#workspace-3-4-0">v3.4.0 screens &amp; guide ↗</a>
           <a href="licenses-en.html">Licenses &amp; LGPL sources ↗</a>
         </div>
       </div>

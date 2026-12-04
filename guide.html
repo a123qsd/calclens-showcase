@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#09090b"><meta name="description" content="결정·분자 구조 편집부터 계산 입력 준비와 결과 검토까지. CalcLens v3.4 지원 범위, 실제 앱 화면과 초대 기반 Closed Beta 안내."><link rel="icon" href="data:,">
-<title>기능과 사용 안내 · CalcLens v3.4</title><link rel="stylesheet" href="site.css?v=3.5.0">
+<title>기능과 사용 안내 · CalcLens v3.4</title><link rel="stylesheet" href="site.css?v=3.5.2">
 <link rel="alternate" hreflang="ko" href="guide.html"><link rel="alternate" hreflang="en" href="guide-en.html">
 <script src="site.js?v=3.5.0" defer></script>
 </head><body class="document-page guide-page">
@@ -11,7 +11,7 @@
 <a class="skip" href="#content">본문으로</a>
 <header class="mast"><div class="shell mast-inner">
 <a href="index.html" class="brand" aria-label="CalcLens 홈"><svg class="brand-mark-svg" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="rgba(255,255,255,0.035)" stroke="rgba(255,255,255,0.18)" stroke-width="1.25"/><path d="M5.5 22.5 13.5 12c1.7-2.1 3.1-2.1 4.6 0.4l2.3 3.3c1.1 1.5 2.5 1.5 4 0.3L26.5 14" stroke="#f4f4f5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="15.8" cy="11.2" r="1.8" fill="#fafafa"/></svg><span>CalcLens</span></a>
-<nav class="nav" aria-label="주 메뉴"><a href="index.html#spotlight">둘러보기</a><a href="index.html#features">기능</a><a href="guide.html" aria-current="page">가이드</a><a href="history.html">연혁</a><a href="licenses.html">라이선스</a><a href="index.html#support">Support</a></nav>
+<nav class="nav" aria-label="주 메뉴"><a href="index.html#spotlight">둘러보기</a><a href="index.html#features">기능</a><a href="index.html#qualification-3-4-0">검증</a><a href="guide.html" aria-current="page">가이드</a><a href="history.html">연혁</a><a href="licenses.html">라이선스</a><a href="index.html#support">Support</a></nav>
 <div class="mast-actions"><nav class="locale" aria-label="언어 전환"><a href="guide.html" lang="ko" hreflang="ko" class="chosen" aria-current="page">한국어</a><a href="guide-en.html" lang="en" hreflang="en">EN</a></nav><a class="nav-cta" href="index.html#closed-beta">베타 신청</a></div>
 </div></header>
 <main id="content"><div class="shell"><section class="page-intro" data-reveal="up"><p class="eyebrow">CalcLens v3.4 / 문서</p><h1>기능과 사용 안내</h1><p class="intro">최신 CalcLens v3.4.0(Tauri v2 · Three.js · Materials Studio · 전자장·3D 오비탈 및 고급 전자구조 분석) 실제 화면 6종부터 과거 macOS 1.3.0·Windows 0.17.1 기준선의 참고 가이드까지 버전별로 구분해 안내합니다.</p><div class="text-links"><a href="#workspace-3-4-0">v3.4.0 실제 화면 6종</a><a href="index.html#closed-beta">베타 신청</a><a href="history.html">전체 연혁</a></div></section><section class="section" id="project" data-reveal="up"><div class="section-head"><h2>왜 만들었나요?</h2><div><p>CIF에서 짧은 원자 간 거리를 발견하면 어느 원자를 골랐는지, 이웃 셀의 이미지인지 알아야 그 값을 해석할 수 있습니다. Gaussian·ORCA·VASP 계산에서도 에너지 한 줄이 어느 구조에 해당하는지 찾아야 합니다.</p><p>CalcLens는 원자 선택, 좌표, 셀 파라미터와 원본 결과 행을 함께 보여줍니다. 원본 구조 파일을 덮어쓰지 않으며 프로젝트를 다시 열면 그때 확인한 구조와 계산 조건을 이어서 볼 수 있습니다.</p></div></div></section>
@@ -30,32 +30,32 @@
 
   <article class="v34-gallery-card" data-reveal="up" data-delay="80">
     <div class="window-frame compact">
-      <a class="window-body" href="assets/calclens-v34-materials-en.png"><img src="assets/calclens-v34-materials-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Materials &amp; Solid-State Studio 시뮬레이션 MoS2 분말 XRD 40개 Bragg 피크 및 1.518 g/cm3 이론 밀도 화면" loading="lazy"></a>
+      <a class="window-body" href="assets/calclens-v34-materials-en.png"><img src="assets/calclens-v34-materials-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Materials &amp; Solid-State Studio 시뮬레이션 MoS2 분말 XRD 40개 Bragg 피크 및 9개 재료 스튜디오 화면" loading="lazy"></a>
       <div class="frame-meta-bar"><span class="frame-title">02 / MATERIALS STUDIO · MoS₂ POWDER XRD</span><a href="assets/calclens-v34-materials-en.png">원본 ↗</a></div>
     </div>
     <div class="highlight-meta"><span class="version-pill">v3.4.0 · 02 / Materials Studio</span><a href="assets/calclens-v34-materials-en.png">원본 보기 ↗</a></div>
-    <h3>결정 프로토타입 생성 &amp; 실시간 분말 XRD</h3>
-    <p>10종 표준 결정 프로토타입과 사용자 정의 Sites를 생성하고, MoS₂ 시뮬레이션 분말 XRD(40개 Bragg 피크, 이론 밀도 1.518 g/cm³)와 Niggli 환원셀을 원본 비파괴로 계산합니다. Miller 슬랩, 흡착·결함, Band/DOS, Bader·일함수, 포논·상평형도로 바로 이어집니다.</p>
+    <h3>결정 프로토타입, 분말 XRD &amp; 9개 재료 스튜디오</h3>
+    <p>10종 표준 결정 프로토타입과 MoS₂ 시뮬레이션 분말 XRD(40개 Bragg 피크, 1.518 g/cm³)를 원본 비파괴로 계산합니다. Miller 슬랩, 흡착·결함, Band/DOS, Bader·일함수, 포논·상평형도와 Advanced Materials(2D 이종접합·Pourbaix·Rietveld·대칭성)까지 9개 재료 스튜디오를 제공합니다.</p>
   </article>
 
   <article class="v34-gallery-card" data-reveal="up" data-delay="160">
     <div class="window-frame compact">
-      <a class="window-body" href="assets/calclens-v34-compute-en.png"><img src="assets/calclens-v34-compute-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace Gaussian Input &amp; Jobs 주기 단일점 PBC 백엔드 검증 gjf 미리보기 화면" loading="lazy"></a>
+      <a class="window-body" href="assets/calclens-v34-compute-en.png"><img src="assets/calclens-v34-compute-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace Gaussian Input &amp; Jobs 주기 단일점 PBC 백엔드 검증 gjf 미리보기 및 10개 계산 스튜디오 화면" loading="lazy"></a>
       <div class="frame-meta-bar"><span class="frame-title">03 / COMPUTE · GAUSSIAN PBC (.gjf)</span><a href="assets/calclens-v34-compute-en.png">원본 ↗</a></div>
     </div>
     <div class="highlight-meta"><span class="version-pill">v3.4.0 · 03 / Compute Workbench</span><a href="assets/calclens-v34-compute-en.png">원본 보기 ↗</a></div>
-    <h3>백엔드 검증 Gaussian .gjf (PBC) &amp; ORCA·xTB·RDKit</h3>
-    <p>ORCA·xTB·RDKit 엔진 상태를 실시간 확인하고 로컬 분자 계산, Gaussian 입력·작업, 통합 작업 큐를 관리합니다. 주기 단일점(PBC)을 포함한 백엔드 검증 <code>.gjf</code>를 즉시 검토하고 원본 보호(SHA-256)를 유지한 채 오프라인 번들로 내보냅니다.</p>
+    <h3>Gaussian .gjf (PBC), 12-엔진 어댑터 &amp; 10개 계산 스튜디오</h3>
+    <p>ORCA·xTB·RDKit 로컬 분자 계산과 주기 단일점(PBC) 백엔드 검증 <code>.gjf</code> 미리보기 외에도 12-엔진 어댑터(VASP·QE·CP2K·MLIP), 반응·ONIOM, Workflows &amp; HTC, 2D 화학·유사도, MD·PLUMED·고분자, MLIP &amp; 캐시, Python 스크립팅 SDK와 통합 큐를 한곳에서 다룹니다.</p>
   </article>
 
   <article class="v34-gallery-card" data-reveal="up" data-delay="240">
     <div class="window-frame compact">
-      <a class="window-body" href="assets/calclens-v34-analysis-en.png"><img src="assets/calclens-v34-analysis-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields H2O HOMO homo.cube 2D Volume Slice RdBu 히트맵 및 Planar Average Profile 화면" loading="lazy"></a>
+      <a class="window-body" href="assets/calclens-v34-analysis-en.png"><img src="assets/calclens-v34-analysis-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields H2O HOMO homo.cube 2D Volume Slice RdBu 히트맵, Planar Average Profile 및 10개 분석 스튜디오 화면" loading="lazy"></a>
       <div class="frame-meta-bar"><span class="frame-title">04 / ELECTRONIC FIELDS · 2D VOLUME SLICE</span><a href="assets/calclens-v34-analysis-en.png">원본 ↗</a></div>
     </div>
     <div class="highlight-meta"><span class="version-pill">v3.4.0 · 04 / Electronic Fields</span><a href="assets/calclens-v34-analysis-en.png">원본 보기 ↗</a></div>
-    <h3>전자장 2D 단면 슬라이스 &amp; 평면 평균 프로파일</h3>
-    <p>H₂O HOMO(<code>homo.cube</code>) 등 Gaussian Cube·FCHK 및 VASP CHGCAR/ELFCAR 부피 데이터를 RdBu 컬러맵 기반 2D Volume Slice 히트맵과 Planar Average 프로파일로 정밀하게 분석합니다. ELF, NCI/RDG, QTAIM, 결합차수, NTO, Politzer ESP와 EDA도 함께 제공합니다.</p>
+    <h3>전자장 2D 단면 슬라이스 &amp; 10개 분석 스튜디오</h3>
+    <p>H₂O HOMO(<code>homo.cube</code>) 등 Gaussian Cube·FCHK·VASP 부피 데이터를 RdBu 2D Volume Slice와 Planar Average 프로파일로 분석합니다. ELF·NCI/RDG·QTAIM·NTO·EDA, NMR·포논·BSSE·MO, 열화학·벤치마크, Kabsch 구조 Diff, Results DB와 논문 도판 내보내기를 모두 지원합니다.</p>
   </article>
 
   <article class="v34-gallery-card" data-reveal="up" data-delay="320">
@@ -78,7 +78,7 @@
     <p>발급받은 초대 코드(<code>CLB-XXXX-XXXX-XXXX</code>) 또는 오프라인 서명 토큰으로 1회 활성화하면 macOS Keychain에 안전하게 저장됩니다. 활성화 이후에는 네트워크 연결 없이 로컬에서 계속 실행되며, 분자 구조·프로젝트·계산 출력·SSH 자격 증명은 외부로 일절 전송되지 않습니다.</p>
   </article>
 </div>
-<div class="text-links"><a href="history.html#macos-v3-4-0">v3.4.0 업데이트 기록</a><a href="index.html#closed-beta">Closed Beta 참여 신청 ↗</a></div>
+<div class="text-links"><a href="index.html#qualification-3-4-0">독립 검증·정확도 표 ↗</a><a href="history.html#macos-v3-4-0">v3.4.0 업데이트 기록</a><a href="index.html#closed-beta">Closed Beta 참여 신청 ↗</a></div>
 </section>
 <section class="section workspace-review" id="workspace-1-3-0" data-reveal="up">
 <div class="section-head"><div><span class="historical-badge">과거 기준선 참고 · macOS 1.3.0 (Qt/Cocoa)</span><h2>macOS 1.3.0<br>콘솔·파일·결과를 이어서</h2></div><div><p>구조를 보던 창에서 콘솔 크기와 파일 위치를 바꾸고, 서버 연결 상태와 Gaussian 결과를 확인합니다. 기존 구조·문서·계산 초안과 세션은 같은 작업공간에 유지합니다.</p><p>파일 위치나 서버 프로필을 고르는 것만으로 셸을 연결하거나 계산을 제출하지 않습니다. 연결·해제와 작업 실행은 각각의 명시적인 동작을 사용합니다.</p></div></div>

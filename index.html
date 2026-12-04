@@ -7,7 +7,7 @@
 <meta name="description" content="CalcLens v3.4.0 Closed Beta — Tauri v2, Three.js 3D 엔진, Materials Studio·분말 XRD, ORCA 6.1.1+ GOAT, 고급 전자구조 분석(ELF·NCI·QTAIM·EDA)을 하나의 네이티브 워크벤치에서.">
 <link rel="icon" href="data:,">
 <title>CalcLens v3.4 · 결정·분자 모델링과 HPC 계산을 하나의 네이티브 워크벤치에서</title>
-<link rel="stylesheet" href="site.css?v=3.5.1">
+<link rel="stylesheet" href="site.css?v=3.5.2">
 <link rel="alternate" hreflang="ko" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
 <script src="site.js?v=3.5.0" defer></script>
@@ -29,6 +29,7 @@
     <nav class="nav" aria-label="주 메뉴">
       <a href="index.html#spotlight">둘러보기</a>
       <a href="index.html#features">기능</a>
+      <a href="index.html#qualification-3-4-0">검증</a>
       <a href="guide.html">가이드</a>
       <a href="history.html">연혁</a>
       <a href="licenses.html">라이선스</a>
@@ -56,9 +57,9 @@
       </div>
       <div class="metric-strip" aria-label="핵심 사양 요약" data-reveal="fade" data-delay="320">
         <span class="metric-pill"><strong>06</strong> Public Workspaces</span>
-        <span class="metric-pill"><strong>Three.js</strong> 3D Engine</span>
+        <span class="metric-pill"><strong>299 / 300</strong> Numerical Gates</span>
+        <span class="metric-pill"><strong>166 / 166</strong> ORCA / PySCF Match</span>
         <span class="metric-pill"><strong>Ed25519</strong> Offline License</span>
-        <span class="metric-pill"><strong>macOS Apple Silicon</strong> · Tauri v2</span>
       </div>
     </div>
 
@@ -114,43 +115,43 @@
             data-href="assets/calclens-v34-materials-en.png">
             <span class="spotlight-step-num">02 / MATERIALS &amp; POWDER XRD</span>
             <h3>결정 프로토타입, Miller 슬랩 &amp; 실시간 분말 XRD</h3>
-            <p>FCC·BCC·HCP·페로브스카이트·그래핀·MoS₂·h-BN 등 10종 표준 결정 프로토타입과 사용자 정의 Sites를 즉시 생성합니다. MoS₂ 시뮬레이션 분말 XRD(40개 Bragg 피크, 이론 밀도 1.518 g/cm³), Niggli 환원셀, Miller 슬랩·흡착·결함·Band/DOS·Bader·포논까지 한 스튜디오에 통합했습니다.</p>
-            <div class="spotlight-step-meta"><span>10 Prototypes</span><span>40 Bragg Peaks</span><span>1.518 g/cm³</span><span>Band · Bader · Phonon</span></div>
+            <p>FCC·BCC·HCP·페로브스카이트·그래핀·MoS₂·h-BN 등 10종 표준 결정 프로토타입과 사용자 정의 Sites를 즉시 생성합니다. MoS₂ 시뮬레이션 분말 XRD(40개 Bragg 피크, 이론 밀도 1.518 g/cm³), Niggli 환원셀, Miller 슬랩·흡착·결함·Band/DOS·Bader·포논과 Advanced Materials(2D 이종접합·Pourbaix·Rietveld·대칭성)까지 9개 재료 스튜디오를 한곳에 통합했습니다.</p>
+            <div class="spotlight-step-meta"><span>9 Materials Studios</span><span>40 Bragg Peaks</span><span>1.518 g/cm³</span><span>Advanced Materials</span></div>
             <figure class="spotlight-mobile-shot">
               <div class="window-frame compact">
-                <a class="window-body" href="assets/calclens-v34-materials-en.png"><img src="assets/calclens-v34-materials-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Materials & Solid-State Studio 시뮬레이션 MoS2 분말 XRD 40개 Bragg 피크 화면" loading="lazy"></a>
+                <a class="window-body" href="assets/calclens-v34-materials-en.png"><img src="assets/calclens-v34-materials-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Materials & Solid-State Studio 시뮬레이션 MoS2 분말 XRD 40개 Bragg 피크 및 9개 재료 스튜디오 화면" loading="lazy"></a>
                 <div class="frame-meta-bar"><span class="frame-title">02 / MATERIALS &amp; XRD · v3.4.0</span><a href="assets/calclens-v34-materials-en.png">원본 ↗</a></div>
               </div>
             </figure>
           </article>
 
           <article class="spotlight-step" role="listitem" tabindex="0" data-spotlight-step="2"
-            data-title="03 / COMPUTE — GAUSSIAN PBC INPUT &amp; ORCA/xTB/RDKIT"
-            data-caption="실제 캡처 · Compute Workspace — Gaussian 입력·작업, 주기 단일점(PBC) 백엔드 검증 .gjf 미리보기 및 ORCA·xTB·RDKit 상태"
+            data-title="03 / COMPUTE — GAUSSIAN PBC, 12-ENGINE ADAPTERS &amp; WORKFLOWS"
+            data-caption="실제 캡처 · Compute Workspace — 주기 단일점(PBC) 백엔드 검증 .gjf 미리보기, 12-엔진 어댑터, 반응·워크플로우·2D·MD·MLIP·스크립팅 스튜디오"
             data-href="assets/calclens-v34-compute-en.png">
-            <span class="spotlight-step-num">03 / COMPUTE &amp; GAUSSIAN / ORCA</span>
-            <h3>백엔드 검증 Gaussian .gjf (PBC) &amp; ORCA·xTB·GOAT</h3>
-            <p>ORCA 6.1.1+, GFN2-xTB, RDKit 엔진 상태를 즉시 감지하고 로컬 분자 계산과 GOAT 이형태체 탐색을 준비합니다. 주기 단일점(PBC)을 포함한 Gaussian 입력을 설정하면 백엔드 검증 <code>.gjf</code> 미리보기를 실시간으로 확인하고, 원본 SHA-256을 보존한 채 오프라인 번들로 내보냅니다.</p>
-            <div class="spotlight-step-meta"><span>Verified .gjf</span><span>Periodic PBC</span><span>ORCA 6.1.1+ / GOAT</span><span>SHA-256 Guard</span></div>
+            <span class="spotlight-step-num">03 / COMPUTE &amp; 12-ENGINE HUB</span>
+            <h3>백엔드 검증 Gaussian .gjf (PBC), 12-엔진 어댑터 &amp; 워크플로우</h3>
+            <p>ORCA 6.1.1+, GFN2-xTB, RDKit 로컬 분자 계산과 주기 단일점(PBC) 백엔드 검증 <code>.gjf</code> 미리보기부터 12-엔진 어댑터(VASP·QE·CP2K·MLIP), 반응·ONIOM, Workflows &amp; HTC, 2D 화학·유사도, MD·PLUMED·고분자, MLIP &amp; 캐시, Python 스크립팅 &amp; 플러그인 SDK까지 하나의 계산 워크벤치에서 관리합니다.</p>
+            <div class="spotlight-step-meta"><span>Verified .gjf (PBC)</span><span>12-Engine Adapters</span><span>MD · PLUMED · MLIP</span><span>Scripting SDK</span></div>
             <figure class="spotlight-mobile-shot">
               <div class="window-frame compact">
-                <a class="window-body" href="assets/calclens-v34-compute-en.png"><img src="assets/calclens-v34-compute-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace 주기 단일점 PBC 백엔드 검증 Gaussian gjf 미리보기 화면" loading="lazy"></a>
+                <a class="window-body" href="assets/calclens-v34-compute-en.png"><img src="assets/calclens-v34-compute-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace 주기 단일점 PBC 백엔드 검증 Gaussian gjf 미리보기 및 10개 계산 스튜디오 화면" loading="lazy"></a>
                 <div class="frame-meta-bar"><span class="frame-title">03 / COMPUTE WORKSPACE · v3.4.0</span><a href="assets/calclens-v34-compute-en.png">원본 ↗</a></div>
               </div>
             </figure>
           </article>
 
           <article class="spotlight-step" role="listitem" tabindex="0" data-spotlight-step="3"
-            data-title="04 / ELECTRONIC FIELDS — H₂O HOMO 2D SLICE &amp; 3D ORBITALS"
-            data-caption="실제 캡처 · Electronic Fields — H₂O HOMO(homo.cube) 2D Volume Slice RdBu 히트맵 및 Planar Average 프로파일"
+            data-title="04 / ELECTRONIC FIELDS — H₂O HOMO 2D SLICE &amp; 10 ANALYSIS STUDIOS"
+            data-caption="실제 캡처 · Electronic Fields — H₂O HOMO(homo.cube) 2D Volume Slice RdBu 히트맵, Planar Average 프로파일 및 10개 분석 스튜디오"
             data-href="assets/calclens-v34-analysis-en.png">
-            <span class="spotlight-step-num">04 / ELECTRONIC FIELDS &amp; 2D/3D ORBITALS</span>
-            <h3>전자장 2D 단면 슬라이스, 3D 오비탈 등가면 &amp; 결합 분석</h3>
-            <p>Gaussian Cube(<code>homo.cube</code>), FCHK, VASP ELFCAR·CHGCAR, Molden 파동함수에서 2D Volume Slice(RdBu 히트맵)와 평면 평균 프로파일(Planar Average Profile), 그리고 3D 뷰어의 이중 로브 HOMO 등가면까지 유기적으로 탐색합니다. ELF, NCI/RDG, QTAIM, Mayer/Wiberg 결합차수, NTO, Politzer ESP와 EDA도 지원합니다.</p>
-            <div class="spotlight-step-meta"><span>2D RdBu Slice</span><span>Planar Profile</span><span>3D HOMO Isosurface</span><span>ELF · NCI · QTAIM</span></div>
+            <span class="spotlight-step-num">04 / ELECTRONIC FIELDS &amp; 10 ANALYSIS STUDIOS</span>
+            <h3>전자장 2D 단면 슬라이스, 3D 오비탈 &amp; 분광·열화학 분석</h3>
+            <p>Gaussian Cube(<code>homo.cube</code>), FCHK, VASP ELFCAR·CHGCAR, Molden 파동함수에서 2D Volume Slice(RdBu 히트맵)와 Planar Average 프로파일을 정밀하게 해석합니다. ELF·NCI/RDG·QTAIM·NTO·EDA, NMR/포논/BSSE/MO, 열화학·벤치마크, Kabsch 구조 Diff, Results DB와 논문 도판 내보내기까지 10개 분석 도구를 제공합니다.</p>
+            <div class="spotlight-step-meta"><span>2D RdBu Slice</span><span>ELF · NCI · QTAIM</span><span>NMR · BSSE · MO</span><span>Results DB</span></div>
             <figure class="spotlight-mobile-shot">
               <div class="window-frame compact">
-                <a class="window-body" href="assets/calclens-v34-analysis-en.png"><img src="assets/calclens-v34-analysis-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields H2O HOMO homo.cube 2D Volume Slice RdBu 히트맵과 Planar Average Profile 화면" loading="lazy"></a>
+                <a class="window-body" href="assets/calclens-v34-analysis-en.png"><img src="assets/calclens-v34-analysis-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields H2O HOMO homo.cube 2D Volume Slice RdBu 히트맵, Planar Average Profile 및 10개 분석 스튜디오 화면" loading="lazy"></a>
                 <div class="frame-meta-bar"><span class="frame-title">04 / ELECTRONIC FIELDS · v3.4.0</span><a href="assets/calclens-v34-analysis-en.png">원본 ↗</a></div>
               </div>
             </figure>
@@ -177,9 +178,9 @@
           <div class="window-frame spotlight-stage">
             <a class="window-body spotlight-stage-body" href="assets/calclens-v34-viewer-en.png" data-spotlight-stage-link aria-label="CalcLens v3.4.0 3D 뷰어 원본 크기로 보기">
               <img class="spotlight-layer is-active" data-spotlight-layer="0" src="assets/calclens-v34-viewer-en.png" width="1024" height="637" alt="CalcLens v3.4.0 3D 뷰어 — MoS2 3x3x1 결정 및 셀 파라미터">
-              <img class="spotlight-layer" data-spotlight-layer="1" src="assets/calclens-v34-materials-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Materials Studio — MoS2 분말 XRD 40개 Bragg 피크 및 1.518 g/cm3 이론 밀도" loading="lazy">
-              <img class="spotlight-layer" data-spotlight-layer="2" src="assets/calclens-v34-compute-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace — Gaussian PBC 백엔드 검증 gjf 미리보기" loading="lazy">
-              <img class="spotlight-layer" data-spotlight-layer="3" src="assets/calclens-v34-analysis-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields — H2O HOMO 2D Volume Slice RdBu 히트맵 및 Planar Average Profile" loading="lazy">
+              <img class="spotlight-layer" data-spotlight-layer="1" src="assets/calclens-v34-materials-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Materials Studio — MoS2 분말 XRD 40개 Bragg 피크 및 9개 재료 스튜디오" loading="lazy">
+              <img class="spotlight-layer" data-spotlight-layer="2" src="assets/calclens-v34-compute-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace — Gaussian PBC 백엔드 검증 gjf 미리보기 및 10개 계산 스튜디오" loading="lazy">
+              <img class="spotlight-layer" data-spotlight-layer="3" src="assets/calclens-v34-analysis-en.png?v=3.4.2" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields — H2O HOMO 2D Volume Slice RdBu 히트맵, Planar Average Profile 및 10개 분석 스튜디오" loading="lazy">
               <img class="spotlight-layer" data-spotlight-layer="4" src="assets/calclens-v34-activation-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Closed Beta 활성화 — 초대 코드 및 오프라인 Ed25519 토큰" loading="lazy">
             </a>
             <div class="spotlight-stage-footer">
@@ -328,43 +329,95 @@
   </section>
 
   <section class="section" id="verification">
+    <span id="qualification-3-4-0" class="anchor-alias" aria-hidden="true"></span>
     <div class="shell">
       <div class="section-header split" data-reveal="up">
         <div>
-          <p class="eyebrow">04 — Verification &amp; Scope</p>
-          <h2>검증된 테스트와 투명한 범위로<br>신뢰할 수 있는 계산 환경을 만듭니다.</h2>
+          <p class="eyebrow">04 — Independent Qualification &amp; Accuracy</p>
+          <h2>독립 과학 검증과 실측 정확도로<br>신뢰할 수 있는 계산 환경을 증명합니다.</h2>
         </div>
-        <p class="section-desc">과장된 마케팅 수치 대신 실제 자동화 테스트 스위트, 오프라인 라이선스 장애 복원 시험, 그리고 과거 공개 릴리스의 검증 기록을 투명하게 공개합니다.</p>
+        <p class="section-desc">2026-12-04 기준 사전 등록한 수치 게이트와 독립 계산기(ORCA · PySCF · Quantum ESPRESSO · ASE · CP2K)를 대조한 실측 결과입니다. 모든 통과율의 분모와 확인된 실패·한계 사례까지 투명하게 공개합니다.</p>
       </div>
 
       <div class="trust-stats">
         <div class="trust-stat" data-reveal="up" data-delay="0">
           <div class="trust-value accent">299 / 300</div>
-          <div class="trust-label">독립 과학 수치 검증 (99.7%)</div>
-          <div class="trust-sub">320개 입력 중 수치 299건·파서 20건 통과 (ELF 25³ 1건 실패 및 33³ 회복 투명 공개)</div>
+          <div class="trust-label">독립 수치 기준 통과 (99.7%)</div>
+          <div class="trust-sub">서로 다른 과학 입력 320건 중 수치 299건·파서 20건 통과 (ELF 25³ 1건 실패 및 33³ 이상 충족 공개)</div>
         </div>
         <div class="trust-stat" data-reveal="up" data-delay="80">
           <div class="trust-value">166 / 166</div>
           <div class="trust-label">양자화학 독립 대조 (100%)</div>
-          <div class="trust-sub">동일 이론·동일 기저 ORCA/PySCF 독립 계산 전수 일치 · QE 72/72 출력 대조 통과</div>
+          <div class="trust-sub">동일 이론·동일 기저 ORCA/PySCF 독립 계산 전수 일치 (ORCA 173건 정상 종료)</div>
         </div>
         <div class="trust-stat" data-reveal="up" data-delay="160">
-          <div class="trust-value">192 + 136</div>
-          <div class="trust-label">프로젝트 호환성 · UI 회귀</div>
-          <div class="trust-sub">프로젝트 저장·재열기 192건, 데스크톱 UI 136건, Tauri Rust 9건 자동 검증 통과</div>
+          <div class="trust-value">72 / 72</div>
+          <div class="trust-label">재료·QE 출력 대조 (100%)</div>
+          <div class="trust-sub">Quantum ESPRESSO 72건 일치 · 결정 7종 격자 통과 · Si 포논 48모드 최대차 0.01196 THz</div>
         </div>
         <div class="trust-stat" data-reveal="up" data-delay="240">
           <div class="trust-value">721 / 721</div>
           <div class="trust-label">6시간 안정성 · 오프라인 E2E</div>
-          <div class="trust-sub">장시간 무중단 상태 점검 721/721회 및 Ed25519 오프라인 라이선스 장애 내성 통과</div>
+          <div class="trust-sub">장시간 무중단 상태 점검 721/721회, 동결본 1시간 121/121회 및 Ed25519 오프라인 내성 통과</div>
         </div>
       </div>
 
-      <div class="scope-banner" data-reveal="up" data-delay="160">
+      <div class="qual-table-wrap" data-reveal="up" data-delay="120">
+        <table class="qual-table">
+          <thead>
+            <tr>
+              <th>검증 영역</th>
+              <th>실측 정확도 및 통과 수</th>
+              <th>비교 기준 · 한계 및 투명 고지</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>과학 기능 수치 검증</td>
+              <td><strong>299 / 300</strong> 수치 기준 통과 (99.7%)<br>파서·상호운용성 <strong>20 / 20</strong> · 반복 재현 <strong>16 / 16</strong></td>
+              <td>최초 25³ 격자 ELF 1건이 허용오차를 초과해 실패로 유지했으며, 33³ 이상 격자에서 기준 충족을 별도 확인했습니다.</td>
+            </tr>
+            <tr>
+              <td>고정밀 양자화학 대조</td>
+              <td>동일 이론·기저 <strong>166 / 166 (100%)</strong><br>DLPNO–CCSD(T) 근사 <strong>5 / 7</strong> (TightPNO T₁ 보정 시 7 / 7)</td>
+              <td>ORCA 173건 정상 종료. DLPNO-T₀ 기준 초과 2건을 숨기지 않고 유지하며 TightPNO T₁ 보충 결과와 분리해 기록했습니다.</td>
+            </tr>
+            <tr>
+              <td>재료과학 · 격자 · 포논</td>
+              <td>QE 실행·원시 출력 대조 <strong>72 / 72 (100%)</strong><br>결정 <strong>7 / 7</strong> 격자·컷오프 통과 · Si 48모드 최대차 <strong>0.01196 THz</strong></td>
+              <td>CP2K는 초기 조건 6/7 수렴(실패한 MoS₂는 최소화 알고리즘 전환 보충에서 수렴). 고해상도 변위 시간초과 4건 재실행 복구.</td>
+            </tr>
+            <tr>
+              <td>주기 경계 · 엔진 정밀도</td>
+              <td>37° 회전 Ar쌍: <strong>−0.010128736 eV</strong> (독립식 일치)<br>삼사정계 MSD: <strong>1.1365 Å²</strong> (독립 ASE 일치)</td>
+              <td>LAMMPS 회전 좌표 변환 및 삼사정계 최소 이미지 오류를 사전 보류(held-out) 검증에서 발견해 수정·재검증했습니다.</td>
+            </tr>
+            <tr>
+              <td>대용량 볼륨 · 궤적 처리</td>
+              <td>512³ Cube (1.208 GB) 합성 기준장 <strong>표본 오차 0</strong><br>10.00 GB XYZ (64,206프레임) 색인 <strong>122.05s</strong> · 읽기 <strong>1.14s</strong></td>
+              <td>512³ 미리보기 20.84s, 평면 평균 23.77s(Linux CPU). 원본 전체 업로드 없이 스트리밍 색인·읽기 확인.</td>
+            </tr>
+            <tr>
+              <td>포스필드 · 분포 밖 시험</td>
+              <td>동일 계열 시험 구조 <strong>14 / 14</strong> 기준 충족<br>분포 밖(OOD) 압축 Ar₂ 10종 힘 RMSE <strong>0.5065 eV/Å</strong></td>
+              <td>분포 밖 압축 구조에서 오차가 급증함을 실측 수치로 기록해 적용 영역 밖 과신을 방지합니다.</td>
+            </tr>
+            <tr>
+              <td>v3.4 호환성 · 오프라인 인증</td>
+              <td>프로젝트 호환성 <strong>192 / 192</strong> · UI <strong>136 / 136</strong> · Rust <strong>9 / 9</strong><br>Ed25519 서명·동시성·서버 장애 E2E <strong>전수 통과</strong></td>
+              <td>인증 서버 장애 시 기존 오프라인 라이선스 유지, 16스레드 동시 활성화 경합 차단, Public 빌드 비공개 연구 모듈 유출 0건 확인.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="qual-footnote" data-reveal="up" data-delay="160"><strong>투명한 검증 범위 고지:</strong> 위 수치는 2026-12-04 기준 등록된 유한 시험 집합과 명시된 엔진·조건에 대한 실측 기록입니다. Gaussian·VASP는 외부 라이선스 제약으로 네이티브 실행 대신 파서·픽스처 대조를 수행했으며, 실리콘 비대각 수송 텐서 보간 오차 및 분포 밖 구조의 한계는 공개적으로 보존합니다. 별도의 미공개 연구용 홀드아웃 집합은 봉인 상태를 유지하며 위 공개 지표에 포함하지 않습니다.</p>
+
+      <div class="scope-banner" data-reveal="up" data-delay="200">
         <p><strong>과학적 범위 고지:</strong> Gaussian·ORCA 등 외부 계산 프로그램은 별도 라이선스와 설치가 필요하며, 입력·작업 폴더를 저장하는 것만으로 계산이나 서버 제출이 시작되지 않습니다. 서로 다른 계산 방법(역장·xTB·DFT)의 에너지는 혼합 순위 비교하지 않으며, 최적화 수렴이 전역 최소점을 보장하지는 않습니다.</p>
         <div class="text-links">
-          <a href="history.html#qualification-3-4-0">독립 검증·정확도 전체 표 (2026-12-04) ↗</a>
-          <a href="history.html">macOS·Windows 업데이트 연혁 ↗</a>
+          <a href="history.html#qualification-3-4-0">연혁 페이지의 전체 검증·버전 아카이브 ↗</a>
+          <a href="guide.html#workspace-3-4-0">v3.4.0 화면·가이드 ↗</a>
           <a href="licenses.html">라이선스 및 LGPL 소스 ↗</a>
         </div>
       </div>
