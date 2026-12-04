@@ -357,3 +357,16 @@ svg { flex: none; }
 .verification-notes { margin-top: 25px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 4px; }
 .verification-notes summary { cursor: pointer; font-weight: 600; }
 .verification-notes p { margin-top: 13px; color: var(--muted); font-size: .9rem; }
+
+/* Invite-only Closed Beta showcase elements. */
+.anchor-alias { position: absolute; width: 0; height: 0; overflow: hidden; }
+.beta-badge { display: inline-flex; align-items: center; gap: 7px; padding: 3px 10px; border: 1px solid #9ab098; border-radius: 999px; background: #dfe8da; color: var(--brand-hover); font: 600 .72rem/1.4 var(--mono); letter-spacing: .04em; text-transform: uppercase; vertical-align: middle; }
+.beta-callout { margin-top: 28px; padding: 22px 24px; border: 1px solid #b9c6b4; border-radius: 6px; background: var(--paper); display: flex; flex-wrap: wrap; gap: 18px 32px; align-items: center; justify-content: space-between; }
+.beta-callout-copy { max-width: 68ch; }
+.beta-callout-copy h3 { font-size: 1.15rem; margin-bottom: 6px; }
+.beta-callout-copy p { color: var(--muted); font-size: .92rem; }
+.beta-callout .buttonrow { margin-top: 0; }
+@media (max-width: 640px) {
+  .beta-callout { padding: 18px; }
+  .beta-callout .button { width: 100%; }
+}
