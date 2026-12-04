@@ -2254,6 +2254,50 @@ html.js-motion [data-reveal].is-visible {
   color: var(--ink);
 }
 
+.research-direction-card {
+  margin-top: 24px;
+  padding: clamp(22px, 3vw, 30px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: #0d0d10;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px 28px;
+  align-items: center;
+}
+
+.research-direction-card h3 {
+  margin: 8px 0 8px;
+  font-size: 1.12rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #fafafa;
+}
+
+.research-direction-card p {
+  margin: 0;
+  max-width: 68ch;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+.research-direction-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .research-direction-card {
+    grid-template-columns: 1fr;
+  }
+  .research-direction-meta {
+    align-items: flex-start;
+  }
+}
+
 /* ── Responsive Breakpoints ── */
 @media (max-width: 1080px) {
   .qual-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
