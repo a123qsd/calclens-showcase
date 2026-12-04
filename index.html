@@ -4,26 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#09090b">
-<meta name="description" content="CalcLens v3.4.0 Closed Beta — Tauri v2, Three.js 3D 엔진, Materials Studio·분말 XRD, ORCA 6.1.1+ GOAT, 고급 전자구조 분석(ELF·NCI·QTAIM·EDA)을 하나의 네이티브 워크벤치에서.">
+<meta name="description" content="CalcLens v3.4 — 구조 확인부터 분말 XRD, 12-엔진 계산 준비, 영구 SSH/SFTP, 전자구조·3D 오비탈 분석까지 하나의 무료 오프라인 워크벤치에서.">
 <link rel="icon" href="data:,">
-<title>CalcLens v3.4 · 결정·분자 모델링과 HPC 계산을 하나의 네이티브 워크벤치에서</title>
-<link rel="stylesheet" href="site.css?v=3.5.6">
+<title>CalcLens v3.4 · 계산화학·재료 연구를 한 창에서 끝내는 무료 워크벤치</title>
+<link rel="stylesheet" href="site.css?v=3.6.0">
 <link rel="alternate" hreflang="ko" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
-<script src="site.js?v=3.5.0" defer></script>
+<script src="site.js?v=3.6.0" defer></script>
 
 <link rel="canonical" href="https://a123qsd.github.io/calclens-showcase/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CalcLens">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://a123qsd.github.io/calclens-showcase/">
-<meta property="og:title" content="CalcLens v3.4 · 100% 무료 네이티브 계산화학·재료 워크벤치">
-<meta property="og:description" content="개인·교육·학술용 100% 무료. Tauri v2 · Three.js 3D 뷰어, 9개 재료 스튜디오·분말 XRD, 12-엔진 어댑터, ORCA/Gaussian, 10개 전자구조 분석 및 독립 검증(299/300 · ORCA/PySCF 166/166).">
+<meta property="og:title" content="CalcLens v3.4 · 계산화학·재료 연구를 한 창에서 끝내는 무료 워크벤치">
+<meta property="og:description" content="개인·교육·학술용 100% 무료 오프라인 워크벤치. 원본 구조 불변성, 분말 XRD·표면 빌더, ORCA/Gaussian/12-엔진 계산, 영구 SSH, 3D 오비탈 분석 및 검증 원본 데이터·재현 스크립트 공개.">
 <meta property="og:image" content="https://a123qsd.github.io/calclens-showcase/assets/calclens-v34-viewer-en.png">
-<meta property="og:image:alt" content="CalcLens v3.4.0 Three.js 3D Viewer — MoS2 3x3x1 crystal and cell parameters inspector">
+<meta property="og:image:alt" content="CalcLens v3.4.0 3D Viewer — MoS2 3x3x1 crystal and cell parameters inspector">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="CalcLens v3.4 · 100% 무료 네이티브 계산화학·재료 워크벤치">
-<meta name="twitter:description" content="개인·교육·학술용 100% 무료. Tauri v2 · Three.js 3D 뷰어, 9개 재료 스튜디오·분말 XRD, 12-엔진 어댑터, ORCA/Gaussian, 10개 전자구조 분석 및 독립 검증(299/300 · ORCA/PySCF 166/166).">
+<meta name="twitter:title" content="CalcLens v3.4 · 계산화학·재료 연구를 한 창에서 끝내는 무료 워크벤치">
+<meta name="twitter:description" content="개인·교육·학술용 100% 무료 오프라인 워크벤치. 원본 구조 불변성, 분말 XRD·표면 빌더, ORCA/Gaussian/12-엔진 계산, 영구 SSH, 3D 오비탈 분석 및 검증 원본 데이터·재현 스크립트 공개.">
 <meta name="twitter:image" content="https://a123qsd.github.io/calclens-showcase/assets/calclens-v34-viewer-en.png">
 </head>
 <body class="landing">
@@ -43,11 +43,11 @@
     <nav class="nav" aria-label="주 메뉴">
       <a href="index.html#spotlight">둘러보기</a>
       <a href="index.html#features">기능</a>
-      <a href="index.html#qualification-3-4-0">검증</a>
+      <a href="validation.html">검증·데이터</a>
+      <a href="about.html">연구·개발자</a>
       <a href="guide.html">가이드</a>
       <a href="history.html">연혁</a>
       <a href="licenses.html">라이선스</a>
-      <a href="index.html#support">Support</a>
     </nav>
     <div class="mast-actions">
       <nav class="locale" aria-label="언어 전환">
@@ -61,37 +61,78 @@
 
 <main id="content">
   <section class="hero shell" id="product">
-    <div class="hero-header">
-      <div class="hero-badge" data-reveal="fade" data-delay="0">CALCLENS 3.4 · FREE CLOSED BETA</div>
-      <h1 data-reveal="up" data-delay="80">결정·분자 모델링부터 HPC 계산·전자구조 분석까지, 하나의 네이티브 워크벤치.</h1>
-      <p class="hero-sub" data-reveal="up" data-delay="160">개인·교육·학술 및 기관 내부 연구용으로 <strong>100% 무료</strong>로 제공되는 네이티브 계산화학 워크벤치입니다. Tauri v2, React 19 + Three.js 3D 엔진, 네이티브 Cython Python 3.12 백엔드 위에 6개 통합 워크스페이스, 원본 구조 불변성, 활성화 이후 완전 오프라인 실행을 구현했습니다.</p>
-      <div class="buttonrow hero-actions" data-reveal="up" data-delay="240">
-        <a class="button" href="#closed-beta">무료 Closed Beta 신청하기 <span aria-hidden="true">→</span></a>
-        <a class="button secondary" href="guide.html#workspace-3-4-0">v3.4 화면·가이드 보기 <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="metric-strip" aria-label="핵심 사양 요약" data-reveal="fade" data-delay="320">
-        <span class="metric-pill"><strong>100% 무료</strong> 유료 플랜 없음</span>
-        <span class="metric-pill"><strong>06</strong> Public Workspaces</span>
-        <a class="metric-pill" href="#qualification-3-4-0"><strong>299 / 300</strong> 공개 표준 수치 검증 ↓</a>
-        <a class="metric-pill" href="#qualification-3-4-0"><strong>166 / 166</strong> ORCA / PySCF 일치 ↓</a>
-      </div>
-    </div>
-
-    <figure class="hero-stage">
-      <div class="window-frame" data-hero-frame>
-        <a class="window-body" href="assets/calclens-v34-viewer-en.png" aria-label="CalcLens v3.4.0 3D 뷰어 화면 원본 크기로 보기">
-          <img width="1024" height="637" src="assets/calclens-v34-viewer-en.png" alt="CalcLens v3.4.0 Tauri v2 영문 다크 UI 3D 뷰어 실제 화면. Three.js 뷰포트에서 MoS2 3x3x1 결정과 최소 주기 거리, 원자핵 두께, 진공 간격 및 오른쪽 셀 파라미터 인스펙터를 표시합니다." fetchpriority="high">
-        </a>
-        <div class="frame-meta-bar">
-          <span class="frame-title">CALCLENS 3.4.0 · 3D VIEWER · MoS₂ 3×3×1 CRYSTAL &amp; CELL PARAMETERS</span>
-          <a href="assets/calclens-v34-viewer-en.png">원본 크기로 보기 <span aria-hidden="true">↗</span></a>
+    <div class="hero-grid">
+      <div class="hero-header">
+        <div class="hero-badge">CALCLENS 3.4 · 100% FREE WORKBENCH</div>
+        <h1>구조 확인부터 HPC 계산·전자구조 분석까지, 계산화학 연구를 한 창에서.</h1>
+        <p class="hero-sub">CIF·XYZ 뷰어, 입력 파일 작성, SSH 클러스터 제출, 출력 파싱, 오비탈·XRD 분석마다 프로그램과 스크립트를 오가던 번거로움을 줄였습니다. 원본 구조는 절대 덮어쓰지 않으며, 활성화 후 <strong>100% 오프라인·무료</strong>로 동작합니다.</p>
+        <ul class="hero-benefits">
+          <li><span><strong>원본 구조 보호 &amp; 근거 추적:</strong> 원본 CIF·XYZ를 수정하지 않고, 모든 에너지·진동수를 원본 로그 행 번호에 연결합니다.</span></li>
+          <li><span><strong>연구 흐름 단절 해소:</strong> 결정·슬랩·분말 XRD, 12-엔진 입력 준비, 영구 SSH 터미널, 3D 오비탈·ELF/NCI/QTAIM을 한 창에서 이어갑니다.</span></li>
+          <li><span><strong>투명한 검증과 무료 배포:</strong> 유료 플랜 없이 무료이며, 299/300 독립 검증의 원본 데이터·입력 파일·재현 스크립트를 그대로 공개합니다.</span></li>
+        </ul>
+        <div class="buttonrow hero-actions">
+          <a class="button" href="#closed-beta">무료 Closed Beta 신청하기 <span aria-hidden="true">→</span></a>
+          <a class="button secondary" href="validation.html">검증 데이터·스크립트 보기 <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <figcaption class="shot-caption">
-        <span>실제 앱 캡처 · CalcLens v3.4.0 (Tauri v2 · Three.js 3D 뷰어 · MoS₂ 3×3×1 결정 · 영문 다크 UI)</span>
-        <a href="guide.html#workspace-3-4-0">v3.4.0 캡처 6종 모두 보기 <span aria-hidden="true">↗</span></a>
-      </figcaption>
-    </figure>
+
+      <figure class="hero-stage" data-hero-switcher>
+        <div class="window-frame" data-hero-frame>
+          <a class="window-body" href="assets/calclens-v34-viewer-en.png" data-hero-img-link aria-label="CalcLens v3.4.0 실제 화면 원본 크기로 보기">
+            <img width="1024" height="637" src="assets/calclens-v34-viewer-en.png" data-hero-img alt="CalcLens v3.4.0 실제 3D 뷰어 화면. MoS2 3x3x1 결정과 최소 주기 거리, 원자핵 두께, 진공 간격 및 셀 파라미터 인스펙터를 표시합니다." fetchpriority="high">
+          </a>
+          <div class="frame-meta-bar">
+            <span class="frame-title" data-hero-title>CALCLENS 3.4.0 · 3D VIEWER · MoS₂ 3×3×1 CRYSTAL</span>
+            <a href="assets/calclens-v34-viewer-en.png" data-hero-meta-link>원본 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-preview-bar" role="group" aria-label="첫 화면에서 실제 프로그램 화면 미리보기 전환">
+            <button type="button" class="spotlight-pill is-active" data-hero-tab aria-pressed="true"
+              data-src="assets/calclens-v34-viewer-en.png"
+              data-href="assets/calclens-v34-viewer-en.png"
+              data-title="CALCLENS 3.4.0 · 3D VIEWER · MoS₂ 3×3×1 CRYSTAL"
+              data-caption="실제 앱 캡처 · 3D 뷰어 — MoS₂ 3×3×1 결정, 최소 주기 거리·진공 간격 및 셀 파라미터 인스펙터"
+              data-alt="CalcLens v3.4.0 실제 3D 뷰어 화면. MoS2 3x3x1 결정과 셀 파라미터 인스펙터를 표시합니다.">3D 뷰어</button>
+            <button type="button" class="spotlight-pill" data-hero-tab aria-pressed="false"
+              data-src="assets/calclens-v34-materials-en.png?v=3.4.2"
+              data-href="assets/calclens-v34-materials-en.png"
+              data-title="CALCLENS 3.4.0 · MATERIALS STUDIO · MoS₂ POWDER XRD"
+              data-caption="실제 앱 캡처 · Materials Studio — MoS₂ 분말 XRD (40개 Bragg 피크, 1.518 g/cm³) 및 9개 재료 스튜디오"
+              data-alt="CalcLens v3.4.0 Materials Studio 시뮬레이션 MoS2 분말 XRD 40개 Bragg 피크 화면">재료·XRD</button>
+            <button type="button" class="spotlight-pill" data-hero-tab aria-pressed="false"
+              data-src="assets/calclens-v34-compute-en.png?v=3.4.2"
+              data-href="assets/calclens-v34-compute-en.png"
+              data-title="CALCLENS 3.4.0 · COMPUTE · GAUSSIAN PBC &amp; 12-ENGINE HUB"
+              data-caption="실제 앱 캡처 · Compute Workspace — 백엔드 검증 Gaussian .gjf 미리보기 및 12-엔진 계산 허브"
+              data-alt="CalcLens v3.4.0 Compute Workspace 백엔드 검증 Gaussian gjf 미리보기 화면">계산 작업</button>
+            <button type="button" class="spotlight-pill" data-hero-tab aria-pressed="false"
+              data-src="assets/calclens-v34-analysis-en.png?v=3.4.2"
+              data-href="assets/calclens-v34-analysis-en.png"
+              data-title="CALCLENS 3.4.0 · ELECTRONIC FIELDS · H₂O HOMO 2D SLICE"
+              data-caption="실제 앱 캡처 · Electronic Fields — H₂O HOMO 2D Volume Slice 히트맵 및 평면 평균 프로파일"
+              data-alt="CalcLens v3.4.0 Electronic Fields H2O HOMO 2D 단면 슬라이스 화면">전자구조</button>
+            <button type="button" class="spotlight-pill" data-hero-tab aria-pressed="false"
+              data-src="assets/calclens-v34-orbital-3d-en.png"
+              data-href="assets/calclens-v34-orbital-3d-en.png"
+              data-title="CALCLENS 3.4.0 · 3D ORBITALS · H₂O HOMO ISOSURFACE"
+              data-caption="실제 앱 캡처 · 3D 오비탈 등가면 — H₂O HOMO 양·음 위상 이중 로브 렌더링 및 논문 도판 출력"
+              data-alt="CalcLens v3.4.0 3D 오비탈 등가면 H2O HOMO 이중 로브 화면">3D 오비탈</button>
+          </div>
+        </div>
+        <figcaption class="shot-caption">
+          <span data-hero-caption>실제 앱 캡처 · 3D 뷰어 — MoS₂ 3×3×1 결정, 최소 주기 거리·진공 간격 및 셀 파라미터 인스펙터</span>
+          <a href="guide.html#workspace-3-4-0">캡처 6종 모두 보기 <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="metric-strip" aria-label="핵심 검증 및 무료 제공 요약">
+      <span class="metric-pill"><strong>100% 무료</strong> 유료 플랜 없음</span>
+      <span class="metric-pill"><strong>06</strong> 통합 워크스페이스</span>
+      <a class="metric-pill" href="#qualification-3-4-0"><strong>299 / 300</strong> 공개 표준 수치 검증 ↓</a>
+      <a class="metric-pill" href="#qualification-3-4-0"><strong>166 / 166</strong> ORCA / PySCF 일치 ↓</a>
+      <a class="metric-pill" href="validation.html"><strong>원본 CSV · 입력 · 스크립트</strong> 직접 재현 ↗</a>
+    </div>
   </section>
 
   <section class="section spotlight-section" id="spotlight" data-spotlight>
@@ -314,9 +355,25 @@
         </div>
       </details>
 
+      <div class="open-data-banner" data-reveal="up" data-delay="190">
+        <div>
+          <span class="bento-tag">Open Verification Bundle · CSV · Input Decks · Python Scripts</span>
+          <h3>검증 원본 데이터 · 표준 입력 파일 · 재현 스크립트 전면 공개</h3>
+          <p>위 표의 통과 수·오차·실패 사례를 말로만 주장하지 않고, <strong>18종 원본 CSV/JSON 테이블</strong>(299/300 수치·166/166 ORCA/PySCF·72/72 QE·Si 포논·MLIP 분포 밖 오차), <strong>표준계 입력 파일</strong>(ORCA · QE · CP2K · LAMMPS · CIF/XYZ), 그리고 CalcLens 소스 없이 Python 3만으로 모든 지표를 검산하는 <strong>독립 재현 스크립트 4종</strong>과 SHA-256 목록을 공개합니다.</p>
+        </div>
+        <div class="open-data-actions">
+          <a class="button" href="validation.html">검증 데이터·입력·스크립트 열기 <span aria-hidden="true">→</span></a>
+          <div class="text-links">
+            <a href="validation/scripts/verify_qualification_tables.py">검산 스크립트 ↗</a>
+            <a href="validation/SHA256SUMS.txt">SHA-256 목록 ↗</a>
+          </div>
+        </div>
+      </div>
+
       <div class="scope-banner" data-reveal="up" data-delay="200">
         <p><strong>과학적 범위 고지:</strong> Gaussian·ORCA 등 외부 계산 프로그램은 별도 라이선스와 설치가 필요하며, 입력·작업 폴더를 저장하는 것만으로 계산이나 서버 제출이 시작되지 않습니다. 서로 다른 계산 방법(역장·xTB·DFT)의 에너지는 혼합 순위 비교하지 않으며, 최적화 수렴이 전역 최소점을 보장하지는 않습니다.</p>
         <div class="text-links">
+          <a href="validation.html">검증 원본·입력·재현 스크립트 ↗</a>
           <a href="history.html#qualification-3-4-0">연혁 페이지의 전체 검증·버전 아카이브 ↗</a>
           <a href="guide.html#workspace-3-4-0">v3.4.0 화면·가이드 ↗</a>
           <a href="licenses.html">라이선스 및 LGPL 소스 ↗</a>
@@ -450,7 +507,7 @@
         </div>
         <div class="research-direction-meta">
           <div class="bento-chips"><span>Local MCP Bridge</span><span>Offline-First AI</span><span>Multidimensional PES</span><span>Free Research Track</span></div>
-          <a class="button secondary" href="#closed-beta">무료 Research 트랙 안내 <span aria-hidden="true">→</span></a>
+          <a class="button secondary" href="about.html">개발자 소개 &amp; 연구 방향 자세히 보기 <span aria-hidden="true">→</span></a>
         </div>
       </aside>
     </div>
@@ -527,6 +584,10 @@
             <li><span>02</span><div><strong>로컬 검토 또는 입력 준비:</strong> RDKit·GFN2-xTB 로컬 계산, 12-엔진 어댑터, 백엔드 검증 Gaussian <code>.gjf</code> 또는 ORCA GOAT 번들을 준비합니다.</div></li>
             <li><span>03</span><div><strong>HPC · 전자구조 분석:</strong> 영구 SSH 터미널·SFTP로 클러스터 작업을 확인하고, <code>.cube</code>/<code>.fchk</code>/로그를 2D 슬라이스·3D 오비탈·원본 행 링크로 분석합니다.</div></li>
           </ol>
+          <div class="text-links">
+            <a href="about.html">개발자 소개 및 연구 방향 페이지 보기 ↗</a>
+            <a href="validation.html">검증 원본 데이터·스크립트 보기 ↗</a>
+          </div>
         </article>
 
         <div class="faq-list" data-reveal="up" data-delay="120">
@@ -710,15 +771,23 @@
         <h2>더 자세히 살펴보기</h2>
       </div>
       <div class="resource-grid">
-        <a class="resource" href="guide.html" data-reveal="up" data-delay="0">
-          <h3>기능과 사용 안내 <span aria-hidden="true">↗</span></h3>
-          <p>CalcLens v3.4.0 실제 화면 6종(3D HOMO 오비탈 등가면 포함)과 13가지 구조 형식, Gaussian·ORCA 입력 준비, 과거 기준선 참고 가이드.</p>
+        <a class="resource" href="validation.html" data-reveal="up" data-delay="0">
+          <h3>검증 원본 데이터·재현 스크립트 <span aria-hidden="true">↗</span></h3>
+          <p>18종 원본 CSV/JSON 벤치마크 테이블, ORCA·QE·CP2K·LAMMPS 표준 입력 파일, 독립 Python 재현 스크립트와 SHA-256 해시.</p>
         </a>
-        <a class="resource" href="history.html" data-reveal="up" data-delay="80">
+        <a class="resource" href="about.html" data-reveal="up" data-delay="60">
+          <h3>개발자 소개 및 연구 방향 <span aria-hidden="true">↗</span></h3>
+          <p>독립 계산화학 연구자(a123qsd)의 개발 동기, 과학적 설계 원칙, 다차원 PES·이형태체 탐색 및 오프라인 AI 연구 로드맵.</p>
+        </a>
+        <a class="resource" href="guide.html" data-reveal="up" data-delay="120">
+          <h3>기능과 사용 안내 <span aria-hidden="true">↗</span></h3>
+          <p>CalcLens v3.4.0 실제 화면 6종(3D HOMO 오비탈 등가면 포함)과 13가지 구조 형식, Gaussian·ORCA 입력 준비 가이드.</p>
+        </a>
+        <a class="resource" href="history.html" data-reveal="up" data-delay="180">
           <h3>운영체제별 연혁 <span aria-hidden="true">↗</span></h3>
           <p>v3.4.0 Closed Beta부터 v1.3.0·Windows 0.17.1까지의 전체 릴리스 기록과 검증 범위 자료.</p>
         </a>
-        <a class="resource" href="licenses.html" data-reveal="up" data-delay="160">
+        <a class="resource" href="licenses.html" data-reveal="up" data-delay="240">
           <h3>라이선스와 LGPL 소스 <span aria-hidden="true">↗</span></h3>
           <p>이용 조건 원문, 제3자 구성요소 검토 기록과 보존된 Qt·LGPL 대응 소스 아카이브.</p>
         </a>
@@ -735,6 +804,8 @@
         <a href="https://github.com/a123qsd">a123qsd</a>
         <a href="https://github.com/a123qsd/calclens-showcase">공개 저장소</a>
         <a href="https://github.com/a123qsd/calclens-showcase/issues">문제 제보</a>
+        <a href="validation.html">검증·데이터</a>
+        <a href="about.html">연구·개발자</a>
         <a href="guide.html">가이드</a>
         <a href="history.html">연혁</a>
         <a href="licenses.html">라이선스</a>

@@ -1,0 +1,3513 @@
+{
+  "cases": 173,
+  "statuses": {
+    "Scientifically validated": 171,
+    "Failed": 2
+  },
+  "native_execution": 173,
+  "parsing_success": 173,
+  "scientific_success": 171,
+  "peak_worker_rss_kib": 554248,
+  "worker_wall_seconds_seq": 443.9973011280008,
+  "worker_core_hours": 0.10480277777777777,
+  "recovery_inputs_known": true,
+  "exact_repeat_absolute_energy_diff_eh": 0.0,
+  "method_cases": {
+    "CCSD(T)/def2-SVP": {
+      "n": 32,
+      "passing": 32,
+      "mae_eh": 9.707521876622938e-09,
+      "rmse_eh": 1.3498467076000363e-08,
+      "max_abs_eh": 4.13167242641066e-08
+    },
+    "CCSD/def2-SVP": {
+      "n": 10,
+      "passing": 10,
+      "mae_eh": 9.45547702357885e-09,
+      "rmse_eh": 1.2192505534154651e-08,
+      "max_abs_eh": 2.565236201235166e-08
+    },
+    "DLPNO-CCSD(T)/def2-SVP": {
+      "n": 7,
+      "passing": 5,
+      "mae_eh": 0.0003273144373707737,
+      "rmse_eh": 0.0005885993206480089,
+      "max_abs_eh": 0.0014539779373023975
+    },
+    "HF/cc-pVDZ": {
+      "n": 3,
+      "passing": 3,
+      "mae_eh": 2.915738021395479e-10,
+      "rmse_eh": 3.5626762716809495e-10,
+      "max_abs_eh": 5.352660537027987e-10
+    },
+    "HF/cc-pVQZ": {
+      "n": 3,
+      "passing": 3,
+      "mae_eh": 3.4812456621106474e-10,
+      "rmse_eh": 4.26924685348075e-10,
+      "max_abs_eh": 6.449312195400125e-10
+    },
+    "HF/cc-pVTZ": {
+      "n": 3,
+      "passing": 3,
+      "mae_eh": 3.36958683178068e-10,
+      "rmse_eh": 4.1544546645754534e-10,
+      "max_abs_eh": 6.313740641417098e-10
+    },
+    "HF/def2-SVP": {
+      "n": 37,
+      "passing": 37,
+      "mae_eh": 6.894990644500897e-10,
+      "rmse_eh": 1.0327160569279113e-09,
+      "max_abs_eh": 3.30818750171602e-09
+    },
+    "MP2/cc-pVDZ": {
+      "n": 13,
+      "passing": 13,
+      "mae_eh": 1.3822687524504081e-08,
+      "rmse_eh": 1.702116857069092e-08,
+      "max_abs_eh": 2.819174937940261e-08
+    },
+    "MP2/cc-pVQZ": {
+      "n": 3,
+      "passing": 3,
+      "mae_eh": 3.1128631524287207e-09,
+      "rmse_eh": 4.835225750734972e-09,
+      "max_abs_eh": 8.322444955410901e-09
+    },
+    "MP2/cc-pVTZ": {
+      "n": 8,
+      "passing": 8,
+      "mae_eh": 9.740595718898959e-09,
+      "rmse_eh": 1.1703091303692695e-08,
+      "max_abs_eh": 1.8168620385949907e-08
+    },
+    "MP2/def2-SVP": {
+      "n": 32,
+      "passing": 32,
+      "mae_eh": 1.0396558863812189e-08,
+      "rmse_eh": 1.7724907788789484e-08,
+      "max_abs_eh": 5.904836086756404e-08
+    },
+    "PBE/def2-SVP": {
+      "n": 22,
+      "passing": 22,
+      "mae_eh": 1.279985186537895e-05,
+      "rmse_eh": 1.5859752816815974e-05,
+      "max_abs_eh": 3.546329219261679e-05
+    }
+  },
+  "counterpoise": [
+    {
+      "group": "s22-methane-ccsdt-def2-svp",
+      "system": "s22-methane",
+      "method": "CCSD(T)",
+      "basis": "def2-SVP",
+      "status": "Scientifically validated",
+      "observations": [
+        {
+          "metric": "counterpoise_interaction",
+          "actual": -0.03947724162102811,
+          "reference": -0.03951378130174286,
+          "unit": "kcal/mol",
+          "abs_error": 3.6539680714750555e-05,
+          "rel_error": 0.0009247325745850316,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "uncorrected_interaction",
+          "actual": -0.2880716032003806,
+          "reference": -0.28806676635530076,
+          "unit": "kcal/mol",
+          "abs_error": 4.836845079847496e-06,
+          "rel_error": 1.6790708421677996e-05,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "positive_BSSE_correction",
+          "actual": 0.24859436157935247,
+          "reference": 0.2485529850535579,
+          "unit": "kcal/mol",
+          "abs_error": 4.137652579455642e-05,
+          "rel_error": 0.00016646963940360906,
+          "tolerance": 0.03,
+          "status": "Pass"
+        }
+      ],
+      "raw_species_energies_eh": {
+        "ORCA": {
+          "ab": -80.721218046149,
+          "a_ghost": -40.36057756758,
+          "b_ghost": -40.36057756758,
+          "a_free": -40.360379487414,
+          "b_free": -40.360379487414
+        },
+        "PySCF": {
+          "ab": -80.72121805910298,
+          "a_ghost": -40.36057754494215,
+          "b_ghost": -40.36057754494214,
+          "a_free": -40.36037949774495,
+          "b_free": -40.36037949774503
+        }
+      },
+      "result": {
+        "input_unit": "hartree",
+        "e_int_cp": {
+          "hartree": -6.291098900135239e-05,
+          "kcal_mol": -0.03947724162102811,
+          "kj_mol": -0.16517277894237464,
+          "ev": -0.0017118952208329027
+        },
+        "e_int_raw": {
+          "hartree": -0.00045907132100353465,
+          "kcal_mol": -0.2880716032003806,
+          "kj_mol": -1.2052915877903416,
+          "ev": -0.012491967030283125
+        },
+        "e_bsse": {
+          "hartree": 0.00039616033200218226,
+          "kcal_mol": 0.24859436157935247,
+          "kj_mol": 1.040118808847967,
+          "ev": 0.01078007180945022
+        },
+        "e_bsse_signed_error": {
+          "hartree": -0.00039616033200218226,
+          "kcal_mol": -0.24859436157935247,
+          "kj_mol": -1.040118808847967,
+          "ev": -0.01078007180945022
+        },
+        "e_bsse_fragment_a": {
+          "hartree": -0.00019808016600109113,
+          "kcal_mol": -0.12429718078967623,
+          "kj_mol": -0.5200594044239835,
+          "ev": -0.00539003590472511
+        },
+        "e_bsse_fragment_b": {
+          "hartree": -0.00019808016600109113,
+          "kcal_mol": -0.12429718078967623,
+          "kj_mol": -0.5200594044239835,
+          "ev": -0.00539003590472511
+        },
+        "bsse_percent_of_e_int_cp": 629.7156320236295,
+        "e_deformation": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_a": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_b": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_cp": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_raw": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "formulas": {
+          "e_int_cp": "E_AB(AB) - E_A_ghost(AB) - E_B_ghost(AB)",
+          "e_int_raw": "E_AB(AB) - E_A_free(AB) - E_B_free(AB)",
+          "e_bsse": "E_int_cp - E_int_raw (positive destabilization removing BSSE)",
+          "e_deformation": "(E_A_free(AB) - E_A_opt(A)) + (E_B_free(AB) - E_B_opt(B))",
+          "e_binding_cp": "E_int_cp + E_deformation"
+        }
+      }
+    },
+    {
+      "group": "s22-methane-hf-def2-svp",
+      "system": "s22-methane",
+      "method": "HF",
+      "basis": "def2-SVP",
+      "status": "Scientifically validated",
+      "observations": [
+        {
+          "metric": "counterpoise_interaction",
+          "actual": 0.37352532191178656,
+          "reference": 0.37352533369161206,
+          "unit": "kcal/mol",
+          "abs_error": 1.1779825503932528e-08,
+          "rel_error": 3.1536885028682216e-08,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "uncorrected_interaction",
+          "actual": 0.30890208326934143,
+          "reference": 0.3089020917185218,
+          "unit": "kcal/mol",
+          "abs_error": 8.44918035536324e-09,
+          "rel_error": 2.735229246379566e-08,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "positive_BSSE_correction",
+          "actual": 0.06462323864244508,
+          "reference": 0.06462324197309027,
+          "unit": "kcal/mol",
+          "abs_error": 3.3306451902026524e-09,
+          "rel_error": 5.1539432075994646e-08,
+          "tolerance": 0.03,
+          "status": "Pass"
+        }
+      ],
+      "raw_species_energies_eh": {
+        "ORCA": {
+          "ab": -80.33785797609,
+          "a_ghost": -40.16922661329,
+          "b_ghost": -40.16922661329,
+          "a_free": -40.169175121447,
+          "b_free": -40.169175121447
+        },
+        "PySCF": {
+          "ab": -80.33785797614257,
+          "a_ghost": -40.16922661332568,
+          "b_ghost": -40.16922661332566,
+          "a_free": -40.169175121479974,
+          "b_free": -40.16917512148005
+        }
+      },
+      "result": {
+        "input_unit": "hartree",
+        "e_int_cp": {
+          "hartree": 0.0005952504899937594,
+          "kcal_mol": 0.37352532191178656,
+          "kj_mol": 1.5628299468788491,
+          "ev": 0.0161975909963338
+        },
+        "e_int_raw": {
+          "hartree": 0.0004922668039881728,
+          "kcal_mol": 0.30890208326934143,
+          "kj_mol": 1.2924463163988702,
+          "ev": 0.013395262139400236
+        },
+        "e_bsse": {
+          "hartree": 0.0001029836860055866,
+          "kcal_mol": 0.06462323864244508,
+          "kj_mol": 0.2703836304799789,
+          "ev": 0.002802328856933566
+        },
+        "e_bsse_signed_error": {
+          "hartree": -0.0001029836860055866,
+          "kcal_mol": -0.06462323864244508,
+          "kj_mol": -0.2703836304799789,
+          "ev": -0.002802328856933566
+        },
+        "e_bsse_fragment_a": {
+          "hartree": -5.14918430027933e-05,
+          "kcal_mol": -0.03231161932122254,
+          "kj_mol": -0.13519181523998944,
+          "ev": -0.001401164428466783
+        },
+        "e_bsse_fragment_b": {
+          "hartree": -5.14918430027933e-05,
+          "kcal_mol": -0.03231161932122254,
+          "kj_mol": -0.13519181523998944,
+          "ev": -0.001401164428466783
+        },
+        "bsse_percent_of_e_int_cp": 17.300898989040107,
+        "e_deformation": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_a": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_b": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_cp": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_raw": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "formulas": {
+          "e_int_cp": "E_AB(AB) - E_A_ghost(AB) - E_B_ghost(AB)",
+          "e_int_raw": "E_AB(AB) - E_A_free(AB) - E_B_free(AB)",
+          "e_bsse": "E_int_cp - E_int_raw (positive destabilization removing BSSE)",
+          "e_deformation": "(E_A_free(AB) - E_A_opt(A)) + (E_B_free(AB) - E_B_opt(B))",
+          "e_binding_cp": "E_int_cp + E_deformation"
+        }
+      }
+    },
+    {
+      "group": "s22-methane-mp2-cc-pvdz",
+      "system": "s22-methane",
+      "method": "MP2",
+      "basis": "cc-pVDZ",
+      "status": "Scientifically validated",
+      "observations": [
+        {
+          "metric": "counterpoise_interaction",
+          "actual": -0.08152222314258926,
+          "reference": -0.08152221447034674,
+          "unit": "kcal/mol",
+          "abs_error": 8.672242521323703e-09,
+          "rel_error": 1.063788879836941e-07,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "uncorrected_interaction",
+          "actual": -0.3094613190945482,
+          "reference": -0.30946492040946133,
+          "unit": "kcal/mol",
+          "abs_error": 3.6013149131153277e-06,
+          "rel_error": 1.1637231477966327e-05,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "positive_BSSE_correction",
+          "actual": 0.22793909595195894,
+          "reference": 0.2279427059391146,
+          "unit": "kcal/mol",
+          "abs_error": 3.609987155650529e-06,
+          "rel_error": 1.583725673860688e-05,
+          "tolerance": 0.03,
+          "status": "Pass"
+        }
+      ],
+      "raw_species_energies_eh": {
+        "ORCA": {
+          "ab": -80.726069615148,
+          "a_ghost": -40.362969850608,
+          "b_ghost": -40.362969850608,
+          "a_free": -40.362788228572,
+          "b_free": -40.362788228573
+        },
+        "PySCF": {
+          "ab": -80.72606960606522,
+          "a_ghost": -40.362969846073426,
+          "b_ghost": -40.36296984607362,
+          "a_free": -40.36278822116159,
+          "b_free": -40.36278822116157
+        }
+      },
+      "result": {
+        "input_unit": "hartree",
+        "e_int_cp": {
+          "hartree": -0.00012991393199968115,
+          "kcal_mol": -0.08152222314258926,
+          "kj_mol": -0.3410889816285791,
+          "ev": -0.003535138182378344
+        },
+        "e_int_raw": {
+          "hartree": -0.0004931580030032023,
+          "kcal_mol": -0.3094613190945482,
+          "kj_mol": -1.2947861590915353,
+          "ev": -0.013419512900020249
+        },
+        "e_bsse": {
+          "hartree": 0.0003632440710035212,
+          "kcal_mol": 0.22793909595195894,
+          "kj_mol": 0.953697177462956,
+          "ev": 0.009884374717641904
+        },
+        "e_bsse_signed_error": {
+          "hartree": -0.0003632440710035212,
+          "kcal_mol": -0.22793909595195894,
+          "kj_mol": -0.953697177462956,
+          "ev": -0.009884374717641904
+        },
+        "e_bsse_fragment_a": {
+          "hartree": -0.00018162203600269322,
+          "kcal_mol": -0.11396954829031944,
+          "kj_mol": -0.47684859004667646,
+          "ev": -0.004942187372452024
+        },
+        "e_bsse_fragment_b": {
+          "hartree": -0.00018162203500082796,
+          "kcal_mol": -0.1139695476616395,
+          "kj_mol": -0.4768485874162796,
+          "ev": -0.004942187345189881
+        },
+        "bsse_percent_of_e_int_cp": 279.60363096731817,
+        "e_deformation": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_a": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_b": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_cp": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_raw": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "formulas": {
+          "e_int_cp": "E_AB(AB) - E_A_ghost(AB) - E_B_ghost(AB)",
+          "e_int_raw": "E_AB(AB) - E_A_free(AB) - E_B_free(AB)",
+          "e_bsse": "E_int_cp - E_int_raw (positive destabilization removing BSSE)",
+          "e_deformation": "(E_A_free(AB) - E_A_opt(A)) + (E_B_free(AB) - E_B_opt(B))",
+          "e_binding_cp": "E_int_cp + E_deformation"
+        }
+      }
+    },
+    {
+      "group": "s22-methane-mp2-def2-svp",
+      "system": "s22-methane",
+      "method": "MP2",
+      "basis": "def2-SVP",
+      "status": "Scientifically validated",
+      "observations": [
+        {
+          "metric": "counterpoise_interaction",
+          "actual": -0.03365843160585406,
+          "reference": -0.03365915419540745,
+          "unit": "kcal/mol",
+          "abs_error": 7.225895533938265e-07,
+          "rel_error": 2.14678464348465e-05,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "uncorrected_interaction",
+          "actual": -0.2733527070853904,
+          "reference": -0.27335562370989624,
+          "unit": "kcal/mol",
+          "abs_error": 2.916624505855392e-06,
+          "rel_error": 1.0669707344125154e-05,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "positive_BSSE_correction",
+          "actual": 0.2396942754795363,
+          "reference": 0.2396964695144888,
+          "unit": "kcal/mol",
+          "abs_error": 2.19403495249626e-06,
+          "rel_error": 9.153388687536084e-06,
+          "tolerance": 0.03,
+          "status": "Pass"
+        }
+      ],
+      "raw_species_energies_eh": {
+        "ORCA": {
+          "ab": -80.668286217403,
+          "a_ghost": -40.334116289639,
+          "b_ghost": -40.334116289639,
+          "a_free": -40.333925301068,
+          "b_free": -40.333925301068
+        },
+        "PySCF": {
+          "ab": -80.6682862189396,
+          "a_ghost": -40.33411628983155,
+          "b_ghost": -40.334116289831535,
+          "a_free": -40.333925299512295,
+          "b_free": -40.33392529951237
+        }
+      },
+      "result": {
+        "input_unit": "hartree",
+        "e_int_cp": {
+          "hartree": -5.3638124995813996e-05,
+          "kcal_mol": -0.03365843160585406,
+          "kj_mol": -0.14082687783888745,
+          "ev": -0.0014595677367716781
+        },
+        "e_int_raw": {
+          "hartree": -0.00043561526699420483,
+          "kcal_mol": -0.2733527070853904,
+          "kj_mol": -1.1437077264452251,
+          "ev": -0.011853695284828495
+        },
+        "e_bsse": {
+          "hartree": 0.00038197714199839083,
+          "kcal_mol": 0.2396942754795363,
+          "kj_mol": 1.0028808486063376,
+          "ev": 0.010394127548056816
+        },
+        "e_bsse_signed_error": {
+          "hartree": -0.00038197714199839083,
+          "kcal_mol": -0.2396942754795363,
+          "kj_mol": -1.0028808486063376,
+          "ev": -0.010394127548056816
+        },
+        "e_bsse_fragment_a": {
+          "hartree": -0.00019098857099919542,
+          "kcal_mol": -0.11984713773976816,
+          "kj_mol": -0.5014404243031688,
+          "ev": -0.005197063774028408
+        },
+        "e_bsse_fragment_b": {
+          "hartree": -0.00019098857099919542,
+          "kcal_mol": -0.11984713773976816,
+          "kj_mol": -0.5014404243031688,
+          "ev": -0.005197063774028408
+        },
+        "bsse_percent_of_e_int_cp": 712.1373874053221,
+        "e_deformation": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_a": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_b": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_cp": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_raw": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "formulas": {
+          "e_int_cp": "E_AB(AB) - E_A_ghost(AB) - E_B_ghost(AB)",
+          "e_int_raw": "E_AB(AB) - E_A_free(AB) - E_B_free(AB)",
+          "e_bsse": "E_int_cp - E_int_raw (positive destabilization removing BSSE)",
+          "e_deformation": "(E_A_free(AB) - E_A_opt(A)) + (E_B_free(AB) - E_B_opt(B))",
+          "e_binding_cp": "E_int_cp + E_deformation"
+        }
+      }
+    },
+    {
+      "group": "s22-water-ccsdt-def2-svp",
+      "system": "s22-water",
+      "method": "CCSD(T)",
+      "basis": "def2-SVP",
+      "status": "Scientifically validated",
+      "observations": [
+        {
+          "metric": "counterpoise_interaction",
+          "actual": -4.024021868036878,
+          "reference": -4.0240208526416765,
+          "unit": "kcal/mol",
+          "abs_error": 1.0153952016977996e-06,
+          "rel_error": 2.523334840651276e-07,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "uncorrected_interaction",
+          "actual": -7.172908412356889,
+          "reference": -7.1728991956391175,
+          "unit": "kcal/mol",
+          "abs_error": 9.216717771209915e-06,
+          "rel_error": 1.2849361910471809e-06,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "positive_BSSE_correction",
+          "actual": 3.148886544320011,
+          "reference": 3.148878342997441,
+          "unit": "kcal/mol",
+          "abs_error": 8.201322569956204e-06,
+          "rel_error": 2.604521888943256e-06,
+          "tolerance": 0.03,
+          "status": "Pass"
+        }
+      ],
+      "raw_species_energies_eh": {
+        "ORCA": {
+          "ab": -152.365341219653,
+          "a_ghost": -76.17754699544,
+          "b_ghost": -76.181381537179,
+          "a_free": -76.176960970508,
+          "b_free": -76.176949491987
+        },
+        "PySCF": {
+          "ab": -152.36534120672147,
+          "a_ghost": -76.17754699308482,
+          "b_ghost": -76.18138152822078,
+          "a_free": -76.17696097139596,
+          "b_free": -76.17694949285529
+        }
+      },
+      "result": {
+        "input_unit": "hartree",
+        "e_int_cp": {
+          "hartree": -0.006412687034000442,
+          "kcal_mol": -4.024021868036878,
+          "kj_mol": -16.83650749586559,
+          "ev": -0.1744981037568252
+        },
+        "e_int_raw": {
+          "hartree": -0.011430757157995686,
+          "kcal_mol": -7.172908412356889,
+          "kj_mol": -30.01144879729996,
+          "ev": -0.3110467481103127
+        },
+        "e_bsse": {
+          "hartree": 0.005018070123995244,
+          "kcal_mol": 3.148886544320011,
+          "kj_mol": 13.174941301434371,
+          "ev": 0.13654864435348749
+        },
+        "e_bsse_signed_error": {
+          "hartree": -0.005018070123995244,
+          "kcal_mol": -3.148886544320011,
+          "kj_mol": -13.174941301434371,
+          "ev": -0.13654864435348749
+        },
+        "e_bsse_fragment_a": {
+          "hartree": -0.0005860249319908917,
+          "kcal_mol": -0.3677361968614684,
+          "kj_mol": -1.538608247668319,
+          "ev": -0.015946550774183003
+        },
+        "e_bsse_fragment_b": {
+          "hartree": -0.004432045192004352,
+          "kcal_mol": -2.781150347458542,
+          "kj_mol": -11.636333053766052,
+          "ev": -0.12060209357930447
+        },
+        "bsse_percent_of_e_int_cp": 78.25222246757315,
+        "e_deformation": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_a": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_b": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_cp": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_raw": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "formulas": {
+          "e_int_cp": "E_AB(AB) - E_A_ghost(AB) - E_B_ghost(AB)",
+          "e_int_raw": "E_AB(AB) - E_A_free(AB) - E_B_free(AB)",
+          "e_bsse": "E_int_cp - E_int_raw (positive destabilization removing BSSE)",
+          "e_deformation": "(E_A_free(AB) - E_A_opt(A)) + (E_B_free(AB) - E_B_opt(B))",
+          "e_binding_cp": "E_int_cp + E_deformation"
+        }
+      }
+    },
+    {
+      "group": "s22-water-hf-def2-svp",
+      "system": "s22-water",
+      "method": "HF",
+      "basis": "def2-SVP",
+      "status": "Scientifically validated",
+      "observations": [
+        {
+          "metric": "counterpoise_interaction",
+          "actual": -4.024732579625529,
+          "reference": -4.0247325006780805,
+          "unit": "kcal/mol",
+          "abs_error": 7.894744857850355e-08,
+          "rel_error": 1.9615576579363378e-08,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "uncorrected_interaction",
+          "actual": -5.905434769777827,
+          "reference": -5.905434711910614,
+          "unit": "kcal/mol",
+          "abs_error": 5.786721324341215e-08,
+          "rel_error": 9.79897603925759e-09,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "positive_BSSE_correction",
+          "actual": 1.8807021901522973,
+          "reference": 1.8807022112325331,
+          "unit": "kcal/mol",
+          "abs_error": 2.108023577918061e-08,
+          "rel_error": 1.1208704734475487e-08,
+          "tolerance": 0.03,
+          "status": "Pass"
+        }
+      ],
+      "raw_species_energies_eh": {
+        "ORCA": {
+          "ab": -151.931125122356,
+          "a_ghost": -75.961103150107,
+          "b_ghost": -75.963608152624,
+          "a_free": -75.960796123704,
+          "b_free": -75.960918089313
+        },
+        "PySCF": {
+          "ab": -151.9311251230306,
+          "a_ghost": -75.96110315051473,
+          "b_ghost": -75.96360815301666,
+          "a_free": -75.96079612410131,
+          "b_free": -75.9609180896825
+        }
+      },
+      "result": {
+        "input_unit": "hartree",
+        "e_int_cp": {
+          "hartree": -0.0064138196250098645,
+          "kcal_mol": -4.024732579625529,
+          "kj_mol": -16.839481113152505,
+          "ev": -0.17452892312824134
+        },
+        "e_int_raw": {
+          "hartree": -0.009410909339010232,
+          "kcal_mol": -5.905434769777827,
+          "kj_mol": -24.708339076749386,
+          "ev": -0.256083888949783
+        },
+        "e_bsse": {
+          "hartree": 0.002997089714000367,
+          "kcal_mol": 1.8807021901522973,
+          "kj_mol": 7.868857963596881,
+          "ev": 0.0815549658215417
+        },
+        "e_bsse_signed_error": {
+          "hartree": -0.002997089714000367,
+          "kcal_mol": -1.8807021901522973,
+          "kj_mol": -7.868857963596881,
+          "ev": -0.0815549658215417
+        },
+        "e_bsse_fragment_a": {
+          "hartree": -0.00030702640299296036,
+          "kcal_mol": -0.19266197666559795,
+          "kj_mol": -0.8060977103688279,
+          "ev": -0.00835461403955781
+        },
+        "e_bsse_fragment_b": {
+          "hartree": -0.002690063311007407,
+          "kcal_mol": -1.6880402134866992,
+          "kj_mol": -7.062760253228053,
+          "ev": -0.07320035178198389
+        },
+        "bsse_percent_of_e_int_cp": 46.728624894806856,
+        "e_deformation": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_a": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_b": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_cp": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_raw": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "formulas": {
+          "e_int_cp": "E_AB(AB) - E_A_ghost(AB) - E_B_ghost(AB)",
+          "e_int_raw": "E_AB(AB) - E_A_free(AB) - E_B_free(AB)",
+          "e_bsse": "E_int_cp - E_int_raw (positive destabilization removing BSSE)",
+          "e_deformation": "(E_A_free(AB) - E_A_opt(A)) + (E_B_free(AB) - E_B_opt(B))",
+          "e_binding_cp": "E_int_cp + E_deformation"
+        }
+      }
+    },
+    {
+      "group": "s22-water-mp2-cc-pvdz",
+      "system": "s22-water",
+      "method": "MP2",
+      "basis": "cc-pVDZ",
+      "status": "Scientifically validated",
+      "observations": [
+        {
+          "metric": "counterpoise_interaction",
+          "actual": -3.9409368833729985,
+          "reference": -3.9409131279733924,
+          "unit": "kcal/mol",
+          "abs_error": 2.3755399606084637e-05,
+          "rel_error": 6.027892225652994e-06,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "uncorrected_interaction",
+          "actual": -7.42700656540798,
+          "reference": -7.42698417239681,
+          "unit": "kcal/mol",
+          "abs_error": 2.239301117068493e-05,
+          "rel_error": 3.015088042588131e-06,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "positive_BSSE_correction",
+          "actual": 3.4860696820349824,
+          "reference": 3.4860710444234173,
+          "unit": "kcal/mol",
+          "abs_error": 1.3623884349556192e-06,
+          "rel_error": 3.908091423251396e-07,
+          "tolerance": 0.03,
+          "status": "Pass"
+        }
+      ],
+      "raw_species_energies_eh": {
+        "ORCA": {
+          "ab": -152.473431494165,
+          "a_ghost": -76.2314348719,
+          "b_ghost": -76.235716339582,
+          "a_free": -76.230809081885,
+          "b_free": -76.23078672394
+        },
+        "PySCF": {
+          "ab": -152.4734315077784,
+          "a_ghost": -76.23143489799433,
+          "b_ghost": -76.23571636495771,
+          "a_free": -76.23080910683206,
+          "b_free": -76.23078674829188
+        }
+      },
+      "result": {
+        "input_unit": "hartree",
+        "e_int_cp": {
+          "hartree": -0.006280282682993743,
+          "kcal_mol": -3.9409368833729985,
+          "kj_mol": -16.48887992003193,
+          "ev": -0.17089519782093254
+        },
+        "e_int_raw": {
+          "hartree": -0.011835688339999706,
+          "kcal_mol": -7.42700656540798,
+          "kj_mol": -31.074595469665685,
+          "ev": -0.32206548690686854
+        },
+        "e_bsse": {
+          "hartree": 0.005555405657005963,
+          "kcal_mol": 3.4860696820349824,
+          "kj_mol": 14.585715549633752,
+          "ev": 0.151170289085936
+        },
+        "e_bsse_signed_error": {
+          "hartree": -0.005555405657005963,
+          "kcal_mol": -3.4860696820349824,
+          "kj_mol": -14.585715549633752,
+          "ev": -0.151170289085936
+        },
+        "e_bsse_fragment_a": {
+          "hartree": -0.0006257900150075102,
+          "kcal_mol": -0.3926891631913022,
+          "kj_mol": -1.6430114587923392,
+          "ev": -0.017028613807251985
+        },
+        "e_bsse_fragment_b": {
+          "hartree": -0.004929615641998453,
+          "kcal_mol": -3.0933805188436803,
+          "kj_mol": -12.942704090841413,
+          "ev": -0.134141675278684
+        },
+        "bsse_percent_of_e_int_cp": 88.45789174505376,
+        "e_deformation": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_a": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_b": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_cp": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_raw": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "formulas": {
+          "e_int_cp": "E_AB(AB) - E_A_ghost(AB) - E_B_ghost(AB)",
+          "e_int_raw": "E_AB(AB) - E_A_free(AB) - E_B_free(AB)",
+          "e_bsse": "E_int_cp - E_int_raw (positive destabilization removing BSSE)",
+          "e_deformation": "(E_A_free(AB) - E_A_opt(A)) + (E_B_free(AB) - E_B_opt(B))",
+          "e_binding_cp": "E_int_cp + E_deformation"
+        }
+      }
+    },
+    {
+      "group": "s22-water-mp2-cc-pvtz",
+      "system": "s22-water",
+      "method": "MP2",
+      "basis": "cc-pVTZ",
+      "status": "Scientifically validated",
+      "observations": [
+        {
+          "metric": "counterpoise_interaction",
+          "actual": -4.455631517558736,
+          "reference": -4.4556248317467695,
+          "unit": "kcal/mol",
+          "abs_error": 6.6858119662782656e-06,
+          "rel_error": 1.5005329709631724e-06,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "uncorrected_interaction",
+          "actual": -6.312721496334601,
+          "reference": -6.3127145157380244,
+          "unit": "kcal/mol",
+          "abs_error": 6.980596576333653e-06,
+          "rel_error": 1.1057995033563697e-06,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "positive_BSSE_correction",
+          "actual": 1.8570899787758657,
+          "reference": 1.857089683991255,
+          "unit": "kcal/mol",
+          "abs_error": 2.947846107215213e-07,
+          "rel_error": 1.5873471984830078e-07,
+          "tolerance": 0.03,
+          "status": "Pass"
+        }
+      ],
+      "raw_species_energies_eh": {
+        "ORCA": {
+          "ab": -152.674500263664,
+          "a_ghost": -76.332882184067,
+          "b_ghost": -76.334517578805,
+          "a_free": -76.332205657391,
+          "b_free": -76.332234644221
+        },
+        "PySCF": {
+          "ab": -152.67450027877663,
+          "a_ghost": -76.33288220223562,
+          "b_ghost": -76.33451758640355,
+          "a_free": -76.33220566555568,
+          "b_free": -76.33223466229326
+        }
+      },
+      "result": {
+        "input_unit": "hartree",
+        "e_int_cp": {
+          "hartree": -0.007100500791977993,
+          "kcal_mol": -4.455631517558736,
+          "kj_mol": -18.642362269464964,
+          "ev": -0.19321446959045685
+        },
+        "e_int_raw": {
+          "hartree": -0.010059962051983007,
+          "kcal_mol": -6.312721496334601,
+          "kj_mol": -26.41242674066286,
+          "ev": -0.2737455130164916
+        },
+        "e_bsse": {
+          "hartree": 0.002959461260005014,
+          "kcal_mol": 1.8570899787758657,
+          "kj_mol": 7.7700644711978955,
+          "ev": 0.08053104342603476
+        },
+        "e_bsse_signed_error": {
+          "hartree": -0.002959461260005014,
+          "kcal_mol": -1.8570899787758657,
+          "kj_mol": -7.7700644711978955,
+          "ev": -0.08053104342603476
+        },
+        "e_bsse_fragment_a": {
+          "hartree": -0.0006765266760027089,
+          "kcal_mol": -0.4245268986481171,
+          "kj_mol": -1.7762205439436474,
+          "ev": -0.01840922868642409
+        },
+        "e_bsse_fragment_b": {
+          "hartree": -0.002282934584002305,
+          "kcal_mol": -1.4325630801277485,
+          "kj_mol": -5.993843927254248,
+          "ev": -0.06212181473961066
+        },
+        "bsse_percent_of_e_int_cp": 41.67961312459194,
+        "e_deformation": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_a": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_b": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_cp": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_raw": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "formulas": {
+          "e_int_cp": "E_AB(AB) - E_A_ghost(AB) - E_B_ghost(AB)",
+          "e_int_raw": "E_AB(AB) - E_A_free(AB) - E_B_free(AB)",
+          "e_bsse": "E_int_cp - E_int_raw (positive destabilization removing BSSE)",
+          "e_deformation": "(E_A_free(AB) - E_A_opt(A)) + (E_B_free(AB) - E_B_opt(B))",
+          "e_binding_cp": "E_int_cp + E_deformation"
+        }
+      }
+    },
+    {
+      "group": "s22-water-mp2-def2-svp",
+      "system": "s22-water",
+      "method": "MP2",
+      "basis": "def2-SVP",
+      "status": "Scientifically validated",
+      "observations": [
+        {
+          "metric": "counterpoise_interaction",
+          "actual": -4.269251470465727,
+          "reference": -4.269241156189644,
+          "unit": "kcal/mol",
+          "abs_error": 1.0314276083001062e-05,
+          "rel_error": 2.4159506820192593e-06,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "uncorrected_interaction",
+          "actual": -7.48035705316424,
+          "reference": -7.480345035788702,
+          "unit": "kcal/mol",
+          "abs_error": 1.2017375538242447e-05,
+          "rel_error": 1.6065269022681354e-06,
+          "tolerance": 0.03,
+          "status": "Pass"
+        },
+        {
+          "metric": "positive_BSSE_correction",
+          "actual": 3.2111055826985124,
+          "reference": 3.211103879599057,
+          "unit": "kcal/mol",
+          "abs_error": 1.7030994552413858e-06,
+          "rel_error": 5.303781874082619e-07,
+          "tolerance": 0.03,
+          "status": "Pass"
+        }
+      ],
+      "raw_species_energies_eh": {
+        "ORCA": {
+          "ab": -152.341097153814,
+          "a_ghost": -76.165180228329,
+          "b_ghost": -76.169113440204,
+          "a_free": -76.164590074276,
+          "b_free": -76.164586371784
+        },
+        "PySCF": {
+          "ab": -152.34109719140227,
+          "a_ghost": -76.16518025672771,
+          "b_ghost": -76.16911346583042,
+          "a_free": -76.16459010291905,
+          "b_free": -76.16458639988014
+        }
+      },
+      "result": {
+        "input_unit": "hartree",
+        "e_int_cp": {
+          "hartree": -0.006803485280983068,
+          "kcal_mol": -4.269251470465727,
+          "kj_mol": -17.862548152427852,
+          "ev": -0.18513226579972444
+        },
+        "e_int_raw": {
+          "hartree": -0.011920707753986903,
+          "kcal_mol": -7.48035705316424,
+          "kj_mol": -31.297813910437863,
+          "ev": -0.3243789830192817
+        },
+        "e_bsse": {
+          "hartree": 0.005117222473003835,
+          "kcal_mol": 3.2111055826985124,
+          "kj_mol": 13.435265758010011,
+          "ev": 0.13924671721955725
+        },
+        "e_bsse_signed_error": {
+          "hartree": -0.005117222473003835,
+          "kcal_mol": -3.2111055826985124,
+          "kj_mol": -13.435265758010011,
+          "ev": -0.13924671721955725
+        },
+        "e_bsse_fragment_a": {
+          "hartree": -0.0005901540530004468,
+          "kcal_mol": -0.3703272594145172,
+          "kj_mol": -1.5494492533902748,
+          "ev": -0.01605890988083043
+        },
+        "e_bsse_fragment_b": {
+          "hartree": -0.004527068420003388,
+          "kcal_mol": -2.8407783232839954,
+          "kj_mol": -11.885816504619736,
+          "ev": -0.12318780733872682
+        },
+        "bsse_percent_of_e_int_cp": 75.21472100935335,
+        "e_deformation": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_a": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_deformation_b": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_cp": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "e_binding_raw": {
+          "hartree": null,
+          "kcal_mol": null,
+          "kj_mol": null,
+          "ev": null
+        },
+        "formulas": {
+          "e_int_cp": "E_AB(AB) - E_A_ghost(AB) - E_B_ghost(AB)",
+          "e_int_raw": "E_AB(AB) - E_A_free(AB) - E_B_free(AB)",
+          "e_bsse": "E_int_cp - E_int_raw (positive destabilization removing BSSE)",
+          "e_deformation": "(E_A_free(AB) - E_A_opt(A)) + (E_B_free(AB) - E_B_opt(B))",
+          "e_binding_cp": "E_int_cp + E_deformation"
+        }
+      }
+    }
+  ],
+  "cbs": [
+    {
+      "group": "h2",
+      "status": "Scientifically validated",
+      "observation": {
+        "metric": "mp2_CBS_Helgaker_KartonMartin",
+        "actual": -1.1677661616974866,
+        "reference": -1.1677661616267665,
+        "unit": "Eh",
+        "abs_error": 7.072009644559785e-11,
+        "rel_error": 6.056015216871896e-11,
+        "tolerance": 5e-06,
+        "status": "Pass"
+      },
+      "finite_basis_points": [
+        {
+          "cardinal_n": 2,
+          "basis_name": "cc-pVDZ",
+          "e_scf": -1.128714959064,
+          "e_corr": -0.026384236800000016,
+          "method": "MP2/all-electron",
+          "basis_family": "cc-pVXZ",
+          "energy_kind": "total_and_correlation",
+          "provenance": "ORCA 6.1.1 homogeneous gas protocol"
+        },
+        {
+          "cardinal_n": 3,
+          "basis_name": "cc-pVTZ",
+          "e_scf": -1.132955335685,
+          "e_corr": -0.03168116168200008,
+          "method": "MP2/all-electron",
+          "basis_family": "cc-pVXZ",
+          "energy_kind": "total_and_correlation",
+          "provenance": "ORCA 6.1.1 homogeneous gas protocol"
+        },
+        {
+          "cardinal_n": 4,
+          "basis_name": "cc-pVQZ",
+          "e_scf": -1.13345334262,
+          "e_corr": -0.03311584012300006,
+          "method": "MP2/all-electron",
+          "basis_family": "cc-pVXZ",
+          "energy_kind": "total_and_correlation",
+          "provenance": "ORCA 6.1.1 homogeneous gas protocol"
+        }
+      ],
+      "calc_cbs_output": {
+        "scheme": "all",
+        "e_cbs_hartree": -1.1677661616974866,
+        "e_cbs_ev": -31.776536070945184,
+        "e_scf_cbs_hartree": -1.1336033940634866,
+        "e_corr_cbs_hartree": -0.03416276763400005,
+        "cbs_shift_from_largest_kcal_mol": -0.7511156341944609,
+        "basis_points": [
+          {
+            "cardinal_n": 2,
+            "basis_name": "cc-pVDZ",
+            "e_scf": -1.128714959064,
+            "e_corr": -0.026384236800000016,
+            "e_total": -1.155099195864
+          },
+          {
+            "cardinal_n": 3,
+            "basis_name": "cc-pVTZ",
+            "e_scf": -1.132955335685,
+            "e_corr": -0.03168116168200008,
+            "e_total": -1.164636497367
+          },
+          {
+            "cardinal_n": 4,
+            "basis_name": "cc-pVQZ",
+            "e_scf": -1.13345334262,
+            "e_corr": -0.03311584012300006,
+            "e_total": -1.166569182743
+          }
+        ],
+        "convergence_residuals": [
+          {
+            "cardinal_n": 2,
+            "basis_name": "cc-pVDZ",
+            "e_total_hartree": -1.155099195864,
+            "diff_from_cbs_hartree": 0.012666965833486588,
+            "diff_from_cbs_kcal_mol": 7.948641068146426
+          },
+          {
+            "cardinal_n": 3,
+            "basis_name": "cc-pVTZ",
+            "e_total_hartree": -1.164636497367,
+            "diff_from_cbs_hartree": 0.003129664330486559,
+            "diff_from_cbs_kcal_mol": 1.9638940180176647
+          },
+          {
+            "cardinal_n": 4,
+            "basis_name": "cc-pVQZ",
+            "e_total_hartree": -1.166569182743,
+            "diff_from_cbs_hartree": 0.0011969789544865606,
+            "diff_from_cbs_kcal_mol": 0.7511156341944609
+          }
+        ],
+        "all_schemes": {
+          "helgaker_2pt": {
+            "e_cbs_hartree": -1.1677661616974866,
+            "e_scf_cbs_hartree": -1.1336033940634866,
+            "e_corr_cbs_hartree": -0.03416276763400005,
+            "scf_model": "karton_martin_exp_sqrt (alpha=5.46)",
+            "corr_model": "helgaker_x3"
+          },
+          "karton_martin": {
+            "e_cbs_hartree": -1.1677661616974866,
+            "e_scf_cbs_hartree": -1.1336033940634866,
+            "e_corr_cbs_hartree": -0.03416276763400005,
+            "scf_model": "karton_martin_exp_sqrt (alpha=5.46)",
+            "corr_model": "helgaker_x3"
+          },
+          "truhlar_2pt": {
+            "e_cbs_hartree": -1.1684939450164857,
+            "e_scf_cbs_hartree": -1.1337534463682204,
+            "e_corr_cbs_hartree": -0.034740498648265394,
+            "scf_model": "truhlar_power (alpha=3.4)",
+            "corr_model": "truhlar_power (beta=2.2)"
+          },
+          "exp_3pt": {
+            "e_cbs_hartree": -1.1676823813410697,
+            "e_scf_cbs_hartree": -1.1335196137070698,
+            "e_corr_cbs_hartree": -0.03416276763400005,
+            "scf_fit_params": {
+              "A": 0.3483375218347298,
+              "B": 2.1417933673582357
+            },
+            "scf_model": "feller_3pt_exp",
+            "corr_model": "helgaker_x3"
+          }
+        }
+      },
+      "independent_reference": {
+        "hf_eh": -1.1336033941045043,
+        "corr_eh": -0.034162767522262105,
+        "total_eh": -1.1677661616267665
+      }
+    },
+    {
+      "group": "hf",
+      "status": "Scientifically validated",
+      "observation": {
+        "metric": "mp2_CBS_Helgaker_KartonMartin",
+        "actual": -100.43175017724788,
+        "reference": -100.43175017772228,
+        "unit": "Eh",
+        "abs_error": 4.744009629575885e-10,
+        "rel_error": 4.723615411641207e-12,
+        "tolerance": 5e-06,
+        "status": "Pass"
+      },
+      "finite_basis_points": [
+        {
+          "cardinal_n": 2,
+          "basis_name": "cc-pVDZ",
+          "e_scf": -100.019418702782,
+          "e_corr": -0.20377336985399097,
+          "method": "MP2/all-electron",
+          "basis_family": "cc-pVXZ",
+          "energy_kind": "total_and_correlation",
+          "provenance": "ORCA 6.1.1 homogeneous gas protocol"
+        },
+        {
+          "cardinal_n": 3,
+          "basis_name": "cc-pVTZ",
+          "e_scf": -100.058020634646,
+          "e_corr": -0.2849538999890058,
+          "method": "MP2/all-electron",
+          "basis_family": "cc-pVXZ",
+          "energy_kind": "total_and_correlation",
+          "provenance": "ORCA 6.1.1 homogeneous gas protocol"
+        },
+        {
+          "cardinal_n": 4,
+          "basis_name": "cc-pVQZ",
+          "e_scf": -100.067694902293,
+          "e_corr": -0.32899920883500045,
+          "method": "MP2/all-electron",
+          "basis_family": "cc-pVXZ",
+          "energy_kind": "total_and_correlation",
+          "provenance": "ORCA 6.1.1 homogeneous gas protocol"
+        }
+      ],
+      "calc_cbs_output": {
+        "scheme": "all",
+        "e_cbs_hartree": -100.43175017724788,
+        "e_cbs_ev": -2732.887145433666,
+        "e_scf_cbs_hartree": -100.07060979709283,
+        "e_corr_cbs_hartree": -0.3611403801550506,
+        "cbs_shift_from_largest_kcal_mol": -21.998013613606176,
+        "basis_points": [
+          {
+            "cardinal_n": 2,
+            "basis_name": "cc-pVDZ",
+            "e_scf": -100.019418702782,
+            "e_corr": -0.20377336985399097,
+            "e_total": -100.223192072636
+          },
+          {
+            "cardinal_n": 3,
+            "basis_name": "cc-pVTZ",
+            "e_scf": -100.058020634646,
+            "e_corr": -0.2849538999890058,
+            "e_total": -100.342974534635
+          },
+          {
+            "cardinal_n": 4,
+            "basis_name": "cc-pVQZ",
+            "e_scf": -100.067694902293,
+            "e_corr": -0.32899920883500045,
+            "e_total": -100.396694111128
+          }
+        ],
+        "convergence_residuals": [
+          {
+            "cardinal_n": 2,
+            "basis_name": "cc-pVDZ",
+            "e_total_hartree": -100.223192072636,
+            "diff_from_cbs_hartree": 0.20855810461188184,
+            "diff_from_cbs_kcal_mol": 130.87218653659897
+          },
+          {
+            "cardinal_n": 3,
+            "basis_name": "cc-pVTZ",
+            "e_total_hartree": -100.342974534635,
+            "diff_from_cbs_hartree": 0.08877564261287318,
+            "diff_from_cbs_kcal_mol": 55.707556805617784
+          },
+          {
+            "cardinal_n": 4,
+            "basis_name": "cc-pVQZ",
+            "e_total_hartree": -100.396694111128,
+            "diff_from_cbs_hartree": 0.03505606611987844,
+            "diff_from_cbs_kcal_mol": 21.998013613606176
+          }
+        ],
+        "all_schemes": {
+          "helgaker_2pt": {
+            "e_cbs_hartree": -100.43175017724788,
+            "e_scf_cbs_hartree": -100.07060979709283,
+            "e_corr_cbs_hartree": -0.3611403801550506,
+            "scf_model": "karton_martin_exp_sqrt (alpha=5.46)",
+            "corr_model": "helgaker_x3"
+          },
+          "karton_martin": {
+            "e_cbs_hartree": -100.43175017724788,
+            "e_scf_cbs_hartree": -100.07060979709283,
+            "e_corr_cbs_hartree": -0.3611403801550506,
+            "scf_model": "karton_martin_exp_sqrt (alpha=5.46)",
+            "corr_model": "helgaker_x3"
+          },
+          "truhlar_2pt": {
+            "e_cbs_hartree": -100.4524017050304,
+            "e_scf_cbs_hartree": -100.07352470862321,
+            "e_corr_cbs_hartree": -0.37887699640718453,
+            "scf_model": "truhlar_power (alpha=3.4)",
+            "corr_model": "truhlar_power (beta=2.2)"
+          },
+          "exp_3pt": {
+            "e_cbs_hartree": -100.43207064406604,
+            "e_scf_cbs_hartree": -100.070930263911,
+            "e_corr_cbs_hartree": -0.3611403801550506,
+            "scf_fit_params": {
+              "A": 0.8201373581210664,
+              "B": 1.383832782858112
+            },
+            "scf_model": "feller_3pt_exp",
+            "corr_model": "helgaker_x3"
+          }
+        }
+      },
+      "independent_reference": {
+        "hf_eh": -100.07060979745725,
+        "corr_eh": -0.36114038026502354,
+        "total_eh": -100.43175017772228
+      }
+    },
+    {
+      "group": "water",
+      "status": "Scientifically validated",
+      "observation": {
+        "metric": "mp2_CBS_Helgaker_KartonMartin",
+        "actual": -76.40800753002874,
+        "reference": -76.40800753773873,
+        "unit": "Eh",
+        "abs_error": 7.709985538895126e-09,
+        "rel_error": 1.0090546511224077e-10,
+        "tolerance": 5e-06,
+        "status": "Pass"
+      },
+      "finite_basis_points": [
+        {
+          "cardinal_n": 2,
+          "basis_name": "cc-pVDZ",
+          "e_scf": -76.026027718844,
+          "e_corr": -0.2047986942209974,
+          "method": "MP2/all-electron",
+          "basis_family": "cc-pVXZ",
+          "energy_kind": "total_and_correlation",
+          "provenance": "ORCA 6.1.1 homogeneous gas protocol"
+        },
+        {
+          "cardinal_n": 3,
+          "basis_name": "cc-pVTZ",
+          "e_scf": -76.056136469424,
+          "e_corr": -0.27588203981198944,
+          "method": "MP2/all-electron",
+          "basis_family": "cc-pVXZ",
+          "energy_kind": "total_and_correlation",
+          "provenance": "ORCA 6.1.1 homogeneous gas protocol"
+        },
+        {
+          "cardinal_n": 4,
+          "basis_name": "cc-pVQZ",
+          "e_scf": -76.063756608307,
+          "e_corr": -0.31408043753299353,
+          "method": "MP2/all-electron",
+          "basis_family": "cc-pVXZ",
+          "energy_kind": "total_and_correlation",
+          "provenance": "ORCA 6.1.1 homogeneous gas protocol"
+        }
+      ],
+      "calc_cbs_output": {
+        "scheme": "all",
+        "e_cbs_hartree": -76.40800753002874,
+        "e_cbs_ev": -2079.1678051859717,
+        "e_scf_cbs_hartree": -76.06605258605069,
+        "e_corr_cbs_hartree": -0.34195494397805054,
+        "cbs_shift_from_largest_kcal_mol": -18.932264665507972,
+        "basis_points": [
+          {
+            "cardinal_n": 2,
+            "basis_name": "cc-pVDZ",
+            "e_scf": -76.026027718844,
+            "e_corr": -0.2047986942209974,
+            "e_total": -76.230826413065
+          },
+          {
+            "cardinal_n": 3,
+            "basis_name": "cc-pVTZ",
+            "e_scf": -76.056136469424,
+            "e_corr": -0.27588203981198944,
+            "e_total": -76.332018509236
+          },
+          {
+            "cardinal_n": 4,
+            "basis_name": "cc-pVQZ",
+            "e_scf": -76.063756608307,
+            "e_corr": -0.31408043753299353,
+            "e_total": -76.37783704584
+          }
+        ],
+        "convergence_residuals": [
+          {
+            "cardinal_n": 2,
+            "basis_name": "cc-pVDZ",
+            "e_total_hartree": -76.230826413065,
+            "diff_from_cbs_hartree": 0.1771811169637374,
+            "diff_from_cbs_kcal_mol": 111.18282951982746
+          },
+          {
+            "cardinal_n": 3,
+            "basis_name": "cc-pVTZ",
+            "e_total_hartree": -76.332018509236,
+            "diff_from_cbs_hartree": 0.07598902079274694,
+            "diff_from_cbs_kcal_mol": 47.6838304722266
+          },
+          {
+            "cardinal_n": 4,
+            "basis_name": "cc-pVQZ",
+            "e_total_hartree": -76.37783704584,
+            "diff_from_cbs_hartree": 0.03017048418874424,
+            "diff_from_cbs_kcal_mol": 18.932264665507972
+          }
+        ],
+        "all_schemes": {
+          "helgaker_2pt": {
+            "e_cbs_hartree": -76.40800753002874,
+            "e_scf_cbs_hartree": -76.06605258605069,
+            "e_corr_cbs_hartree": -0.34195494397805054,
+            "scf_model": "karton_martin_exp_sqrt (alpha=5.46)",
+            "corr_model": "helgaker_x3"
+          },
+          "karton_martin": {
+            "e_cbs_hartree": -76.40800753002874,
+            "e_scf_cbs_hartree": -76.06605258605069,
+            "e_corr_cbs_hartree": -0.34195494397805054,
+            "scf_model": "karton_martin_exp_sqrt (alpha=5.46)",
+            "corr_model": "helgaker_x3"
+          },
+          "truhlar_2pt": {
+            "e_cbs_hartree": -76.42568564312377,
+            "e_scf_cbs_hartree": -76.06834857697255,
+            "e_corr_cbs_hartree": -0.35733706615121474,
+            "scf_model": "truhlar_power (alpha=3.4)",
+            "corr_model": "truhlar_power (beta=2.2)"
+          },
+          "exp_3pt": {
+            "e_cbs_hartree": -76.40829359324776,
+            "e_scf_cbs_hartree": -76.06633864926971,
+            "e_corr_cbs_hartree": -0.34195494397805054,
+            "scf_fit_params": {
+              "A": 0.6293359149806632,
+              "B": 1.374021250800551
+            },
+            "scf_model": "feller_3pt_exp",
+            "corr_model": "helgaker_x3"
+          }
+        }
+      },
+      "independent_reference": {
+        "hf_eh": -76.06605258669971,
+        "corr_eh": -0.3419549510390094,
+        "total_eh": -76.40800753773873
+      }
+    }
+  ],
+  "rrho": [
+    {
+      "system": "h2",
+      "case_id": "h2-optfreq",
+      "native_orca_thermochemistry": {
+        "enthalpy_hartree": -1.11516838,
+        "gibbs_free_energy_hartree": -1.12997117,
+        "unit": "hartree",
+        "thermochemistry_model": null,
+        "block_index": 1,
+        "source_line_start": 2650,
+        "source_line_end": 2736,
+        "electronic_energy_hartree": -1.128928568595
+      },
+      "calclens_rrho": {
+        "temperature_k": 298.15,
+        "pressure_atm": 1.0,
+        "concentration_m": null,
+        "zpe_hartree": 0.01045553641323851,
+        "zpe_kcal_mol": 6.560948155718426,
+        "thermal_energy_corr_hartree": 0.01281599858738377,
+        "thermal_energy_corr_kcal_mol": 8.042160533162056,
+        "h_corr_hartree": 0.01376018345502806,
+        "h_corr_kcal_mol": 8.63464548287582,
+        "g_corr_hartree": -0.001042652972519669,
+        "g_corr_kcal_mol": -0.6542746184160991,
+        "g_corr_standard_pressure_kcal_mol": -0.6542746184160991,
+        "concentration_correction_hartree": 0.0,
+        "concentration_correction_kcal_mol": 0.0,
+        "s_total_j_mol_k": 130.35331780582052,
+        "s_total_cal_mol_k": 31.15519068016743,
+        "ts_hartree": 0.01480283642754773,
+        "ts_kcal_mol": 9.288920101291918,
+        "h_hartree": -1.1151683851399719,
+        "h_kcal_mol": -699.7787268509803,
+        "g_hartree": -1.1299712215675195,
+        "g_kcal_mol": -709.0676469522729,
+        "components": {
+          "translational": {
+            "q": 112509.65179217774,
+            "h_kcal_mol": 1.4812123742844097,
+            "s_j_mol_k": 117.48996089446247
+          },
+          "rotational": {
+            "rotor_type": "linear",
+            "q": 1.7282446218119047,
+            "h_kcal_mol": 0.5924849497137639,
+            "s_j_mol_k": 12.863356865022272
+          },
+          "electronic": {
+            "q": 1.0,
+            "s_j_mol_k": 0.0
+          },
+          "vibrational": {
+            "zpe_kcal_mol": 6.560948155718426,
+            "thermal_kcal_mol": 3.159219919147838e-09,
+            "s_rrho_j_mol_k": 4.633576506986953e-08,
+            "s_qrrho_j_mol_k": 4.633576506986953e-08,
+            "qrrho_entropy_shift_j_mol_k": 0.0,
+            "low_frequency_mode_count": 0
+          }
+        }
+      },
+      "independent_rrho": {
+        "ZPE": 0.010455531104291926,
+        "H_tot": -1.1151683915403843,
+        "G_tot": -1.1299712222471425,
+        "S_tot": 4.964893747026139e-05,
+        "Cv_tot": 7.917026670525032e-06,
+        "Cp_tot": 1.1083837189144053e-05
+      },
+      "observations": [
+        {
+          "metric": "RRHO_zpe",
+          "actual": 0.01045553641323851,
+          "reference": 0.010455531104291926,
+          "unit": "Eh",
+          "abs_error": 5.308946584431373e-09,
+          "rel_error": 5.077644101935755e-07,
+          "tolerance": 4e-05,
+          "status": "Pass"
+        },
+        {
+          "metric": "RRHO_enthalpy",
+          "actual": -1.1151683851399719,
+          "reference": -1.1151683915403843,
+          "unit": "Eh",
+          "abs_error": 6.40041242228051e-09,
+          "rel_error": 5.7394134113141495e-09,
+          "tolerance": 4e-05,
+          "status": "Pass"
+        },
+        {
+          "metric": "RRHO_Gibbs_free_energy",
+          "actual": -1.1299712215675195,
+          "reference": -1.1299712222471425,
+          "unit": "Eh",
+          "abs_error": 6.796230245242896e-10,
+          "rel_error": 6.014516220800226e-10,
+          "tolerance": 5e-05,
+          "status": "Pass"
+        }
+      ]
+    },
+    {
+      "system": "water",
+      "case_id": "water-optfreq",
+      "native_orca_thermochemistry": {
+        "enthalpy_hartree": -75.93445112,
+        "gibbs_free_energy_hartree": -75.95582138,
+        "unit": "hartree",
+        "thermochemistry_model": null,
+        "block_index": 1,
+        "source_line_start": 3183,
+        "source_line_end": 3269,
+        "electronic_energy_hartree": -75.961338493688
+      },
+      "calclens_rrho": {
+        "temperature_k": 298.15,
+        "pressure_atm": 1.0,
+        "concentration_m": null,
+        "zpe_hartree": 0.023108889480747928,
+        "zpe_kcal_mol": 14.501047084245414,
+        "thermal_energy_corr_hartree": 0.025943156092082413,
+        "thermal_energy_corr_kcal_mol": 16.279576234878395,
+        "h_corr_hartree": 0.026887340959726704,
+        "h_corr_kcal_mol": 16.87206118459216,
+        "g_corr_hartree": 0.005517017303590824,
+        "g_corr_kcal_mol": 3.461980626573056,
+        "g_corr_standard_pressure_kcal_mol": 3.461980626573056,
+        "concentration_correction_hartree": 0.0,
+        "concentration_correction_kcal_mol": 0.0,
+        "s_total_j_mol_k": 188.18640635502913,
+        "s_total_cal_mol_k": 44.97763058198593,
+        "ts_hartree": 0.02137032365613588,
+        "ts_kcal_mol": 13.410080558019104,
+        "h_hartree": -75.93445115272827,
+        "h_kcal_mol": -47649.587506118674,
+        "g_hartree": -75.95582147638441,
+        "g_kcal_mol": -47662.9975866767,
+        "components": {
+          "translational": {
+            "q": 3005421.497905733,
+            "h_kcal_mol": 1.4812123742844097,
+            "s_j_mol_k": 144.80408548958974
+          },
+          "rotational": {
+            "rotor_type": "nonlinear",
+            "q": 41.085943117621625,
+            "h_kcal_mol": 0.8887274245706457,
+            "s_j_mol_k": 43.365460371549695
+          },
+          "electronic": {
+            "q": 1.0,
+            "s_j_mol_k": 0.0
+          },
+          "vibrational": {
+            "zpe_kcal_mol": 14.501047084245414,
+            "thermal_kcal_mol": 0.0010743014916911923,
+            "s_rrho_j_mol_k": 0.01686049388970253,
+            "s_qrrho_j_mol_k": 0.01686049388970253,
+            "qrrho_entropy_shift_j_mol_k": 0.0,
+            "low_frequency_mode_count": 0
+          }
+        }
+      },
+      "independent_rrho": {
+        "ZPE": 0.023108987268938168,
+        "H_tot": -75.93445105631919,
+        "G_tot": -75.95582136957754,
+        "S_tot": 7.167638188274531e-05,
+        "Cv_tot": 9.54894518261995e-06,
+        "Cp_tot": 1.2715755701238971e-05
+      },
+      "observations": [
+        {
+          "metric": "RRHO_zpe",
+          "actual": 0.023108889480747928,
+          "reference": 0.023108987268938168,
+          "unit": "Eh",
+          "abs_error": 9.778819023975593e-08,
+          "rel_error": 4.231608642201186e-06,
+          "tolerance": 4e-05,
+          "status": "Pass"
+        },
+        {
+          "metric": "RRHO_enthalpy",
+          "actual": -75.93445115272827,
+          "reference": -75.93445105631919,
+          "unit": "Eh",
+          "abs_error": 9.640908160690742e-08,
+          "rel_error": 1.2696355905095379e-09,
+          "tolerance": 4e-05,
+          "status": "Pass"
+        },
+        {
+          "metric": "RRHO_Gibbs_free_energy",
+          "actual": -75.95582147638441,
+          "reference": -75.95582136957754,
+          "unit": "Eh",
+          "abs_error": 1.0680687978492642e-07,
+          "rel_error": 1.4061710854950429e-09,
+          "tolerance": 5e-05,
+          "status": "Pass"
+        }
+      ]
+    },
+    {
+      "system": "hf",
+      "case_id": "hf-optfreq",
+      "native_orca_thermochemistry": {
+        "enthalpy_hartree": -99.91929099,
+        "gibbs_free_energy_hartree": -99.93895737,
+        "unit": "hartree",
+        "thermochemistry_model": null,
+        "block_index": 1,
+        "source_line_start": 2712,
+        "source_line_end": 2798,
+        "electronic_energy_hartree": -99.932831693567
+      },
+      "calclens_rrho": {
+        "temperature_k": 298.15,
+        "pressure_atm": 1.0,
+        "concentration_m": null,
+        "zpe_hartree": 0.010236034962429478,
+        "zpe_kcal_mol": 6.423208915765172,
+        "thermal_energy_corr_hartree": 0.01259649713938663,
+        "thermal_energy_corr_kcal_mol": 7.904421294973291,
+        "h_corr_hartree": 0.013540682007030921,
+        "h_corr_kcal_mol": 8.496906244687056,
+        "g_corr_hartree": -0.006125759351391045,
+        "g_corr_kcal_mol": -3.84397202882824,
+        "g_corr_standard_pressure_kcal_mol": -3.84397202882824,
+        "concentration_correction_hartree": 0.0,
+        "concentration_correction_kcal_mol": 0.0,
+        "s_total_j_mol_k": 173.182071763837,
+        "s_total_cal_mol_k": 41.391508547762186,
+        "ts_hartree": 0.019666441358421966,
+        "ts_kcal_mol": 12.340878273515296,
+        "h_hartree": -99.91929101155996,
+        "h_kcal_mol": -62700.30175142183,
+        "g_hartree": -99.93895745291839,
+        "g_kcal_mol": -62712.64262969534,
+        "components": {
+          "translational": {
+            "q": 3517178.3049172447,
+            "h_kcal_mol": 1.4812123742844097,
+            "s_j_mol_k": 146.11146178972567
+          },
+          "rotational": {
+            "rotor_type": "linear",
+            "q": 9.543363632453365,
+            "h_kcal_mol": 0.5924849497137639,
+            "s_j_mol_k": 27.07060990182918
+          },
+          "electronic": {
+            "q": 1.0,
+            "s_j_mol_k": 0.0
+          },
+          "vibrational": {
+            "zpe_kcal_mol": 6.423208915765172,
+            "thermal_kcal_mol": 4.923709571317991e-09,
+            "s_rrho_j_mol_k": 7.228214947415918e-08,
+            "s_qrrho_j_mol_k": 7.228214947415918e-08,
+            "qrrho_entropy_shift_j_mol_k": 0.0,
+            "low_frequency_mode_count": 0
+          }
+        }
+      },
+      "independent_rrho": {
+        "ZPE": 0.0,
+        "H_tot": -99.92952704774794,
+        "G_tot": -99.94919350969957,
+        "S_tot": 6.596163659776596e-05,
+        "Cv_tot": 7.917026296547553e-06,
+        "Cp_tot": 1.1083836815166574e-05
+      },
+      "observations": [
+        {
+          "metric": "RRHO_zpe",
+          "actual": 0.010236034962429478,
+          "reference": 0.0,
+          "unit": "Eh",
+          "abs_error": 0.010236034962429478,
+          "rel_error": null,
+          "tolerance": 4e-05,
+          "status": "Failed"
+        },
+        {
+          "metric": "RRHO_enthalpy",
+          "actual": -99.91929101155996,
+          "reference": -99.92952704774794,
+          "unit": "Eh",
+          "abs_error": 0.010236036187976083,
+          "rel_error": 0.00010243254912119358,
+          "tolerance": 4e-05,
+          "status": "Failed"
+        },
+        {
+          "metric": "RRHO_Gibbs_free_energy",
+          "actual": -99.93895745291839,
+          "reference": -99.94919350969957,
+          "unit": "Eh",
+          "abs_error": 0.010236056781181446,
+          "rel_error": 0.00010241260005953012,
+          "tolerance": 5e-05,
+          "status": "Failed"
+        }
+      ]
+    }
+  ],
+  "method_studio": [
+    {
+      "id": "h2-ccsdt",
+      "reference_method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+      "protocol_method": "CCSD(T)",
+      "case_count": 6,
+      "entrypoint": "/api/v3/chemistry/benchmark - ChemistryStudioService.benchmark_analyze",
+      "payload": "studio_payloads/h2-ccsdt.json",
+      "result": {
+        "reference_method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+        "n_reference_systems": 6,
+        "reference_systems": [
+          "h2@0.5800A",
+          "h2@0.6600A",
+          "h2@0.7414A",
+          "h2@0.8400A",
+          "h2@0.9500A",
+          "h2@1.0500A"
+        ],
+        "methods": [
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "is_reference": false,
+            "n_matched": 6,
+            "mae_kcal_mol": 4.027308396622094e-06,
+            "rmse_kcal_mol": 6.306993256237944e-06,
+            "max_abs_error_kcal_mol": 1.1048579146688553e-05,
+            "signed_mean_error_kcal_mol": 4.027308396622094e-06,
+            "mae_kj_mol": 1.685025833146684e-05,
+            "rmse_kj_mol": 2.638845978409956e-05,
+            "max_abs_error_kj_mol": 4.622725514974491e-05,
+            "signed_mean_error_kj_mol": 1.685025833146684e-05,
+            "r_squared": 0.9999999999993788,
+            "worst_system_id": "h2@1.0500A"
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "is_reference": true,
+            "n_matched": 6,
+            "mae_kcal_mol": 0.0,
+            "rmse_kcal_mol": 0.0,
+            "max_abs_error_kcal_mol": 0.0,
+            "signed_mean_error_kcal_mol": 0.0,
+            "mae_kj_mol": 0.0,
+            "rmse_kj_mol": 0.0,
+            "max_abs_error_kj_mol": 0.0,
+            "signed_mean_error_kj_mol": 0.0,
+            "r_squared": 1.0,
+            "worst_system_id": "h2@0.5800A"
+          }
+        ],
+        "ranking": [
+          "ORCA 6.1.1 CCSD(T)/def2-SVP"
+        ],
+        "residuals": [
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "system_id": "h2@0.5800A",
+            "reference_kcal_mol": 19.94638795805599,
+            "method_kcal_mol": 19.94638854308712,
+            "error_kcal_mol": 5.850311310950929e-07,
+            "abs_error_kcal_mol": 5.850311310950929e-07
+          },
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "system_id": "h2@0.6600A",
+            "reference_kcal_mol": 4.916313229917815,
+            "method_kcal_mol": 4.916313436940643,
+            "error_kcal_mol": 2.0702282821360996e-07,
+            "abs_error_kcal_mol": 2.0702282821360996e-07
+          },
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "system_id": "h2@0.7414A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "system_id": "h2@0.8400A",
+            "reference_kcal_mol": 2.154568578833851,
+            "method_kcal_mol": 2.1545702525743646,
+            "error_kcal_mol": 1.6737405137412509e-06,
+            "abs_error_kcal_mol": 1.6737405137412509e-06
+          },
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "system_id": "h2@0.9500A",
+            "reference_kcal_mol": 10.205066485166569,
+            "method_kcal_mol": 10.205077134643329,
+            "error_kcal_mol": 1.0649476759994059e-05,
+            "abs_error_kcal_mol": 1.0649476759994059e-05
+          },
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "system_id": "h2@1.0500A",
+            "reference_kcal_mol": 19.960435430495476,
+            "method_kcal_mol": 19.960446479074623,
+            "error_kcal_mol": 1.1048579146688553e-05,
+            "abs_error_kcal_mol": 1.1048579146688553e-05
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "system_id": "h2@0.5800A",
+            "reference_kcal_mol": 19.94638795805599,
+            "method_kcal_mol": 19.94638795805599,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "system_id": "h2@0.6600A",
+            "reference_kcal_mol": 4.916313229917815,
+            "method_kcal_mol": 4.916313229917815,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "system_id": "h2@0.7414A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "system_id": "h2@0.8400A",
+            "reference_kcal_mol": 2.154568578833851,
+            "method_kcal_mol": 2.154568578833851,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "system_id": "h2@0.9500A",
+            "reference_kcal_mol": 10.205066485166569,
+            "method_kcal_mol": 10.205066485166569,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "system_id": "h2@1.0500A",
+            "reference_kcal_mol": 19.960435430495476,
+            "method_kcal_mol": 19.960435430495476,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          }
+        ]
+      },
+      "observations": [
+        {
+          "metric": "Studio_MAE",
+          "actual": 4.027308396622094e-06,
+          "reference": 4.027308396913137e-06,
+          "unit": "kcal/mol",
+          "abs_error": 2.9104306177541936e-16,
+          "rel_error": 7.22673888094835e-11,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_RMSE",
+          "actual": 6.306993256237944e-06,
+          "reference": 6.3069932563688e-06,
+          "unit": "kcal/mol",
+          "abs_error": 1.308555789224751e-16,
+          "rel_error": 2.0747696026206653e-11,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_max_abs",
+          "actual": 1.1048579146688553e-05,
+          "reference": 1.1048579145692995e-05,
+          "unit": "kcal/mol",
+          "abs_error": 9.955584804894474e-16,
+          "rel_error": 9.010737646546528e-11,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        }
+      ]
+    },
+    {
+      "id": "h2-hf",
+      "reference_method": "PySCF 2.11.0 HF/def2-SVP",
+      "protocol_method": "HF",
+      "case_count": 6,
+      "entrypoint": "/api/v3/chemistry/benchmark - ChemistryStudioService.benchmark_analyze",
+      "payload": "studio_payloads/h2-hf.json",
+      "result": {
+        "reference_method": "PySCF 2.11.0 HF/def2-SVP",
+        "n_reference_systems": 6,
+        "reference_systems": [
+          "h2@0.5800A",
+          "h2@0.6600A",
+          "h2@0.7414A",
+          "h2@0.8400A",
+          "h2@0.9500A",
+          "h2@1.0500A"
+        ],
+        "methods": [
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "is_reference": false,
+            "n_matched": 6,
+            "mae_kcal_mol": 4.161080234451238e-07,
+            "rmse_kcal_mol": 4.84178309862069e-07,
+            "max_abs_error_kcal_mol": 7.460644617651724e-07,
+            "signed_mean_error_kcal_mol": 6.066062452347865e-08,
+            "mae_kj_mol": 1.7409959700943981e-06,
+            "rmse_kj_mol": 2.0258020484628967e-06,
+            "max_abs_error_kj_mol": 3.1215337080254813e-06,
+            "signed_mean_error_kj_mol": 2.538040530062347e-07,
+            "r_squared": 0.9999999999999969,
+            "worst_system_id": "h2@0.5800A"
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "is_reference": true,
+            "n_matched": 6,
+            "mae_kcal_mol": 0.0,
+            "rmse_kcal_mol": 0.0,
+            "max_abs_error_kcal_mol": 0.0,
+            "signed_mean_error_kcal_mol": 0.0,
+            "mae_kj_mol": 0.0,
+            "rmse_kj_mol": 0.0,
+            "max_abs_error_kj_mol": 0.0,
+            "signed_mean_error_kj_mol": 0.0,
+            "r_squared": 1.0,
+            "worst_system_id": "h2@0.5800A"
+          }
+        ],
+        "ranking": [
+          "ORCA 6.1.1 HF/def2-SVP"
+        ],
+        "residuals": [
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "system_id": "h2@0.5800A",
+            "reference_kcal_mol": 18.344894328292032,
+            "method_kcal_mol": 18.34489358222757,
+            "error_kcal_mol": -7.460644617651724e-07,
+            "abs_error_kcal_mol": 7.460644617651724e-07
+          },
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "system_id": "h2@0.6600A",
+            "reference_kcal_mol": 4.094218570143455,
+            "method_kcal_mol": 4.09421824986572,
+            "error_kcal_mol": -3.202777349997632e-07,
+            "abs_error_kcal_mol": 3.202777349997632e-07
+          },
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "system_id": "h2@0.7414A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "system_id": "h2@0.8400A",
+            "reference_kcal_mol": 3.2308768705678568,
+            "method_kcal_mol": 3.2308771543424455,
+            "error_kcal_mol": 2.8377458871631234e-07,
+            "abs_error_kcal_mol": 2.8377458871631234e-07
+          },
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "system_id": "h2@0.9500A",
+            "reference_kcal_mol": 12.661770227598288,
+            "method_kcal_mol": 12.66177073162989,
+            "error_kcal_mol": 5.040316022331126e-07,
+            "abs_error_kcal_mol": 5.040316022331126e-07
+          },
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "system_id": "h2@1.0500A",
+            "reference_kcal_mol": 23.920988866295634,
+            "method_kcal_mol": 23.920989508795387,
+            "error_kcal_mol": 6.424997529563825e-07,
+            "abs_error_kcal_mol": 6.424997529563825e-07
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "system_id": "h2@0.5800A",
+            "reference_kcal_mol": 18.344894328292032,
+            "method_kcal_mol": 18.344894328292032,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "system_id": "h2@0.6600A",
+            "reference_kcal_mol": 4.094218570143455,
+            "method_kcal_mol": 4.094218570143455,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "system_id": "h2@0.7414A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "system_id": "h2@0.8400A",
+            "reference_kcal_mol": 3.2308768705678568,
+            "method_kcal_mol": 3.2308768705678568,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "system_id": "h2@0.9500A",
+            "reference_kcal_mol": 12.661770227598288,
+            "method_kcal_mol": 12.661770227598288,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "system_id": "h2@1.0500A",
+            "reference_kcal_mol": 23.920988866295634,
+            "method_kcal_mol": 23.920988866295634,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          }
+        ]
+      },
+      "observations": [
+        {
+          "metric": "Studio_MAE",
+          "actual": 4.161080234451238e-07,
+          "reference": 4.161080234677239e-07,
+          "unit": "kcal/mol",
+          "abs_error": 2.260005664260641e-17,
+          "rel_error": 5.4312955694206706e-11,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_RMSE",
+          "actual": 4.84178309862069e-07,
+          "reference": 4.841783099053343e-07,
+          "unit": "kcal/mol",
+          "abs_error": 4.3265278275447187e-17,
+          "rel_error": 8.935815047953375e-11,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_max_abs",
+          "actual": 7.460644617651724e-07,
+          "reference": 7.460644621004086e-07,
+          "unit": "kcal/mol",
+          "abs_error": 3.3523626464458363e-16,
+          "rel_error": 4.493395432625044e-10,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        }
+      ]
+    },
+    {
+      "id": "h2-mp2",
+      "reference_method": "PySCF 2.11.0 MP2/def2-SVP",
+      "protocol_method": "MP2",
+      "case_count": 6,
+      "entrypoint": "/api/v3/chemistry/benchmark - ChemistryStudioService.benchmark_analyze",
+      "payload": "studio_payloads/h2-mp2.json",
+      "result": {
+        "reference_method": "PySCF 2.11.0 MP2/def2-SVP",
+        "n_reference_systems": 6,
+        "reference_systems": [
+          "h2@0.5800A",
+          "h2@0.6600A",
+          "h2@0.7414A",
+          "h2@0.8400A",
+          "h2@0.9500A",
+          "h2@1.0500A"
+        ],
+        "methods": [
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "is_reference": false,
+            "n_matched": 6,
+            "mae_kcal_mol": 2.0310191454579277e-07,
+            "rmse_kcal_mol": 3.332346687761347e-07,
+            "max_abs_error_kcal_mol": 7.441083340609111e-07,
+            "signed_mean_error_kcal_mol": -1.6578876582684643e-07,
+            "mae_kj_mol": 8.497784104595969e-07,
+            "rmse_kj_mol": 1.3942538541593477e-06,
+            "max_abs_error_kj_mol": 3.1133492697108523e-06,
+            "signed_mean_error_kj_mol": -6.936601962195255e-07,
+            "r_squared": 0.9999999999999984,
+            "worst_system_id": "h2@0.5800A"
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "is_reference": true,
+            "n_matched": 6,
+            "mae_kcal_mol": 0.0,
+            "rmse_kcal_mol": 0.0,
+            "max_abs_error_kcal_mol": 0.0,
+            "signed_mean_error_kcal_mol": 0.0,
+            "mae_kj_mol": 0.0,
+            "rmse_kj_mol": 0.0,
+            "max_abs_error_kj_mol": 0.0,
+            "signed_mean_error_kj_mol": 0.0,
+            "r_squared": 1.0,
+            "worst_system_id": "h2@0.5800A"
+          }
+        ],
+        "ranking": [
+          "ORCA 6.1.1 MP2/def2-SVP"
+        ],
+        "residuals": [
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "system_id": "h2@0.5800A",
+            "reference_kcal_mol": 19.217874321923613,
+            "method_kcal_mol": 19.21787357781528,
+            "error_kcal_mol": -7.441083340609111e-07,
+            "abs_error_kcal_mol": 7.441083340609111e-07
+          },
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "system_id": "h2@0.6600A",
+            "reference_kcal_mol": 4.521447134267567,
+            "method_kcal_mol": 4.521446814624085,
+            "error_kcal_mol": -3.1964348234936324e-07,
+            "abs_error_kcal_mol": 3.1964348234936324e-07
+          },
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "system_id": "h2@0.7414A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "system_id": "h2@0.8400A",
+            "reference_kcal_mol": 2.732311046257962,
+            "method_kcal_mol": 2.7323110033377374,
+            "error_kcal_mol": -4.292022470764323e-08,
+            "abs_error_kcal_mol": 4.292022470764323e-08
+          },
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "system_id": "h2@0.9500A",
+            "reference_kcal_mol": 11.595269541910339,
+            "method_kcal_mol": 11.595269631758763,
+            "error_kcal_mol": 8.984842381210001e-08,
+            "abs_error_kcal_mol": 8.984842381210001e-08
+          },
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "system_id": "h2@1.0500A",
+            "reference_kcal_mol": 22.28678462939969,
+            "method_kcal_mol": 22.286784651490713,
+            "error_kcal_mol": 2.209102234473903e-08,
+            "abs_error_kcal_mol": 2.209102234473903e-08
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "system_id": "h2@0.5800A",
+            "reference_kcal_mol": 19.217874321923613,
+            "method_kcal_mol": 19.217874321923613,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "system_id": "h2@0.6600A",
+            "reference_kcal_mol": 4.521447134267567,
+            "method_kcal_mol": 4.521447134267567,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "system_id": "h2@0.7414A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "system_id": "h2@0.8400A",
+            "reference_kcal_mol": 2.732311046257962,
+            "method_kcal_mol": 2.732311046257962,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "system_id": "h2@0.9500A",
+            "reference_kcal_mol": 11.595269541910339,
+            "method_kcal_mol": 11.595269541910339,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "system_id": "h2@1.0500A",
+            "reference_kcal_mol": 22.28678462939969,
+            "method_kcal_mol": 22.28678462939969,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          }
+        ]
+      },
+      "observations": [
+        {
+          "metric": "Studio_MAE",
+          "actual": 2.0310191454579277e-07,
+          "reference": 2.0310191479574338e-07,
+          "unit": "kcal/mol",
+          "abs_error": 2.4995060829813666e-16,
+          "rel_error": 1.2306659370962029e-09,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_RMSE",
+          "actual": 3.332346687761347e-07,
+          "reference": 3.3323466970005655e-07,
+          "unit": "kcal/mol",
+          "abs_error": 9.239218336457174e-16,
+          "rel_error": 2.772586161209866e-09,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_max_abs",
+          "actual": 7.441083340609111e-07,
+          "reference": 7.441083367262015e-07,
+          "unit": "kcal/mol",
+          "abs_error": 2.665290388972853e-15,
+          "rel_error": 3.581857986834463e-09,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        }
+      ]
+    },
+    {
+      "id": "h2-pbe",
+      "reference_method": "PySCF 2.11.0 PBE/def2-SVP",
+      "protocol_method": "PBE",
+      "case_count": 6,
+      "entrypoint": "/api/v3/chemistry/benchmark - ChemistryStudioService.benchmark_analyze",
+      "payload": "studio_payloads/h2-pbe.json",
+      "result": {
+        "reference_method": "PySCF 2.11.0 PBE/def2-SVP",
+        "n_reference_systems": 6,
+        "reference_systems": [
+          "h2@0.5800A",
+          "h2@0.6600A",
+          "h2@0.7414A",
+          "h2@0.8400A",
+          "h2@0.9500A",
+          "h2@1.0500A"
+        ],
+        "methods": [
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "is_reference": false,
+            "n_matched": 6,
+            "mae_kcal_mol": 3.248162193521716e-05,
+            "rmse_kcal_mol": 3.786690335091628e-05,
+            "max_abs_error_kcal_mol": 5.7620836361849115e-05,
+            "signed_mean_error_kcal_mol": 9.804292797140532e-06,
+            "mae_kj_mol": 0.00013590310617694862,
+            "rmse_kj_mol": 0.00015843512362023372,
+            "max_abs_error_kj_mol": 0.0002410855793379767,
+            "signed_mean_error_kj_mol": 4.102116106323598e-05,
+            "r_squared": 0.999999999977384,
+            "worst_system_id": "h2@1.0500A"
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "is_reference": true,
+            "n_matched": 6,
+            "mae_kcal_mol": 0.0,
+            "rmse_kcal_mol": 0.0,
+            "max_abs_error_kcal_mol": 0.0,
+            "signed_mean_error_kcal_mol": 0.0,
+            "mae_kj_mol": 0.0,
+            "rmse_kj_mol": 0.0,
+            "max_abs_error_kj_mol": 0.0,
+            "signed_mean_error_kj_mol": 0.0,
+            "r_squared": 1.0,
+            "worst_system_id": "h2@0.5800A"
+          }
+        ],
+        "ranking": [
+          "ORCA 6.1.1 PBE/def2-SVP"
+        ],
+        "residuals": [
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "system_id": "h2@0.5800A",
+            "reference_kcal_mol": 21.094596635920723,
+            "method_kcal_mol": 21.094549669064293,
+            "error_kcal_mol": -4.6966856430685766e-05,
+            "abs_error_kcal_mol": 4.6966856430685766e-05
+          },
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "system_id": "h2@0.6600A",
+            "reference_kcal_mol": 5.519061999871936,
+            "method_kcal_mol": 5.519040934740953,
+            "error_kcal_mol": -2.1065130983544123e-05,
+            "abs_error_kcal_mol": 2.1065130983544123e-05
+          },
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "system_id": "h2@0.7414A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "system_id": "h2@0.8400A",
+            "reference_kcal_mol": 1.439428187219636,
+            "method_kcal_mol": 1.439451925568231,
+            "error_kcal_mol": 2.3738348595037095e-05,
+            "abs_error_kcal_mol": 2.3738348595037095e-05
+          },
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "system_id": "h2@0.9500A",
+            "reference_kcal_mol": 8.816861726878178,
+            "method_kcal_mol": 8.816907225437419,
+            "error_kcal_mol": 4.5498559240186864e-05,
+            "abs_error_kcal_mol": 4.5498559240186864e-05
+          },
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "system_id": "h2@1.0500A",
+            "reference_kcal_mol": 18.165101611738383,
+            "method_kcal_mol": 18.165159232574744,
+            "error_kcal_mol": 5.7620836361849115e-05,
+            "abs_error_kcal_mol": 5.7620836361849115e-05
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "system_id": "h2@0.5800A",
+            "reference_kcal_mol": 21.094596635920723,
+            "method_kcal_mol": 21.094596635920723,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "system_id": "h2@0.6600A",
+            "reference_kcal_mol": 5.519061999871936,
+            "method_kcal_mol": 5.519061999871936,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "system_id": "h2@0.7414A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "system_id": "h2@0.8400A",
+            "reference_kcal_mol": 1.439428187219636,
+            "method_kcal_mol": 1.439428187219636,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "system_id": "h2@0.9500A",
+            "reference_kcal_mol": 8.816861726878178,
+            "method_kcal_mol": 8.816861726878178,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "system_id": "h2@1.0500A",
+            "reference_kcal_mol": 18.165101611738383,
+            "method_kcal_mol": 18.165101611738383,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          }
+        ]
+      },
+      "observations": [
+        {
+          "metric": "Studio_MAE",
+          "actual": 3.248162193521716e-05,
+          "reference": 3.248162193473086e-05,
+          "unit": "kcal/mol",
+          "abs_error": 4.863053319412169e-16,
+          "rel_error": 1.4971707167776518e-11,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_RMSE",
+          "actual": 3.786690335091628e-05,
+          "reference": 3.786690335031192e-05,
+          "unit": "kcal/mol",
+          "abs_error": 6.043613959977323e-16,
+          "rel_error": 1.59601483756594e-11,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_max_abs",
+          "actual": 5.7620836361849115e-05,
+          "reference": 5.762083636122706e-05,
+          "unit": "kcal/mol",
+          "abs_error": 6.220542201999801e-16,
+          "rel_error": 1.0795647190892895e-11,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        }
+      ]
+    },
+    {
+      "id": "hf-ccsdt",
+      "reference_method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+      "protocol_method": "CCSD(T)",
+      "case_count": 6,
+      "entrypoint": "/api/v3/chemistry/benchmark - ChemistryStudioService.benchmark_analyze",
+      "payload": "studio_payloads/hf-ccsdt.json",
+      "result": {
+        "reference_method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+        "n_reference_systems": 6,
+        "reference_systems": [
+          "hf@0.7200A",
+          "hf@0.8100A",
+          "hf@0.9168A",
+          "hf@1.0200A",
+          "hf@1.1200A",
+          "hf@1.2200A"
+        ],
+        "methods": [
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "is_reference": false,
+            "n_matched": 6,
+            "mae_kcal_mol": 4.975148628775609e-06,
+            "rmse_kcal_mol": 8.467306362608988e-06,
+            "max_abs_error_kcal_mol": 1.8719957367352436e-05,
+            "signed_mean_error_kcal_mol": -4.975148628775609e-06,
+            "mae_kj_mol": 2.081602186279715e-05,
+            "rmse_kj_mol": 3.5427209821156006e-05,
+            "max_abs_error_kj_mol": 7.83243016250026e-05,
+            "signed_mean_error_kj_mol": -2.081602186279715e-05,
+            "r_squared": 0.9999999999997432,
+            "worst_system_id": "hf@1.2200A"
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "is_reference": true,
+            "n_matched": 6,
+            "mae_kcal_mol": 0.0,
+            "rmse_kcal_mol": 0.0,
+            "max_abs_error_kcal_mol": 0.0,
+            "signed_mean_error_kcal_mol": 0.0,
+            "mae_kj_mol": 0.0,
+            "rmse_kj_mol": 0.0,
+            "max_abs_error_kj_mol": 0.0,
+            "signed_mean_error_kj_mol": 0.0,
+            "r_squared": 1.0,
+            "worst_system_id": "hf@0.7200A"
+          }
+        ],
+        "ranking": [
+          "ORCA 6.1.1 CCSD(T)/def2-SVP"
+        ],
+        "residuals": [
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "system_id": "hf@0.7200A",
+            "reference_kcal_mol": 48.58137879261038,
+            "method_kcal_mol": 48.58137789749499,
+            "error_kcal_mol": -8.951153915859322e-07,
+            "abs_error_kcal_mol": 8.951153915859322e-07
+          },
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "system_id": "hf@0.8100A",
+            "reference_kcal_mol": 11.26914852963301,
+            "method_kcal_mol": 11.269148490851038,
+            "error_kcal_mol": -3.878197318840648e-08,
+            "abs_error_kcal_mol": 3.878197318840648e-08
+          },
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "system_id": "hf@0.9168A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "system_id": "hf@1.0200A",
+            "reference_kcal_mol": 5.725482798576151,
+            "method_kcal_mol": 5.725481370366922,
+            "error_kcal_mol": -1.4282092291040271e-06,
+            "abs_error_kcal_mol": 1.4282092291040271e-06
+          },
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "system_id": "hf@1.1200A",
+            "reference_kcal_mol": 18.212159204619727,
+            "method_kcal_mol": 18.212150435791916,
+            "error_kcal_mol": -8.768827811422852e-06,
+            "abs_error_kcal_mol": 8.768827811422852e-06
+          },
+          {
+            "method": "ORCA 6.1.1 CCSD(T)/def2-SVP",
+            "system_id": "hf@1.2200A",
+            "reference_kcal_mol": 33.28050076854921,
+            "method_kcal_mol": 33.28048204859184,
+            "error_kcal_mol": -1.8719957367352436e-05,
+            "abs_error_kcal_mol": 1.8719957367352436e-05
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "system_id": "hf@0.7200A",
+            "reference_kcal_mol": 48.58137879261038,
+            "method_kcal_mol": 48.58137879261038,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "system_id": "hf@0.8100A",
+            "reference_kcal_mol": 11.26914852963301,
+            "method_kcal_mol": 11.26914852963301,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "system_id": "hf@0.9168A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "system_id": "hf@1.0200A",
+            "reference_kcal_mol": 5.725482798576151,
+            "method_kcal_mol": 5.725482798576151,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "system_id": "hf@1.1200A",
+            "reference_kcal_mol": 18.212159204619727,
+            "method_kcal_mol": 18.212159204619727,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 CCSD(T)/def2-SVP",
+            "system_id": "hf@1.2200A",
+            "reference_kcal_mol": 33.28050076854921,
+            "method_kcal_mol": 33.28050076854921,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          }
+        ]
+      },
+      "observations": [
+        {
+          "metric": "Studio_MAE",
+          "actual": 4.975148628775609e-06,
+          "reference": 4.975148628836719e-06,
+          "unit": "kcal/mol",
+          "abs_error": 6.111003901260875e-17,
+          "rel_error": 1.2283057969043508e-11,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_RMSE",
+          "actual": 8.467306362608988e-06,
+          "reference": 8.46730636267534e-06,
+          "unit": "kcal/mol",
+          "abs_error": 6.635147889021836e-17,
+          "rel_error": 7.836196784221928e-12,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_max_abs",
+          "actual": 1.8719957367352436e-05,
+          "reference": 1.8719957366443105e-05,
+          "unit": "kcal/mol",
+          "abs_error": 9.093305264589596e-16,
+          "rel_error": 4.857545926301099e-11,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        }
+      ]
+    },
+    {
+      "id": "hf-hf",
+      "reference_method": "PySCF 2.11.0 HF/def2-SVP",
+      "protocol_method": "HF",
+      "case_count": 6,
+      "entrypoint": "/api/v3/chemistry/benchmark - ChemistryStudioService.benchmark_analyze",
+      "payload": "studio_payloads/hf-hf.json",
+      "result": {
+        "reference_method": "PySCF 2.11.0 HF/def2-SVP",
+        "n_reference_systems": 6,
+        "reference_systems": [
+          "hf@0.7200A",
+          "hf@0.8100A",
+          "hf@0.9168A",
+          "hf@1.0200A",
+          "hf@1.1200A",
+          "hf@1.2200A"
+        ],
+        "methods": [
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "is_reference": false,
+            "n_matched": 6,
+            "mae_kcal_mol": 9.391512252321377e-07,
+            "rmse_kcal_mol": 1.1632689620032306e-06,
+            "max_abs_error_kcal_mol": 2.2694721621974168e-06,
+            "signed_mean_error_kcal_mol": -1.3536237108979776e-07,
+            "mae_kj_mol": 3.929408726371264e-06,
+            "rmse_kj_mol": 4.867117337021517e-06,
+            "max_abs_error_kj_mol": 9.495471526633992e-06,
+            "signed_mean_error_kj_mol": -5.663561606397139e-07,
+            "r_squared": 0.9999999999999952,
+            "worst_system_id": "hf@0.7200A"
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "is_reference": true,
+            "n_matched": 6,
+            "mae_kcal_mol": 0.0,
+            "rmse_kcal_mol": 0.0,
+            "max_abs_error_kcal_mol": 0.0,
+            "signed_mean_error_kcal_mol": 0.0,
+            "mae_kj_mol": 0.0,
+            "rmse_kj_mol": 0.0,
+            "max_abs_error_kj_mol": 0.0,
+            "signed_mean_error_kj_mol": 0.0,
+            "r_squared": 1.0,
+            "worst_system_id": "hf@0.7200A"
+          }
+        ],
+        "ranking": [
+          "ORCA 6.1.1 HF/def2-SVP"
+        ],
+        "residuals": [
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "system_id": "hf@0.7200A",
+            "reference_kcal_mol": 43.01594037348011,
+            "method_kcal_mol": 43.01593810400795,
+            "error_kcal_mol": -2.2694721621974168e-06,
+            "abs_error_kcal_mol": 2.2694721621974168e-06
+          },
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "system_id": "hf@0.8100A",
+            "reference_kcal_mol": 8.26175760038244,
+            "method_kcal_mol": 8.261756646313813,
+            "error_kcal_mol": -9.540686267683895e-07,
+            "abs_error_kcal_mol": 9.540686267683895e-07
+          },
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "system_id": "hf@0.9168A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "system_id": "hf@1.0200A",
+            "reference_kcal_mol": 8.658427624919584,
+            "method_kcal_mol": 8.658428164719341,
+            "error_kcal_mol": 5.397997568934443e-07,
+            "abs_error_kcal_mol": 5.397997568934443e-07
+          },
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "system_id": "hf@1.1200A",
+            "reference_kcal_mol": 24.073317957409873,
+            "method_kcal_mol": 24.073318804727755,
+            "error_kcal_mol": 8.47317881635945e-07,
+            "abs_error_kcal_mol": 8.47317881635945e-07
+          },
+          {
+            "method": "ORCA 6.1.1 HF/def2-SVP",
+            "system_id": "hf@1.2200A",
+            "reference_kcal_mol": 42.25939771142988,
+            "method_kcal_mol": 42.2593987356788,
+            "error_kcal_mol": 1.0242489238976304e-06,
+            "abs_error_kcal_mol": 1.0242489238976304e-06
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "system_id": "hf@0.7200A",
+            "reference_kcal_mol": 43.01594037348011,
+            "method_kcal_mol": 43.01594037348011,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "system_id": "hf@0.8100A",
+            "reference_kcal_mol": 8.26175760038244,
+            "method_kcal_mol": 8.26175760038244,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "system_id": "hf@0.9168A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "system_id": "hf@1.0200A",
+            "reference_kcal_mol": 8.658427624919584,
+            "method_kcal_mol": 8.658427624919584,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "system_id": "hf@1.1200A",
+            "reference_kcal_mol": 24.073317957409873,
+            "method_kcal_mol": 24.073317957409873,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 HF/def2-SVP",
+            "system_id": "hf@1.2200A",
+            "reference_kcal_mol": 42.25939771142988,
+            "method_kcal_mol": 42.25939771142988,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          }
+        ]
+      },
+      "observations": [
+        {
+          "metric": "Studio_MAE",
+          "actual": 9.391512252321377e-07,
+          "reference": 9.391512258406528e-07,
+          "unit": "kcal/mol",
+          "abs_error": 6.08515139691949e-16,
+          "rel_error": 6.47941591246133e-10,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_RMSE",
+          "actual": 1.1632689620032306e-06,
+          "reference": 1.1632689628915371e-06,
+          "unit": "kcal/mol",
+          "abs_error": 8.883065334333974e-16,
+          "rel_error": 7.636295317510529e-10,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_max_abs",
+          "actual": 2.2694721621974168e-06,
+          "reference": 2.26947216404567e-06,
+          "unit": "kcal/mol",
+          "abs_error": 1.848253419479669e-15,
+          "rel_error": 8.143979242225574e-10,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        }
+      ]
+    },
+    {
+      "id": "hf-mp2",
+      "reference_method": "PySCF 2.11.0 MP2/def2-SVP",
+      "protocol_method": "MP2",
+      "case_count": 6,
+      "entrypoint": "/api/v3/chemistry/benchmark - ChemistryStudioService.benchmark_analyze",
+      "payload": "studio_payloads/hf-mp2.json",
+      "result": {
+        "reference_method": "PySCF 2.11.0 MP2/def2-SVP",
+        "n_reference_systems": 6,
+        "reference_systems": [
+          "hf@0.7200A",
+          "hf@0.8100A",
+          "hf@0.9168A",
+          "hf@1.0200A",
+          "hf@1.1200A",
+          "hf@1.2200A"
+        ],
+        "methods": [
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "is_reference": false,
+            "n_matched": 6,
+            "mae_kcal_mol": 3.479524994058162e-06,
+            "rmse_kcal_mol": 4.382876863906582e-06,
+            "max_abs_error_kcal_mol": 7.934422391997487e-06,
+            "signed_mean_error_kcal_mol": -2.9139240934246877e-06,
+            "mae_kj_mol": 1.455833257513935e-05,
+            "rmse_kj_mol": 1.8337956798585142e-05,
+            "max_abs_error_kj_mol": 3.319762328811748e-05,
+            "signed_mean_error_kj_mol": -1.2191858406888894e-05,
+            "r_squared": 0.9999999999999322,
+            "worst_system_id": "hf@1.2200A"
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "is_reference": true,
+            "n_matched": 6,
+            "mae_kcal_mol": 0.0,
+            "rmse_kcal_mol": 0.0,
+            "max_abs_error_kcal_mol": 0.0,
+            "signed_mean_error_kcal_mol": 0.0,
+            "mae_kj_mol": 0.0,
+            "rmse_kj_mol": 0.0,
+            "max_abs_error_kj_mol": 0.0,
+            "signed_mean_error_kj_mol": 0.0,
+            "r_squared": 1.0,
+            "worst_system_id": "hf@0.7200A"
+          }
+        ],
+        "ranking": [
+          "ORCA 6.1.1 MP2/def2-SVP"
+        ],
+        "residuals": [
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "system_id": "hf@0.7200A",
+            "reference_kcal_mol": 48.637662218536434,
+            "method_kcal_mol": 48.637659473853574,
+            "error_kcal_mol": -2.7446828596566775e-06,
+            "abs_error_kcal_mol": 2.7446828596566775e-06
+          },
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "system_id": "hf@0.8100A",
+            "reference_kcal_mol": 11.280917328521667,
+            "method_kcal_mol": 11.280914774163858,
+            "error_kcal_mol": -2.554357809714247e-06,
+            "abs_error_kcal_mol": 2.554357809714247e-06
+          },
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "system_id": "hf@0.9168A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "system_id": "hf@1.0200A",
+            "reference_kcal_mol": 5.8140223685391925,
+            "method_kcal_mol": 5.814024065341894,
+            "error_kcal_mol": 1.696802701900424e-06,
+            "abs_error_kcal_mol": 1.696802701900424e-06
+          },
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "system_id": "hf@1.1200A",
+            "reference_kcal_mol": 18.55047429471112,
+            "method_kcal_mol": 18.550468347826918,
+            "error_kcal_mol": -5.946884201080138e-06,
+            "abs_error_kcal_mol": 5.946884201080138e-06
+          },
+          {
+            "method": "ORCA 6.1.1 MP2/def2-SVP",
+            "system_id": "hf@1.2200A",
+            "reference_kcal_mol": 34.10071257075066,
+            "method_kcal_mol": 34.10070463632827,
+            "error_kcal_mol": -7.934422391997487e-06,
+            "abs_error_kcal_mol": 7.934422391997487e-06
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "system_id": "hf@0.7200A",
+            "reference_kcal_mol": 48.637662218536434,
+            "method_kcal_mol": 48.637662218536434,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "system_id": "hf@0.8100A",
+            "reference_kcal_mol": 11.280917328521667,
+            "method_kcal_mol": 11.280917328521667,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "system_id": "hf@0.9168A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "system_id": "hf@1.0200A",
+            "reference_kcal_mol": 5.8140223685391925,
+            "method_kcal_mol": 5.8140223685391925,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "system_id": "hf@1.1200A",
+            "reference_kcal_mol": 18.55047429471112,
+            "method_kcal_mol": 18.55047429471112,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 MP2/def2-SVP",
+            "system_id": "hf@1.2200A",
+            "reference_kcal_mol": 34.10071257075066,
+            "method_kcal_mol": 34.10071257075066,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          }
+        ]
+      },
+      "observations": [
+        {
+          "metric": "Studio_MAE",
+          "actual": 3.479524994058162e-06,
+          "reference": 3.4795249947169415e-06,
+          "unit": "kcal/mol",
+          "abs_error": 6.587794512105585e-16,
+          "rel_error": 1.8933028278595538e-10,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_RMSE",
+          "actual": 4.382876863906582e-06,
+          "reference": 4.382876864980905e-06,
+          "unit": "kcal/mol",
+          "abs_error": 1.0743223801887303e-15,
+          "rel_error": 2.451180841452663e-10,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_max_abs",
+          "actual": 7.934422391997487e-06,
+          "reference": 7.93442239455686e-06,
+          "unit": "kcal/mol",
+          "abs_error": 2.5593727305669653e-15,
+          "rel_error": 3.2256572732033223e-10,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        }
+      ]
+    },
+    {
+      "id": "hf-pbe",
+      "reference_method": "PySCF 2.11.0 PBE/def2-SVP",
+      "protocol_method": "PBE",
+      "case_count": 6,
+      "entrypoint": "/api/v3/chemistry/benchmark - ChemistryStudioService.benchmark_analyze",
+      "payload": "studio_payloads/hf-pbe.json",
+      "result": {
+        "reference_method": "PySCF 2.11.0 PBE/def2-SVP",
+        "n_reference_systems": 6,
+        "reference_systems": [
+          "hf@0.7200A",
+          "hf@0.8100A",
+          "hf@0.9168A",
+          "hf@1.0200A",
+          "hf@1.1200A",
+          "hf@1.2200A"
+        ],
+        "methods": [
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "is_reference": false,
+            "n_matched": 6,
+            "mae_kcal_mol": 0.00018577691703288343,
+            "rmse_kcal_mol": 0.00023214722324437946,
+            "max_abs_error_kcal_mol": 0.00042387138974220306,
+            "signed_mean_error_kcal_mol": -0.00018577691703288343,
+            "mae_kj_mol": 0.0007772906208655843,
+            "rmse_kj_mol": 0.0009713039820544837,
+            "max_abs_error_kj_mol": 0.0017734778946813777,
+            "signed_mean_error_kj_mol": -0.0007772906208655843,
+            "r_squared": 0.9999999998181051,
+            "worst_system_id": "hf@1.2200A"
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "is_reference": true,
+            "n_matched": 6,
+            "mae_kcal_mol": 0.0,
+            "rmse_kcal_mol": 0.0,
+            "max_abs_error_kcal_mol": 0.0,
+            "signed_mean_error_kcal_mol": 0.0,
+            "mae_kj_mol": 0.0,
+            "rmse_kj_mol": 0.0,
+            "max_abs_error_kj_mol": 0.0,
+            "signed_mean_error_kj_mol": 0.0,
+            "r_squared": 1.0,
+            "worst_system_id": "hf@0.7200A"
+          }
+        ],
+        "ranking": [
+          "ORCA 6.1.1 PBE/def2-SVP"
+        ],
+        "residuals": [
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "system_id": "hf@0.7200A",
+            "reference_kcal_mol": 51.39418464074904,
+            "method_kcal_mol": 51.39394179529594,
+            "error_kcal_mol": -0.00024284545310138128,
+            "abs_error_kcal_mol": 0.00024284545310138128
+          },
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "system_id": "hf@0.8100A",
+            "reference_kcal_mol": 13.01628492807143,
+            "method_kcal_mol": 13.01617840575504,
+            "error_kcal_mol": -0.00010652231638985654,
+            "abs_error_kcal_mol": 0.00010652231638985654
+          },
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "system_id": "hf@0.9168A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "system_id": "hf@1.0200A",
+            "reference_kcal_mol": 3.8248474462662814,
+            "method_kcal_mol": 3.8247635726396747,
+            "error_kcal_mol": -8.387362660666753e-05,
+            "abs_error_kcal_mol": 8.387362660666753e-05
+          },
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "system_id": "hf@1.1200A",
+            "reference_kcal_mol": 14.53571865139691,
+            "method_kcal_mol": 14.535461102680554,
+            "error_kcal_mol": -0.0002575487163571921,
+            "abs_error_kcal_mol": 0.0002575487163571921
+          },
+          {
+            "method": "ORCA 6.1.1 PBE/def2-SVP",
+            "system_id": "hf@1.2200A",
+            "reference_kcal_mol": 28.105956097384855,
+            "method_kcal_mol": 28.105532225995113,
+            "error_kcal_mol": -0.00042387138974220306,
+            "abs_error_kcal_mol": 0.00042387138974220306
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "system_id": "hf@0.7200A",
+            "reference_kcal_mol": 51.39418464074904,
+            "method_kcal_mol": 51.39418464074904,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "system_id": "hf@0.8100A",
+            "reference_kcal_mol": 13.01628492807143,
+            "method_kcal_mol": 13.01628492807143,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "system_id": "hf@0.9168A",
+            "reference_kcal_mol": 0.0,
+            "method_kcal_mol": 0.0,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "system_id": "hf@1.0200A",
+            "reference_kcal_mol": 3.8248474462662814,
+            "method_kcal_mol": 3.8248474462662814,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "system_id": "hf@1.1200A",
+            "reference_kcal_mol": 14.53571865139691,
+            "method_kcal_mol": 14.53571865139691,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          },
+          {
+            "method": "PySCF 2.11.0 PBE/def2-SVP",
+            "system_id": "hf@1.2200A",
+            "reference_kcal_mol": 28.105956097384855,
+            "method_kcal_mol": 28.105956097384855,
+            "error_kcal_mol": 0.0,
+            "abs_error_kcal_mol": 0.0
+          }
+        ]
+      },
+      "observations": [
+        {
+          "metric": "Studio_MAE",
+          "actual": 0.00018577691703288343,
+          "reference": 0.00018577691703194703,
+          "unit": "kcal/mol",
+          "abs_error": 9.36398311321418e-16,
+          "rel_error": 5.040444885628018e-12,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_RMSE",
+          "actual": 0.00023214722324437946,
+          "reference": 0.0002321472232432584,
+          "unit": "kcal/mol",
+          "abs_error": 1.1210650463500116e-15,
+          "rel_error": 4.829112451520859e-12,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        },
+        {
+          "metric": "Studio_max_abs",
+          "actual": 0.00042387138974220306,
+          "reference": 0.0004238713897416953,
+          "unit": "kcal/mol",
+          "abs_error": 5.07786087483586e-16,
+          "rel_error": 1.1979720730692106e-12,
+          "tolerance": 1e-07,
+          "status": "Pass"
+        }
+      ]
+    }
+  ],
+  "vertical_ionization": {
+    "metric": "vertical_HF_deltaSCF_water_ionization_energy",
+    "actual": 249.157022430119,
+    "reference": 249.15702292118493,
+    "unit": "kcal/mol",
+    "abs_error": 4.910659185952682e-07,
+    "rel_error": 1.9709094001761514e-09,
+    "tolerance": 0.02,
+    "status": "Pass"
+  }
+}

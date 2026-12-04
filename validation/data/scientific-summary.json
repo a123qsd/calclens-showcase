@@ -1,0 +1,519 @@
+{
+  "cases": 336,
+  "statuses": {
+    "Scientifically validated": 314,
+    "Fixture validated": 21,
+    "Failed": 1
+  },
+  "wall_seconds_sequential": 313.7306854089984,
+  "core_hours": 0.07364722222222223,
+  "peak_rss_kib": 131408,
+  "boundary_cases": 12,
+  "boundary_failures": 0,
+  "numerical_instabilities": 0,
+  "repetitions": [
+    {
+      "case_id": "geometry-repeat",
+      "baseline": "geometry-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "spin-repeat",
+      "baseline": "spin-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "rrho-repeat",
+      "baseline": "rrho-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "qrrho-repeat",
+      "baseline": "qrrho-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "eyring-repeat",
+      "baseline": "eyring-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "nmr-repeat",
+      "baseline": "nmr-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "elf-repeat",
+      "baseline": "elf-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "nci-repeat",
+      "baseline": "nci-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "qtaim-repeat",
+      "baseline": "qtaim-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "qha-repeat",
+      "baseline": "qha-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "transport-repeat",
+      "baseline": "transport-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "md_trajectory-repeat",
+      "baseline": "md_trajectory-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "wham-repeat",
+      "baseline": "wham-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "phase_diagram-repeat",
+      "baseline": "phase_diagram-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "pourbaix-repeat",
+      "baseline": "pourbaix-00",
+      "identical_observations": true
+    },
+    {
+      "case_id": "work_function-repeat",
+      "baseline": "work_function-00",
+      "identical_observations": true
+    }
+  ],
+  "metrics": [
+    {
+      "family": "elf",
+      "quantity": "ELF_peak",
+      "unit": "dimensionless",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "maximum_absolute_error": 0.0,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "family": "elf",
+      "quantity": "single_orbital_high_localization_fraction",
+      "unit": "volume_fraction",
+      "n": 21,
+      "pass_count": 20,
+      "mae": 0.000870432081830347,
+      "rmse": 0.002935530647149473,
+      "maximum_absolute_error": 0.011776000000000009,
+      "maximum_relative_error": 0.011776000000000009
+    },
+    {
+      "family": "eyring",
+      "quantity": "log_forward_rate",
+      "unit": "log(s^-1)",
+      "n": 18,
+      "pass_count": 18,
+      "mae": 1.2335811384723962e-14,
+      "rmse": 1.2992930143631825e-14,
+      "maximum_absolute_error": 1.7763568394002505e-14,
+      "maximum_relative_error": 1.4351769540883822e-15
+    },
+    {
+      "family": "eyring",
+      "quantity": "log_reverse_rate",
+      "unit": "log(s^-1)",
+      "n": 18,
+      "pass_count": 18,
+      "mae": 1.2533184366879545e-14,
+      "rmse": 1.3233560403725999e-14,
+      "maximum_absolute_error": 1.9539925233402755e-14,
+      "maximum_relative_error": 1.5293890744100923e-15
+    },
+    {
+      "family": "eyring",
+      "quantity": "mixed_protocol_rejected",
+      "unit": "count",
+      "n": 3,
+      "pass_count": 3,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "maximum_absolute_error": 0.0,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "family": "geometry",
+      "quantity": "center_of_mass_max_abs",
+      "unit": "angstrom",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 1.9164564115553298e-16,
+      "rmse": 3.140768974829565e-16,
+      "maximum_absolute_error": 8.881784197001252e-16,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "geometry",
+      "quantity": "distance_preservation",
+      "unit": "angstrom",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 4.123685520036296e-16,
+      "rmse": 5.058757101642629e-16,
+      "maximum_absolute_error": 8.881784197001252e-16,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "geometry",
+      "quantity": "moment_max_abs",
+      "unit": "amu angstrom^2",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 1.6336138790913019e-15,
+      "rmse": 2.4373185557836826e-15,
+      "maximum_absolute_error": 7.105427357601002e-15,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "geometry",
+      "quantity": "rigid_transform_atom_id_rmsd",
+      "unit": "angstrom",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 4.337075553975411e-16,
+      "rmse": 4.621566722477645e-16,
+      "maximum_absolute_error": 7.28722260534306e-16,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "md_trajectory",
+      "quantity": "pbc_msd_max_abs",
+      "unit": "angstrom^2",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 5.000001015971412e-07,
+      "rmse": 5.000001015971463e-07,
+      "maximum_absolute_error": 5.000001692678779e-07,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "nci",
+      "quantity": "interior_rdg_rmse",
+      "unit": "dimensionless",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 0.0013359063372067408,
+      "rmse": 0.0014421591605865754,
+      "maximum_absolute_error": 0.002819566307274014,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "nci",
+      "quantity": "sign_lambda2_density",
+      "unit": "e/bohr^3",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "maximum_absolute_error": 0.0,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "nmr",
+      "quantity": "fid_complex_max_abs",
+      "unit": "amplitude",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 2.41887315800705e-13,
+      "rmse": 2.473384215370066e-13,
+      "maximum_absolute_error": 4.210040843461229e-13,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "nmr",
+      "quantity": "peak_count",
+      "unit": "count",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "maximum_absolute_error": 0.0,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "family": "nmr",
+      "quantity": "peak_shift_max_abs",
+      "unit": "ppm",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 8.188655241690515e-06,
+      "rmse": 8.65755744252689e-06,
+      "maximum_absolute_error": 1.2238988127410977e-05,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "phase_diagram",
+      "quantity": "composition_hull_max_abs",
+      "unit": "eV/atom",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 1.7850696720627308e-16,
+      "rmse": 2.0605756239583882e-16,
+      "maximum_absolute_error": 4.440892098500626e-16,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "pourbaix",
+      "quantity": "Cu_Nernst_boundary",
+      "unit": "V",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 2.361611128322217e-06,
+      "rmse": 2.783231322956885e-06,
+      "maximum_absolute_error": 4.959495651740697e-06,
+      "maximum_relative_error": 2.225026737121452e-05
+    },
+    {
+      "family": "pourbaix",
+      "quantity": "HER_Nernst_slope",
+      "unit": "V/pH",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 3.496847823386551e-07,
+      "rmse": 3.496847823386551e-07,
+      "maximum_absolute_error": 3.496847823386551e-07,
+      "maximum_relative_error": 5.9108963198864415e-06
+    },
+    {
+      "family": "qha",
+      "quantity": "relative_expansion_rate_error",
+      "unit": "dimensionless",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 3.169671765119814e-07,
+      "rmse": 4.0514407221608725e-07,
+      "maximum_absolute_error": 6.430968253789705e-07,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "qha",
+      "quantity": "v0_error_max",
+      "unit": "angstrom^3",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 9.691906638089503e-08,
+      "rmse": 1.1107611619109796e-07,
+      "maximum_absolute_error": 1.620599263674194e-07,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "qrrho",
+      "quantity": "grimme_vib_entropy",
+      "unit": "J/mol/K",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 1.0087843276908513e-06,
+      "rmse": 2.160856229835054e-06,
+      "maximum_absolute_error": 5.7508451618559775e-06,
+      "maximum_relative_error": 9.665948995990095e-08
+    },
+    {
+      "family": "qrrho",
+      "quantity": "non_positive_modes_ignored",
+      "unit": "count",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "maximum_absolute_error": 0.0,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "family": "qrrho",
+      "quantity": "truhlar_vib_entropy",
+      "unit": "J/mol/K",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 6.090366306515144e-15,
+      "rmse": 8.204640795236539e-15,
+      "maximum_absolute_error": 2.1316282072803006e-14,
+      "maximum_relative_error": 4.764179478456597e-16
+    },
+    {
+      "family": "qtaim",
+      "quantity": "BCP_coords_A",
+      "unit": "angstrom",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 1.0946648759404437e-09,
+      "rmse": 1.3078122781483809e-09,
+      "maximum_absolute_error": 2.285633016185784e-09,
+      "maximum_relative_error": 6.784116607367518e-10
+    },
+    {
+      "family": "qtaim",
+      "quantity": "classification",
+      "unit": "boolean_as_count",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "maximum_absolute_error": 0.0,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "family": "rrho",
+      "quantity": "g_correction_hartree",
+      "unit": "Eh",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 4.456010807323525e-12,
+      "rmse": 4.612743432643591e-12,
+      "maximum_absolute_error": 6.440433256149625e-12,
+      "maximum_relative_error": 2.6493101303489804e-08
+    },
+    {
+      "family": "rrho",
+      "quantity": "h_correction_hartree",
+      "unit": "Eh",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 6.317202052469064e-15,
+      "rmse": 6.3258550552909326e-15,
+      "maximum_absolute_error": 6.8660355179162025e-15,
+      "maximum_relative_error": 2.525143727128646e-13
+    },
+    {
+      "family": "rrho",
+      "quantity": "s_j_mol_k",
+      "unit": "J/mol/K",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 3.484932503419085e-08,
+      "rmse": 3.484932503419911e-08,
+      "maximum_absolute_error": 3.4849364283218165e-08,
+      "maximum_relative_error": 1.933780944685888e-10
+    },
+    {
+      "family": "rrho",
+      "quantity": "zpe_hartree",
+      "unit": "Eh",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 5.241508285603827e-15,
+      "rmse": 5.241666621129584e-15,
+      "maximum_absolute_error": 5.30825383648903e-15,
+      "maximum_relative_error": 2.525243989930688e-13
+    },
+    {
+      "family": "spin",
+      "quantity": "electron_count",
+      "unit": "electrons",
+      "n": 18,
+      "pass_count": 18,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "maximum_absolute_error": 0.0,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "family": "spin",
+      "quantity": "invalid_state_rejected",
+      "unit": "count",
+      "n": 3,
+      "pass_count": 3,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "maximum_absolute_error": 0.0,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "family": "transport",
+      "quantity": "half_filled_seebeck",
+      "unit": "uV/K",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 3.589583588774271e-15,
+      "rmse": 4.649295222146483e-15,
+      "maximum_absolute_error": 1.1366417590998344e-14,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "transport",
+      "quantity": "relative_sigma_error",
+      "unit": "dimensionless",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 0.041839746103790196,
+      "rmse": 0.04278312745320964,
+      "maximum_absolute_error": 0.05035879644821695,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "transport",
+      "quantity": "seebeck_uv_per_k",
+      "unit": "uV/K",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 1.3534147347811431e-14,
+      "rmse": 1.772122371305051e-14,
+      "maximum_absolute_error": 3.730349362740526e-14,
+      "maximum_relative_error": 2.519312737830474e-15
+    },
+    {
+      "family": "wham",
+      "quantity": "disconnected_windows_rejected",
+      "unit": "count",
+      "n": 3,
+      "pass_count": 3,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "maximum_absolute_error": 0.0,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "family": "wham",
+      "quantity": "wham_PMF_MAE",
+      "unit": "kJ/mol",
+      "n": 18,
+      "pass_count": 18,
+      "mae": 0.00422074505138503,
+      "rmse": 0.004344198846531739,
+      "maximum_absolute_error": 0.005932383657407511,
+      "maximum_relative_error": null
+    },
+    {
+      "family": "wham",
+      "quantity": "wham_converged",
+      "unit": "boolean_as_count",
+      "n": 18,
+      "pass_count": 18,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "maximum_absolute_error": 0.0,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "family": "work_function",
+      "quantity": "flat_vacuum_work_function",
+      "unit": "eV",
+      "n": 21,
+      "pass_count": 21,
+      "mae": 2.8295672683227514e-12,
+      "rmse": 5.6274992281953195e-12,
+      "maximum_absolute_error": 1.1526779530868225e-11,
+      "maximum_relative_error": 2.643756773134914e-12
+    }
+  ],
+  "numerically_scored_cases": 336,
+  "numerical_instability_fraction": 0.0,
+  "boundary_failure_fraction": 0.0
+}

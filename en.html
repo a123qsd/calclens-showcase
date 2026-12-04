@@ -4,26 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#09090b">
-<meta name="description" content="CalcLens v3.4.0 Closed Beta — Tauri v2, Three.js 3D engine, Materials Studio &amp; Powder XRD, ORCA 6.1.1+ GOAT, and advanced electronic structure analysis (ELF, NCI/RDG, QTAIM, EDA) in one native workbench.">
+<meta name="description" content="CalcLens v3.4 — Inspect atomic structures, build slabs & Powder XRD, run 12-engine HPC workflows, and analyze 3D orbitals in one free offline desktop workbench.">
 <link rel="icon" href="data:,">
-<title>CalcLens v3.4 · One Native Workbench for Atomic Modeling, HPC &amp; Electronic Structure</title>
-<link rel="stylesheet" href="site.css?v=3.5.6">
+<title>CalcLens v3.4 · Free Offline Workbench for Computational Chemistry & Materials Research</title>
+<link rel="stylesheet" href="site.css?v=3.6.0">
 <link rel="alternate" hreflang="ko" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
-<script src="site.js?v=3.5.0" defer></script>
+<script src="site.js?v=3.6.0" defer></script>
 
 <link rel="canonical" href="https://a123qsd.github.io/calclens-showcase/en.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CalcLens">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://a123qsd.github.io/calclens-showcase/en.html">
-<meta property="og:title" content="CalcLens v3.4 · Free Native Workbench for Atomic Modeling, HPC & Electronic Structure">
-<meta property="og:description" content="100% free for personal, educational & academic use. Tauri v2 + Three.js 3D engine, 9 Materials studios, 12-Engine Adapters, ORCA/Gaussian, 10 Analysis studios & 299/300 independent numerical verification.">
+<meta property="og:title" content="CalcLens v3.4 · Free Offline Workbench for Computational Chemistry & Materials Research">
+<meta property="og:description" content="100% free offline desktop workbench for computational chemists: non-destructive structure editing, Powder XRD, ORCA/Gaussian/12-engine prep, persistent SSH, 3D orbitals, and openly downloadable validation data & reproduction scripts.">
 <meta property="og:image" content="https://a123qsd.github.io/calclens-showcase/assets/calclens-v34-viewer-en.png">
-<meta property="og:image:alt" content="CalcLens v3.4.0 Three.js 3D Viewer — MoS2 3x3x1 crystal and cell parameters inspector">
+<meta property="og:image:alt" content="CalcLens v3.4.0 3D Viewer — MoS2 3x3x1 crystal and cell parameters inspector">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="CalcLens v3.4 · Free Native Workbench for Atomic Modeling, HPC & Electronic Structure">
-<meta name="twitter:description" content="100% free for personal, educational & academic use. Tauri v2 + Three.js 3D engine, 9 Materials studios, 12-Engine Adapters, ORCA/Gaussian, 10 Analysis studios & 299/300 independent numerical verification.">
+<meta name="twitter:title" content="CalcLens v3.4 · Free Offline Workbench for Computational Chemistry & Materials Research">
+<meta name="twitter:description" content="100% free offline desktop workbench for computational chemists: non-destructive structure editing, Powder XRD, ORCA/Gaussian/12-engine prep, persistent SSH, 3D orbitals, and openly downloadable validation data & reproduction scripts.">
 <meta name="twitter:image" content="https://a123qsd.github.io/calclens-showcase/assets/calclens-v34-viewer-en.png">
 </head>
 <body class="landing">
@@ -43,11 +43,11 @@
     <nav class="nav" aria-label="Main navigation">
       <a href="en.html#spotlight">Tour</a>
       <a href="en.html#features">Features</a>
-      <a href="en.html#qualification-3-4-0">Benchmarks</a>
+      <a href="validation-en.html">Validation</a>
+      <a href="about-en.html">About</a>
       <a href="guide-en.html">Guide</a>
       <a href="history-en.html">History</a>
       <a href="licenses-en.html">Licenses</a>
-      <a href="en.html#support">Support</a>
     </nav>
     <div class="mast-actions">
       <nav class="locale" aria-label="Language">
@@ -61,37 +61,78 @@
 
 <main id="content">
   <section class="hero shell" id="product">
-    <div class="hero-header">
-      <div class="hero-badge" data-reveal="fade" data-delay="0">CALCLENS 3.4 · FREE CLOSED BETA</div>
-      <h1 data-reveal="up" data-delay="80">From Atomic Geometry to HPC &amp; Electronic Structure — One Native Workbench.</h1>
-      <p class="hero-sub" data-reveal="up" data-delay="160"><strong>100% free to use</strong> for personal, educational, academic, and internal institutional work — with no paid tiers or subscriptions. Re-engineered on Tauri v2, React 19 + Three.js 3D visualization, and a native Cython Python 3.12 scientific backend for six integrated workspaces, immutable source files, and offline execution after activation.</p>
-      <div class="buttonrow hero-actions" data-reveal="up" data-delay="240">
-        <a class="button" href="#closed-beta">Request Free Beta Access <span aria-hidden="true">→</span></a>
-        <a class="button secondary" href="guide-en.html#workspace-3-4-0">Explore v3.4 Screens &amp; Guide <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="metric-strip" aria-label="Key verified specifications" data-reveal="fade" data-delay="320">
-        <span class="metric-pill"><strong>100% Free</strong> No Paid Tiers</span>
-        <span class="metric-pill"><strong>06</strong> Public Workspaces</span>
-        <a class="metric-pill" href="#qualification-3-4-0"><strong>299 / 300</strong> Standard Numerical Gates ↓</a>
-        <a class="metric-pill" href="#qualification-3-4-0"><strong>166 / 166</strong> ORCA / PySCF Match ↓</a>
-      </div>
-    </div>
-
-    <figure class="hero-stage">
-      <div class="window-frame" data-hero-frame>
-        <a class="window-body" href="assets/calclens-v34-viewer-en.png" aria-label="View CalcLens v3.4.0 English 3D Viewer capture at full size">
-          <img width="1024" height="637" src="assets/calclens-v34-viewer-en.png" alt="Actual CalcLens v3.4.0 Tauri v2 English 3D Viewer window showing a MoS2 3x3x1 crystal (27 atoms) in the Three.js dark studio with minimum periodic distance, nuclear thickness, vacuum gap, and the right-hand cell parameters inspector." fetchpriority="high">
-        </a>
-        <div class="frame-meta-bar">
-          <span class="frame-title">CALCLENS 3.4.0 · 3D VIEWER · MoS₂ 3×3×1 CRYSTAL &amp; CELL PARAMETERS</span>
-          <a href="assets/calclens-v34-viewer-en.png">View full size <span aria-hidden="true">↗</span></a>
+    <div class="hero-grid">
+      <div class="hero-header">
+        <div class="hero-badge">CALCLENS 3.4 · 100% FREE WORKBENCH</div>
+        <h1>Inspect structures, run HPC jobs, and analyze electronic structure — in one workbench.</h1>
+        <p class="hero-sub">Stop juggling separate structure viewers, hand-edited input decks, SSH clients, and fragile parser scripts. CalcLens keeps every edit non-destructive, traces every result back to its exact log line, and runs <strong>100% offline and free</strong> for personal and academic research.</p>
+        <ul class="hero-benefits">
+          <li><span><strong>Non-destructive &amp; traceable:</strong> Original CIF/XYZ files are never overwritten (SHA-256), and every reported energy or frequency links to its source log line.</span></li>
+          <li><span><strong>Materials, QC &amp; HPC unified:</strong> Crystal/slab builders, Powder XRD, 12-engine input prep, persistent SSH/SFTP, and 3D orbitals/ELF/NCI/QTAIM in one window.</span></li>
+          <li><span><strong>Free &amp; openly audited:</strong> No paid tiers — and every raw benchmark table, standard input deck, and reproduction script is publicly downloadable.</span></li>
+        </ul>
+        <div class="buttonrow hero-actions">
+          <a class="button" href="#closed-beta">Request Free Beta Access <span aria-hidden="true">→</span></a>
+          <a class="button secondary" href="validation-en.html">Validation Data &amp; Scripts <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <figcaption class="shot-caption">
-        <span>Authentic capture · CalcLens v3.4.0 (Tauri v2 · Three.js 3D Viewer · MoS₂ 3×3×1 crystal · English dark UI)</span>
-        <a href="guide-en.html#workspace-3-4-0">See all 6 v3.4.0 captures <span aria-hidden="true">↗</span></a>
-      </figcaption>
-    </figure>
+
+      <figure class="hero-stage" data-hero-switcher>
+        <div class="window-frame" data-hero-frame>
+          <a class="window-body" href="assets/calclens-v34-viewer-en.png" data-hero-img-link aria-label="View CalcLens v3.4.0 live workspace screenshot at full size">
+            <img width="1024" height="637" src="assets/calclens-v34-viewer-en.png" data-hero-img alt="Actual CalcLens v3.4.0 English 3D Viewer window showing a MoS2 3x3x1 crystal (27 atoms) with minimum periodic distance, nuclear thickness, vacuum gap, and the cell parameters inspector." fetchpriority="high">
+          </a>
+          <div class="frame-meta-bar">
+            <span class="frame-title" data-hero-title>CALCLENS 3.4.0 · 3D VIEWER · MoS₂ 3×3×1 CRYSTAL</span>
+            <a href="assets/calclens-v34-viewer-en.png" data-hero-meta-link>Full size <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-preview-bar" role="group" aria-label="Switch live CalcLens program screenshots">
+            <button type="button" class="spotlight-pill is-active" data-hero-tab aria-pressed="true"
+              data-src="assets/calclens-v34-viewer-en.png"
+              data-href="assets/calclens-v34-viewer-en.png"
+              data-title="CALCLENS 3.4.0 · 3D VIEWER · MoS₂ 3×3×1 CRYSTAL"
+              data-caption="Authentic capture · 3D Viewer — MoS₂ 3×3×1 crystal, periodic distances, vacuum gap &amp; cell inspector"
+              data-alt="Actual CalcLens v3.4.0 English 3D Viewer showing MoS2 3x3x1 crystal and cell parameters inspector">3D Viewer</button>
+            <button type="button" class="spotlight-pill" data-hero-tab aria-pressed="false"
+              data-src="assets/calclens-v34-materials-en.png?v=3.4.2"
+              data-href="assets/calclens-v34-materials-en.png"
+              data-title="CALCLENS 3.4.0 · MATERIALS STUDIO · MoS₂ POWDER XRD"
+              data-caption="Authentic capture · Materials Studio — simulated MoS₂ Powder XRD (40 Bragg peaks, 1.518 g/cm³) &amp; 9 solid-state studios"
+              data-alt="Actual CalcLens v3.4.0 Materials Studio showing simulated MoS2 Powder XRD and 40 Bragg peaks">Materials·XRD</button>
+            <button type="button" class="spotlight-pill" data-hero-tab aria-pressed="false"
+              data-src="assets/calclens-v34-compute-en.png?v=3.4.2"
+              data-href="assets/calclens-v34-compute-en.png"
+              data-title="CALCLENS 3.4.0 · COMPUTE · GAUSSIAN PBC &amp; 12-ENGINE HUB"
+              data-caption="Authentic capture · Compute Workspace — backend-verified Gaussian .gjf preview &amp; 12-engine adapters"
+              data-alt="Actual CalcLens v3.4.0 Compute Workspace showing backend-verified Gaussian gjf preview">Compute</button>
+            <button type="button" class="spotlight-pill" data-hero-tab aria-pressed="false"
+              data-src="assets/calclens-v34-analysis-en.png?v=3.4.2"
+              data-href="assets/calclens-v34-analysis-en.png"
+              data-title="CALCLENS 3.4.0 · ELECTRONIC FIELDS · H₂O HOMO 2D SLICE"
+              data-caption="Authentic capture · Electronic Fields — H₂O HOMO 2D Volume Slice heatmap &amp; planar average profile"
+              data-alt="Actual CalcLens v3.4.0 Electronic Fields showing H2O HOMO 2D Volume Slice heatmap">Electronic</button>
+            <button type="button" class="spotlight-pill" data-hero-tab aria-pressed="false"
+              data-src="assets/calclens-v34-orbital-3d-en.png"
+              data-href="assets/calclens-v34-orbital-3d-en.png"
+              data-title="CALCLENS 3.4.0 · 3D ORBITALS · H₂O HOMO ISOSURFACE"
+              data-caption="Authentic capture · 3D Orbital Isosurface — H₂O HOMO dual-lobe rendering &amp; publication figure export"
+              data-alt="Actual CalcLens v3.4.0 3D Orbital Isosurface showing H2O HOMO dual-lobe rendering">3D Orbitals</button>
+          </div>
+        </div>
+        <figcaption class="shot-caption">
+          <span data-hero-caption>Authentic capture · 3D Viewer — MoS₂ 3×3×1 crystal, periodic distances, vacuum gap &amp; cell inspector</span>
+          <a href="guide-en.html#workspace-3-4-0">See all 6 captures <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="metric-strip" aria-label="Key verified specifications">
+      <span class="metric-pill"><strong>100% Free</strong> No Paid Tiers</span>
+      <span class="metric-pill"><strong>06</strong> Public Workspaces</span>
+      <a class="metric-pill" href="#qualification-3-4-0"><strong>299 / 300</strong> Standard Numerical Gates ↓</a>
+      <a class="metric-pill" href="#qualification-3-4-0"><strong>166 / 166</strong> ORCA / PySCF Match ↓</a>
+      <a class="metric-pill" href="validation-en.html"><strong>Raw CSV · Inputs · Scripts</strong> Openly Verifiable ↗</a>
+    </div>
   </section>
 
   <section class="section spotlight-section" id="spotlight" data-spotlight>
@@ -314,9 +355,25 @@
         </div>
       </details>
 
+      <div class="open-data-banner" data-reveal="up" data-delay="190">
+        <div>
+          <span class="bento-tag">Open Verification Bundle · CSV · Input Decks · Python Scripts</span>
+          <h3>Raw Benchmark Data, Standard Input Files &amp; Reproduction Scripts</h3>
+          <p>Every pass rate, residual, and disclosed failure above is backed by downloadable artifacts: <strong>18 raw CSV/JSON qualification tables</strong> (299/300 numerical, 166/166 ORCA/PySCF, 72/72 QE, Si phonons, MLIP OOD RMSE), <strong>standard-system input decks</strong> (ORCA, QE, CP2K, LAMMPS, CIF/XYZ), and <strong>4 standalone Python 3 scripts</strong> with SHA-256 checksums that audit every claim without needing CalcLens source code.</p>
+        </div>
+        <div class="open-data-actions">
+          <a class="button" href="validation-en.html">Browse Data, Inputs &amp; Scripts <span aria-hidden="true">→</span></a>
+          <div class="text-links">
+            <a href="validation/scripts/verify_qualification_tables.py">Audit Script ↗</a>
+            <a href="validation/SHA256SUMS.txt">SHA-256 Manifest ↗</a>
+          </div>
+        </div>
+      </div>
+
       <div class="scope-banner" data-reveal="up" data-delay="200">
         <p><strong>Scientific scope notice:</strong> External engines such as Gaussian and ORCA require separate licenses and installations. Saving an input or job folder never starts or submits a calculation automatically. Energies from distinct method families (force field, xTB, DFT) are never mixed in rankings, and optimizer convergence does not establish a global minimum.</p>
         <div class="text-links">
+          <a href="validation-en.html">Raw data, inputs &amp; scripts ↗</a>
           <a href="history-en.html#qualification-3-4-0">Full benchmark &amp; release archive ↗</a>
           <a href="guide-en.html#workspace-3-4-0">v3.4.0 screens &amp; guide ↗</a>
           <a href="licenses-en.html">Licenses &amp; LGPL sources ↗</a>
@@ -450,7 +507,7 @@
         </div>
         <div class="research-direction-meta">
           <div class="bento-chips"><span>Local MCP Bridge</span><span>Offline-First AI</span><span>Multidimensional PES</span><span>Free Research Track</span></div>
-          <a class="button secondary" href="#closed-beta">Free Research Track <span aria-hidden="true">→</span></a>
+          <a class="button secondary" href="about-en.html">Developer &amp; Research Direction <span aria-hidden="true">→</span></a>
         </div>
       </aside>
     </div>
@@ -527,6 +584,10 @@
             <li><span>02</span><div><strong>Compute or Prepare Decks:</strong> Run local RDKit/GFN2-xTB checks, use 12-Engine Adapters, or export backend-verified Gaussian <code>.gjf</code> and ORCA GOAT bundles.</div></li>
             <li><span>03</span><div><strong>HPC &amp; Electronic Analysis:</strong> Monitor clusters in the persistent SSH/SFTP console and inspect <code>.cube</code>, <code>.fchk</code>, and logs with 2D slices, 3D orbitals, and source-line links.</div></li>
           </ol>
+          <div class="text-links">
+            <a href="about-en.html">Read Developer Profile &amp; Research Direction ↗</a>
+            <a href="validation-en.html">Inspect Raw Validation Data &amp; Scripts ↗</a>
+          </div>
         </article>
 
         <div class="faq-list" data-reveal="up" data-delay="120">
@@ -710,15 +771,23 @@
         <h2>Take a Closer Look</h2>
       </div>
       <div class="resource-grid">
-        <a class="resource" href="guide-en.html" data-reveal="up" data-delay="0">
-          <h3>Features &amp; Guide <span aria-hidden="true">↗</span></h3>
-          <p>Six authentic CalcLens v3.4.0 screens (including 3D HOMO orbital isosurface), 13 structure formats, Gaussian/ORCA preparation, and historical reference guides.</p>
+        <a class="resource" href="validation-en.html" data-reveal="up" data-delay="0">
+          <h3>Raw Validation Data &amp; Scripts <span aria-hidden="true">↗</span></h3>
+          <p>18 raw CSV/JSON benchmark tables, ORCA/QE/CP2K/LAMMPS standard input decks, standalone Python 3 reproduction scripts, and SHA-256 checksums.</p>
         </a>
-        <a class="resource" href="history-en.html" data-reveal="up" data-delay="80">
+        <a class="resource" href="about-en.html" data-reveal="up" data-delay="60">
+          <h3>Developer &amp; Research Direction <span aria-hidden="true">↗</span></h3>
+          <p>Meet independent computational chemistry researcher a123qsd, CalcLens design principles, and ongoing PES &amp; offline-AI research tracks.</p>
+        </a>
+        <a class="resource" href="guide-en.html" data-reveal="up" data-delay="120">
+          <h3>Features &amp; Guide <span aria-hidden="true">↗</span></h3>
+          <p>Six authentic CalcLens v3.4.0 screens (including 3D HOMO orbital isosurface), 13 structure formats, and Gaussian/ORCA prep guides.</p>
+        </a>
+        <a class="resource" href="history-en.html" data-reveal="up" data-delay="180">
           <h3>Platform History <span aria-hidden="true">↗</span></h3>
           <p>Complete release timeline from v3.4.0 Closed Beta back through macOS 1.3.0 and Windows 0.17.1 validation records.</p>
         </a>
-        <a class="resource" href="licenses-en.html" data-reveal="up" data-delay="160">
+        <a class="resource" href="licenses-en.html" data-reveal="up" data-delay="240">
           <h3>Licenses &amp; LGPL Sources <span aria-hidden="true">↗</span></h3>
           <p>Full license texts, third-party review records, and preserved Qt &amp; LGPL corresponding source archives.</p>
         </a>
@@ -735,6 +804,8 @@
         <a href="https://github.com/a123qsd">a123qsd</a>
         <a href="https://github.com/a123qsd/calclens-showcase">Public repository</a>
         <a href="https://github.com/a123qsd/calclens-showcase/issues">Report an issue</a>
+        <a href="validation-en.html">Validation</a>
+        <a href="about-en.html">About</a>
         <a href="guide-en.html">Guide</a>
         <a href="history-en.html">History</a>
         <a href="licenses-en.html">Licenses</a>

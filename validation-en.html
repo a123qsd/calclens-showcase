@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090b">
+<meta name="description" content="Download all 18 raw CSV/JSON qualification datasets, standard ORCA/QE/CP2K/LAMMPS input decks, 4 standalone Python 3 reproduction scripts, and SHA-256 checksums for CalcLens v3.4.0.">
+<link rel="icon" href="data:,">
+<title>Validation Data, Inputs &amp; Reproduction Scripts · CalcLens v3.4</title>
+<link rel="stylesheet" href="site.css?v=3.6.0">
+<link rel="alternate" hreflang="ko" href="validation.html">
+<link rel="alternate" hreflang="en" href="validation-en.html">
+<script src="site.js?v=3.6.0" defer></script>
+
+<link rel="canonical" href="https://a123qsd.github.io/calclens-showcase/validation-en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CalcLens">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://a123qsd.github.io/calclens-showcase/validation-en.html">
+<meta property="og:title" content="CalcLens v3.4 · Raw Validation Data, Standard Inputs &amp; Reproduction Scripts">
+<meta property="og:description" content="Independently verify every CalcLens v3.4.0 benchmark claim (299/300 numerical gates, 166/166 ORCA/PySCF, 72/72 QE, Si phonons, MLIP OOD RMSE) with published CSVs, input decks, and Python scripts.">
+<meta property="og:image" content="https://a123qsd.github.io/calclens-showcase/assets/calclens-v34-viewer-en.png">
+<meta property="og:image:alt" content="CalcLens v3.4.0 public validation data, standard inputs, and reproduction scripts">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CalcLens v3.4 · Raw Validation Data, Standard Inputs &amp; Reproduction Scripts">
+<meta name="twitter:description" content="Independently verify every CalcLens v3.4.0 benchmark claim (299/300 numerical gates, 166/166 ORCA/PySCF, 72/72 QE, Si phonons, MLIP OOD RMSE) with published CSVs, input decks, and Python scripts.">
+<meta name="twitter:image" content="https://a123qsd.github.io/calclens-showcase/assets/calclens-v34-viewer-en.png">
+</head>
+<body class="document-page">
+<div class="scroll-progress" aria-hidden="true"></div>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="mast">
+  <div class="shell mast-inner">
+    <a href="en.html" class="brand" aria-label="CalcLens Home">
+      <svg class="brand-mark-svg" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="8" fill="rgba(255,255,255,0.035)" stroke="rgba(255,255,255,0.18)" stroke-width="1.25"/>
+        <path d="M5.5 22.5 13.5 12c1.7-2.1 3.1-2.1 4.6 0.4l2.3 3.3c1.1 1.5 2.5 1.5 4 0.3L26.5 14" stroke="#f4f4f5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="15.8" cy="11.2" r="1.8" fill="#fafafa"/>
+      </svg>
+      <span>CalcLens</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="en.html#spotlight">Tour</a>
+      <a href="en.html#features">Features</a>
+      <a href="validation-en.html" aria-current="page">Validation</a>
+      <a href="about-en.html">About</a>
+      <a href="guide-en.html">Guide</a>
+      <a href="history-en.html">History</a>
+      <a href="licenses-en.html">Licenses</a>
+    </nav>
+    <div class="mast-actions">
+      <nav class="locale" aria-label="Language">
+        <a href="validation.html" lang="ko" hreflang="ko">한국어</a>
+        <a href="validation-en.html" lang="en" hreflang="en" class="chosen" aria-current="page">EN</a>
+      </nav>
+      <a class="nav-cta" href="en.html#closed-beta">Request Beta</a>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+  <div class="shell">
+    <section class="page-intro">
+      <p class="eyebrow">CalcLens v3.4 / Open Verification Archive</p>
+      <h1>Raw Validation Data, Standard Inputs &amp; Reproduction Scripts</h1>
+      <p class="intro">Every accuracy metric, pass denominator, and disclosed failure case on the CalcLens showcase is backed by openly downloadable artifacts: 18 raw CSV/JSON qualification tables, standard-system engine input decks (ORCA, Quantum ESPRESSO, CP2K, LAMMPS, CIF/XYZ), and 4 standalone Python 3 reproduction scripts with SHA-256 checksums.</p>
+      <div class="text-links">
+        <a href="#quickstart-repro">Quick verification CLI ↓</a>
+        <a href="#raw-data">Raw datasets (18) ↓</a>
+        <a href="#input-decks">Standard input decks ↓</a>
+        <a href="#repro-scripts">Reproduction scripts (4) ↓</a>
+        <a href="validation/SHA256SUMS.txt">SHA-256 manifest ↗</a>
+      </div>
+    </section>
+
+    <section class="section" id="quickstart-repro" data-reveal="up">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">01 — Quick Verification</p>
+          <h2>Audit Every Claim in Under 30 Seconds</h2>
+        </div>
+        <p>Clone the public showcase repository and audit all reported pass rates, residuals, and analytic benchmarks using Python 3 standard library alone — no CalcLens source code or paid software required. If PySCF or LAMMPS is installed locally, you can also run live cross-checks directly from the published input decks.</p>
+      </div>
+
+      <pre class="code-block"><code>git clone https://github.com/a123qsd/calclens-showcase.git
+cd calclens-showcase
+
+# 1. Verify SHA-256 integrity of all 47 published validation artifacts
+(cd validation &amp;&amp; shasum -a 256 -c SHA256SUMS.txt)
+
+# 2. Re-derive and assert every benchmark metric &amp; failure disclosure (Python 3 stdlib only)
+python3 validation/scripts/verify_qualification_tables.py
+
+# 3. Verify the 37°-rotated triclinic Ar pair analytic LJ energy (-0.010128736 eV; add --run-lammps if `lmp` is installed)
+python3 validation/scripts/reproduce_lammps_lj_rotation.py
+
+# 4. Optional: run live PySCF RHF / CCSD(T) checks directly on the published ORCA .inp coordinates
+python3 validation/scripts/reproduce_pyscf_reference.py --include-ccsdt
+
+# 5. Verify streaming extXYZ byte-offset indexing &amp; O(1) random tail-frame reads (use --target-gb 10 for 10 GB)
+python3 validation/scripts/reproduce_streaming_extxyz.py --target-mb 2</code></pre>
+
+      <div class="text-links">
+        <a href="validation/README.md">Read validation/README.md ↗</a>
+        <a href="validation/SHA256SUMS.txt">SHA256SUMS.txt (47 files) ↗</a>
+        <a href="https://github.com/a123qsd/calclens-showcase/tree/main/validation" target="_blank" rel="noopener noreferrer">Browse validation/ on GitHub ↗</a>
+      </div>
+    </section>
+
+    <section class="section" id="raw-data" data-reveal="up">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">02 — Raw Benchmark Datasets</p>
+          <h2>Raw Qualification Tables (18 CSV · JSON Files)</h2>
+        </div>
+        <p>Unfiltered row-level records from the 2026-12-04 qualification freeze (<code>case_id</code>, input SHA-256, independent reference energies/frequencies, residuals, and gate statuses). Every known failure and scope limit — including <code>elf-18</code> at 25³, both DLPNO-T₀ misses, Si transport interpolation limits, MLIP OOD compression error, and Ar 18 bar non-equilibration — is preserved transparently.</p>
+      </div>
+
+      <div class="artifact-grid">
+        <article class="artifact-card">
+          <span class="artifact-meta">Track 01 · Scientific Numerical Qualification</span>
+          <h3>Numerical Reference Gates (299/300 + 20/20 Parser + 16/16 Repeat)</h3>
+          <p>336 total rows (320 distinct scientific inputs + 16 exact repeats) and 38 metrics across 16 families (728/729 observations passing). Preserves the 25³-grid ELF tolerance miss (<code>elf-18</code>) in the raw ledger.</p>
+          <div class="artifact-links">
+            <a href="validation/data/scientific-cases.csv">scientific-cases.csv (336 rows)</a>
+            <a href="validation/data/scientific-metrics.csv">scientific-metrics.csv (38 rows)</a>
+            <a href="validation/data/scientific-summary.json">scientific-summary.json</a>
+          </div>
+        </article>
+
+        <article class="artifact-card">
+          <span class="artifact-meta">Track 05 · High-Accuracy Quantum Chemistry</span>
+          <h3>ORCA / PySCF Cross-Checks (166/166 &amp; DLPNO PNO Decomposition)</h3>
+          <p>173 normal ORCA 6.1.1 runs with input/log SHA-256 digests and matched-theory PySCF energies (166/166 exact pass), plus CO₂ &amp; H₂CO DLPNO-CCSD(T) tables showing both T₀ misses and TightPNO T₁ recovery (7/7).</p>
+          <div class="artifact-links">
+            <a href="validation/data/quantum-results.csv">quantum-results.csv (173 rows)</a>
+            <a href="validation/data/pno-results.csv">pno-results.csv (10 rows)</a>
+            <a href="validation/data/quantum-summary.json">quantum-summary.json</a>
+          </div>
+        </article>
+
+        <article class="artifact-card">
+          <span class="artifact-meta">Track 07 · Materials, Lattices, Phonons &amp; Elasticity</span>
+          <h3>Materials · 72 Quantum ESPRESSO Runs · 48-Mode Si Phonons</h3>
+          <p>72 verified QE calculations across 7 crystals (Si, graphene, h-BN, MoS₂, diamond, MgO, NaCl), equilibrium lattice &amp; bulk modulus parity, 48-mode Si DFPT vs. finite-displacement phonons (0.011962 THz std / 0.004752 THz high MPI max delta), displacement sensitivity, and elastic constants.</p>
+          <div class="artifact-links">
+            <a href="validation/data/materials-cases.csv">materials-cases.csv (72 rows)</a>
+            <a href="validation/data/materials-lattice.csv">materials-lattice.csv (7 crystals)</a>
+            <a href="validation/data/silicon-dft-phonon-commensurate.csv">phonon-commensurate.csv</a>
+            <a href="validation/data/silicon-dft-mpi-retry-commensurate.csv">mpi-retry-commensurate.csv</a>
+            <a href="validation/data/silicon-dft-mpi-displacement-sensitivity.csv">displacement-sensitivity.csv</a>
+            <a href="validation/data/silicon-dft-elastic-constants.csv">elastic-constants.csv</a>
+          </div>
+        </article>
+
+        <article class="artifact-card">
+          <span class="artifact-meta">Track 04 · MLIP / Force Field &amp; OOD Stress Test</span>
+          <h3>14/14 In-Distribution Parity &amp; Compressed OOD Force RMSE</h3>
+          <p>Validation training curve and 24 held-out Argon parity rows (14 in-distribution test frames + 10 compressed OOD frames quantifying the 0.5065 eV/Å native force RMSE vs. MACE).</p>
+          <div class="artifact-links">
+            <a href="validation/data/mlip-native-heldout-parity.csv">mlip-native-heldout-parity.csv</a>
+            <a href="validation/data/mlip-mace-heldout-parity.csv">mlip-mace-heldout-parity.csv</a>
+            <a href="validation/data/mace-validation-curve.csv">mace-validation-curve.csv</a>
+          </div>
+        </article>
+
+        <article class="artifact-card">
+          <span class="artifact-meta">Track 01 / 06 / 09 · Disclosed Limits &amp; Engine Matrix</span>
+          <h3>BoltzTraP2 Transport Limits · 18 bar NPT · 12-Engine Matrix</h3>
+          <p>Silicon BoltzTraP2 matched transport (11/24 qualified anchors passing, preserving band-edge/off-diagonal limits), 40 Argon 18 bar NPT runs (non-equilibration preserved), and the 12-engine execution/license matrix.</p>
+          <div class="artifact-links">
+            <a href="validation/data/boltztrap2-transport-matched.csv">boltztrap2-transport-matched.csv</a>
+            <a href="validation/data/npt-18bar-stats.csv">npt-18bar-stats.csv</a>
+            <a href="validation/data/engine-matrix.csv">engine-matrix.csv</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="input-decks" data-reveal="up">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">03 — Standard Input Decks &amp; Structures</p>
+          <h2>Standard-System Input Files (ORCA · QE · CP2K · LAMMPS · CIF/XYZ)</h2>
+        </div>
+        <p>Standard molecular and crystal input files used directly in the qualification suite. External engines remain subject to their own licenses; for Quantum ESPRESSO runs, place the <a href="https://www.materialscloud.org/discover/sssp/table/efficiency" target="_blank" rel="noopener noreferrer">SSSP Efficiency v1.3.0</a> PBE UPF pseudopotentials in <code>./pseudo/</code>.</p>
+      </div>
+
+      <div class="artifact-grid">
+        <article class="artifact-card">
+          <span class="artifact-meta">ORCA 6.1.1+ Quantum Chemistry Inputs</span>
+          <h3>9 ORCA Standard &amp; DLPNO-CCSD(T₀ / T₁) Input Decks</h3>
+          <p>RHF, canonical CCSD(T), DLPNO-CCSD(T₀), and TightPNO(T₁) inputs for H₂, H₂O, CO₂, and formaldehyde — also consumed directly by <code>reproduce_pyscf_reference.py</code>.</p>
+          <div class="artifact-links">
+            <a href="validation/inputs/orca/h2-hf.inp">h2-hf.inp</a>
+            <a href="validation/inputs/orca/water-hf.inp">water-hf.inp</a>
+            <a href="validation/inputs/orca/water-ccsdt.inp">water-ccsdt.inp</a>
+            <a href="validation/inputs/orca/co2-ccsdt.inp">co2-ccsdt.inp</a>
+            <a href="validation/inputs/orca/co2-dlpno-ccsdt.inp">co2-dlpno-ccsdt.inp</a>
+            <a href="validation/inputs/orca/co2-dlpno-tight-t1.inp">co2-dlpno-tight-t1.inp</a>
+            <a href="validation/inputs/orca/formaldehyde-ccsdt.inp">formaldehyde-ccsdt.inp</a>
+            <a href="validation/inputs/orca/formaldehyde-dlpno-ccsdt.inp">formaldehyde-dlpno-ccsdt.inp</a>
+            <a href="validation/inputs/orca/formaldehyde-dlpno-tight-t1.inp">formaldehyde-dlpno-tight-t1.inp</a>
+          </div>
+        </article>
+
+        <article class="artifact-card">
+          <span class="artifact-meta">Quantum ESPRESSO &amp; CP2K Solid-State Inputs</span>
+          <h3>7 QE <code>pw.x</code> &amp; CP2K Quickstep Crystal Decks</h3>
+          <p>Standard periodic DFT input decks for silicon, graphene, MoS₂, and diamond from the Track 07 lattice and sensitivity benchmark suite.</p>
+          <div class="artifact-links">
+            <a href="validation/inputs/qe/silicon-standard-3.in">QE silicon-standard-3.in</a>
+            <a href="validation/inputs/qe/graphene-standard-3.in">QE graphene-standard-3.in</a>
+            <a href="validation/inputs/qe/mos2-standard-3.in">QE mos2-standard-3.in</a>
+            <a href="validation/inputs/qe/diamond-standard-3.in">QE diamond-standard-3.in</a>
+            <a href="validation/inputs/cp2k/silicon-pilot-00.inp">CP2K silicon-pilot-00.inp</a>
+            <a href="validation/inputs/cp2k/graphene-pilot-00.inp">CP2K graphene-pilot-00.inp</a>
+            <a href="validation/inputs/cp2k/mos2-pilot-00.inp">CP2K mos2-pilot-00.inp</a>
+          </div>
+        </article>
+
+        <article class="artifact-card">
+          <span class="artifact-meta">LAMMPS Triclinic Periodicity Benchmark</span>
+          <h3>37°-Rotated Triclinic Ar₂ Pair (LAMMPS &amp; Analytic Spec)</h3>
+          <p>Held-out periodicity verification probe (<code>r = 3.74 Å</code>, exact analytic LJ potential energy <code>−0.010128736228549 eV</code>) that caught and verified the rotated-cell transform fix.</p>
+          <div class="artifact-links">
+            <a href="validation/inputs/lammps/data.lmp">data.lmp</a>
+            <a href="validation/inputs/lammps/in.lammps">in.lammps</a>
+            <a href="validation/inputs/lammps/conditions.json">conditions.json</a>
+          </div>
+        </article>
+
+        <article class="artifact-card">
+          <span class="artifact-meta">Standard Teaching &amp; Benchmark Structures</span>
+          <h3>5 Clean Crystal CIF &amp; Molecular XYZ Structures</h3>
+          <p>Idealized teaching crystals (MoS₂, graphene, bilayer graphene, h-BN) and water XYZ fixture used across showcase captures and baseline geometry checks.</p>
+          <div class="artifact-links">
+            <a href="validation/inputs/structures/mos2.cif">mos2.cif</a>
+            <a href="validation/inputs/structures/graphene.cif">graphene.cif</a>
+            <a href="validation/inputs/structures/bilayer_graphene.cif">bilayer_graphene.cif</a>
+            <a href="validation/inputs/structures/hbn.cif">hbn.cif</a>
+            <a href="validation/inputs/structures/water.xyz">water.xyz</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="repro-scripts" data-reveal="up">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">04 — Standalone Reproduction Scripts</p>
+          <h2>4 Self-Contained Python 3 Reproduction Scripts</h2>
+        </div>
+        <p>Every script is self-contained with zero dependency on private CalcLens source code or local host paths, enabling independent verification on any macOS or Linux machine.</p>
+      </div>
+
+      <div class="artifact-grid">
+        <article class="artifact-card">
+          <span class="artifact-meta">Python 3 Stdlib Only · &lt; 1s</span>
+          <h3><code>verify_qualification_tables.py</code></h3>
+          <p>Parses all CSV/JSON tables under <code>validation/data/</code> and asserts every headline metric on the site (299/300 numerical, <code>elf-18</code> retained, 166/166 ORCA/PySCF, 5/7→7/7 TightPNO T₁, 72/72 QE, 0.011962 THz Si phonon, 0.5065 eV/Å MLIP OOD RMSE).</p>
+          <div class="artifact-links">
+            <a href="validation/scripts/verify_qualification_tables.py">View / Download Script ↗</a>
+          </div>
+        </article>
+
+        <article class="artifact-card">
+          <span class="artifact-meta">Python 3 Stdlib + Optional LAMMPS</span>
+          <h3><code>reproduce_lammps_lj_rotation.py</code></h3>
+          <p>Independently computes the minimum-image distance (3.74 Å) and analytic Lennard-Jones energy (−0.010128736228549 eV) from <code>data.lmp</code>, and optionally cross-checks live <code>lmp</code> output with <code>--run-lammps</code>.</p>
+          <div class="artifact-links">
+            <a href="validation/scripts/reproduce_lammps_lj_rotation.py">View / Download Script ↗</a>
+          </div>
+        </article>
+
+        <article class="artifact-card">
+          <span class="artifact-meta">Optional PySCF Live Cross-Check</span>
+          <h3><code>reproduce_pyscf_reference.py</code></h3>
+          <p>Reads molecular geometries straight from the published ORCA <code>.inp</code> decks, runs canonical RHF and CCSD(T) (<code>def2-SVP</code>, <code>NoFrozenCore</code>) in PySCF, and checks agreement against <code>quantum-results.csv</code>.</p>
+          <div class="artifact-links">
+            <a href="validation/scripts/reproduce_pyscf_reference.py">View / Download Script ↗</a>
+          </div>
+        </article>
+
+        <article class="artifact-card">
+          <span class="artifact-meta">Python 3 Stdlib Only · Scalable up to 10 GB</span>
+          <h3><code>reproduce_streaming_extxyz.py</code></h3>
+          <p>Generates a deterministic extXYZ trajectory (default 2 MB; <code>--target-gb 10</code> for full 10 GB stress runs) and validates O(1)-memory byte-offset indexing and random tail-frame seeking.</p>
+          <div class="artifact-links">
+            <a href="validation/scripts/reproduce_streaming_extxyz.py">View / Download Script ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="qual-footnote"><strong>Public Scope Boundary:</strong> This archive publishes standard-system validation datasets, standard engine inputs, and independent audit scripts only. Private CalcLens application source code, third-party commercial engine binaries (Gaussian, VASP, ORCA), and sealed unpublished research holdout sets are excluded.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="shell footer-inner">
+    <a class="brand" href="en.html">CalcLens</a>
+    <div class="footer-right">
+      <div class="footer-links">
+        <a href="https://github.com/a123qsd">a123qsd</a>
+        <a href="https://github.com/a123qsd/calclens-showcase">Public repository</a>
+        <a href="https://github.com/a123qsd/calclens-showcase/issues">Report an issue</a>
+        <a href="validation-en.html">Validation</a>
+        <a href="about-en.html">About</a>
+        <a href="guide-en.html">Guide</a>
+        <a href="history-en.html">History</a>
+        <a href="licenses-en.html">Licenses</a>
+        <a href="en.html#support">Support</a>
+      </div>
+      <a class="bmc-button compact" href="https://buymeacoffee.com/calclens" target="_blank" rel="noopener noreferrer"><svg class="bmc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg><span>Buy Me a Coffee</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

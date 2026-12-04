@@ -239,7 +239,43 @@
     activateStep(0);
   }
 
-  /* ── rAF Scroll Loop: Progress Bar + Hero 3D Frame + Spotlight Sync ── */
+  /* ── Hero Above-the-Fold Live Screenshot Switcher ── */
+  const heroSwitcher = document.querySelector("[data-hero-switcher]");
+  if (heroSwitcher) {
+    const heroImg = heroSwitcher.querySelector("[data-hero-img]");
+    const heroImgLink = heroSwitcher.querySelector("[data-hero-img-link]");
+    const heroMetaLink = heroSwitcher.querySelector("[data-hero-meta-link]");
+    const heroTitle = heroSwitcher.querySelector("[data-hero-title]");
+    const heroCaption = heroSwitcher.querySelector("[data-hero-caption]");
+    const heroButtons = Array.from(heroSwitcher.querySelectorAll("[data-hero-tab]"));
+
+    heroButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const src = btn.getAttribute("data-src") || "";
+        const href = btn.getAttribute("data-href") || src;
+        const alt = btn.getAttribute("data-alt") || "";
+        const title = btn.getAttribute("data-title") || "";
+        const caption = btn.getAttribute("data-caption") || "";
+
+        heroButtons.forEach((other) => {
+          const active = other === btn;
+          other.classList.toggle("is-active", active);
+          other.setAttribute("aria-pressed", String(active));
+        });
+
+        if (heroImg && src) {
+          heroImg.setAttribute("src", src);
+          if (alt) heroImg.setAttribute("alt", alt);
+        }
+        if (heroImgLink && href) heroImgLink.setAttribute("href", href);
+        if (heroMetaLink && href) heroMetaLink.setAttribute("href", href);
+        if (heroTitle && title) heroTitle.textContent = title;
+        if (heroCaption && caption) heroCaption.textContent = caption;
+      });
+    });
+  }
+
+  /* ── rAF Scroll Loop: Progress Bar + Spotlight Sync ── */
   let scrollTicking = false;
 
   function updateScrollEffects() {
@@ -251,17 +287,6 @@
         const scrollable = Math.max(1, doc.scrollHeight - window.innerHeight);
         const ratio = clamp(window.scrollY / scrollable, 0, 1);
         progressBar.style.transform = `scaleX(${ratio.toFixed(4)})`;
-      }
-
-      if (heroFrame) {
-        const progress = clamp(window.scrollY / 340, 0, 1);
-        const eased = easeOutCubic(progress);
-        const scale = 0.965 + 0.035 * eased;
-        const rotateX = 2.5 * (1 - eased);
-        const translateY = 12 * (1 - eased);
-
-        heroFrame.classList.add("hero-frame-ready");
-        heroFrame.style.transform = `perspective(1200px) rotateX(${rotateX.toFixed(3)}deg) translateY(${translateY.toFixed(2)}px) scale(${scale.toFixed(4)})`;
       }
     }
 

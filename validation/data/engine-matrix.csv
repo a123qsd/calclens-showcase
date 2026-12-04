@@ -1,0 +1,13 @@
+name,detect,input,execute,parse,structure_energy,failure,cancel_resume,provenance,reopen
+Gaussian,Blocked,Fixture validated,Blocked,Fixture validated,Blocked,Fixture validated,Blocked,Fixture validated,Blocked
+ORCA,Real execution validated,Real execution validated,Real execution validated,Real execution validated,Scientifically validated,Real execution validated,Real execution validated,Real execution validated,Real execution validated
+xTB,Real execution validated,Real execution validated,Real execution validated,Real execution validated,Scientifically validated,Real execution validated,Real execution validated,Real execution validated,Real execution validated
+RDKit,Real execution validated,Real execution validated,Real execution validated,Real execution validated,Scientifically validated,Fixture validated,Real execution validated,Real execution validated,Real execution validated
+VASP,Blocked,Fixture validated,Blocked,Fixture validated,Blocked,Fixture validated,Blocked,Fixture validated,Blocked
+Quantum ESPRESSO,Real execution validated,Real execution validated,Real execution validated,Real execution validated,Scientifically validated,Real execution validated,Blocked,Real execution validated,Blocked
+CP2K,Real execution validated,Real execution validated,Real execution validated,Real execution validated,Real execution validated,Real execution validated,Blocked,Real execution validated,Blocked
+Psi4,Real execution validated,Real execution validated,Real execution validated,Real execution validated,Scientifically validated,Real execution validated,Blocked,Real execution validated,Blocked
+LAMMPS,Real execution validated,Real execution validated,Real execution validated,Real execution validated,Scientifically validated,Real execution validated,Blocked,Real execution validated,Blocked
+MACE,Real execution validated,Real execution validated,Real execution validated,Real execution validated,Scientifically validated,Fixture validated,Blocked,Real execution validated,Blocked
+CHGNet,Real execution validated,Real execution validated,Real execution validated,Real execution validated,Scientifically validated,Real execution validated,Blocked,Real execution validated,Blocked
+ASE,Real execution validated,Real execution validated,Real execution validated,Real execution validated,Scientifically validated,Fixture validated,Blocked,Real execution validated,Blocked

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090b">
+<meta name="description" content="CalcLens 개발자(a123qsd) 소개, 독립 계산화학 워크벤치 설계 철학, 다차원 PES·이형태체 탐색 및 오프라인 과학 AI 연구 방향.">
+<link rel="icon" href="data:,">
+<title>개발자 소개 및 연구 방향 · CalcLens</title>
+<link rel="stylesheet" href="site.css?v=3.6.0">
+<link rel="alternate" hreflang="ko" href="about.html">
+<link rel="alternate" hreflang="en" href="about-en.html">
+<script src="site.js?v=3.6.0" defer></script>
+
+<link rel="canonical" href="https://a123qsd.github.io/calclens-showcase/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CalcLens">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://a123qsd.github.io/calclens-showcase/about.html">
+<meta property="og:title" content="CalcLens · 개발자 소개 및 연구 방향">
+<meta property="og:description" content="독립 계산화학 연구자(a123qsd)가 CalcLens를 만든 이유, 과학적 무결성 원칙, 다차원 PES 탐색·독립 벤치마크·로컬 MCP/오프라인 AI 연구 로드맵을 소개합니다.">
+<meta property="og:image" content="https://a123qsd.github.io/calclens-showcase/assets/calclens-v34-viewer-en.png">
+<meta property="og:image:alt" content="CalcLens developer profile and computational chemistry research direction">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CalcLens · 개발자 소개 및 연구 방향">
+<meta name="twitter:description" content="독립 계산화학 연구자(a123qsd)가 CalcLens를 만든 이유, 과학적 무결성 원칙, 다차원 PES 탐색·독립 벤치마크·로컬 MCP/오프라인 AI 연구 로드맵을 소개합니다.">
+<meta name="twitter:image" content="https://a123qsd.github.io/calclens-showcase/assets/calclens-v34-viewer-en.png">
+</head>
+<body class="document-page">
+<div class="scroll-progress" aria-hidden="true"></div>
+<a class="skip" href="#content">본문으로 바로가기</a>
+
+<header class="mast">
+  <div class="shell mast-inner">
+    <a href="index.html" class="brand" aria-label="CalcLens 홈">
+      <svg class="brand-mark-svg" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="8" fill="rgba(255,255,255,0.035)" stroke="rgba(255,255,255,0.18)" stroke-width="1.25"/>
+        <path d="M5.5 22.5 13.5 12c1.7-2.1 3.1-2.1 4.6 0.4l2.3 3.3c1.1 1.5 2.5 1.5 4 0.3L26.5 14" stroke="#f4f4f5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="15.8" cy="11.2" r="1.8" fill="#fafafa"/>
+      </svg>
+      <span>CalcLens</span>
+    </a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="index.html#spotlight">둘러보기</a>
+      <a href="index.html#features">기능</a>
+      <a href="validation.html">검증·데이터</a>
+      <a href="about.html" aria-current="page">연구·개발자</a>
+      <a href="guide.html">가이드</a>
+      <a href="history.html">연혁</a>
+      <a href="licenses.html">라이선스</a>
+    </nav>
+    <div class="mast-actions">
+      <nav class="locale" aria-label="언어 전환">
+        <a href="about.html" lang="ko" hreflang="ko" class="chosen" aria-current="page">한국어</a>
+        <a href="about-en.html" lang="en" hreflang="en">EN</a>
+      </nav>
+      <a class="nav-cta" href="index.html#closed-beta">베타 신청</a>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+  <div class="shell">
+    <section class="page-intro">
+      <p class="eyebrow">CalcLens / Developer &amp; Research Direction</p>
+      <h1>개발자 소개 및 연구 방향</h1>
+      <p class="intro">CalcLens는 계산화학·재료 연구 현장에서 반복되는 구조 손상, 조건 혼동, 도구 단절을 해결하기 위해 독립 연구자(<code>a123qsd</code>)가 직접 설계·개발·유지보수하는 100% 무료 오프라인 워크벤치입니다. 이 페이지에서는 개발 동기와 과학적 설계 원칙, 그리고 현재 집중하고 있는 연구 방향을 소개합니다.</p>
+      <div class="text-links">
+        <a href="#developer-profile">개발자 소개 ↓</a>
+        <a href="#scientific-principles">과학적 설계 원칙 ↓</a>
+        <a href="#research-roadmap">핵심 연구 방향 ↓</a>
+        <a href="validation.html">검증 데이터·스크립트 ↗</a>
+      </div>
+    </section>
+
+    <section class="section" id="developer-profile" data-reveal="up">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">01 — About the Developer</p>
+          <h2>독립 계산화학 연구자가 직접 겪은<br>불편에서 출발했습니다.</h2>
+        </div>
+        <p>계산화학을 하다 보면 CIF·XYZ 구조 확인, 입력 파일 작성, SSH 서버 제출, 출력 파싱, 전자구조·XRD 가시화를 각각 다른 프로그램과 일회성 스크립트로 이어 붙여야 합니다. CalcLens는 이 과정에서 생기는 실수와 시간 낭비를 구조적으로 없애기 위해 시작되었습니다.</p>
+      </div>
+
+      <div class="profile-grid">
+        <article class="profile-card">
+          <span class="bento-tag">Creator &amp; Maintainer</span>
+          <h3>a123qsd · 독립 계산화학 연구자</h3>
+          <p>분자 이형태체 탐색, 다차원 퍼텐셜 에너지 표면(PES), 결정·표면 구조 모델링과 전자구조 해석 도구의 신뢰성 검증에 관심을 두고 <strong>CalcLens</strong>를 처음부터 단독 기획·설계·개발해 왔습니다.</p>
+          <p>계산 연구에서 가장 위험한 버그는 프로그램이 멈추는 오류가 아니라, <strong>조용히 잘못된 구조나 호환되지 않는 에너지 조건이 섞인 채 논문에 들어가는 오류</strong>입니다. 그래서 CalcLens는 화려한 자동화보다 “원본 불변성”, “근거 행 추적”, “실패와 한계의 투명한 공개”를 최우선 가치로 둡니다.</p>
+          <p>학생과 연구자 누구나 비용 장벽 없이 신뢰할 수 있는 계산 환경을 쓸 수 있도록, CalcLens는 개인·교육·학술 및 기관 내부 연구용으로 <strong>유료 플랜 없이 100% 무료</strong>로 제공합니다.</p>
+          <div class="text-links">
+            <a href="https://github.com/a123qsd" target="_blank" rel="noopener noreferrer">GitHub @a123qsd ↗</a>
+            <a href="https://github.com/a123qsd/calclens-showcase" target="_blank" rel="noopener noreferrer">공개 쇼케이스 저장소 ↗</a>
+            <a href="https://github.com/a123qsd/calclens-showcase/issues" target="_blank" rel="noopener noreferrer">피드백·문의 (Issues) ↗</a>
+          </div>
+        </article>
+
+        <aside class="profile-card">
+          <span class="bento-tag">Public Profile &amp; Contact</span>
+          <h3>프로젝트 정보</h3>
+          <ul class="profile-meta-list">
+            <li><span>Public Handle / Citation</span><strong>a123qsd</strong> (<code>CITATION.cff</code> 기준 인용 표기)</li>
+            <li><span>Focus Area</span>계산화학 워크벤치 · 다차원 PES 탐색 · 고체·전자구조 검증</li>
+            <li><span>Distribution Model</span>개인·교육·학술 100% 무료 (오프라인 Ed25519 라이선스)</li>
+            <li><span>Verification Policy</span>표준계 원본 CSV/JSON, 입력 파일, 재현 스크립트 및 실패 사례 공개</li>
+            <li><span>Collaboration &amp; Research Track</span><a href="index.html#closed-beta">Closed Beta (Standard / Research) 신청 ↗</a></li>
+            <li><span>Voluntary Support</span><a href="https://buymeacoffee.com/calclens" target="_blank" rel="noopener noreferrer">buymeacoffee.com/calclens ↗</a> (기능 차등 없음)</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="scientific-principles" data-reveal="up">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">02 — Scientific &amp; Engineering Principles</p>
+          <h2>CalcLens가 절대 타협하지 않는<br>5가지 과학적 원칙.</h2>
+        </div>
+        <p>기능을 늘리는 것보다 계산 결과의 과학적 무결성을 지키는 규칙이 먼저입니다. v0.1 초기 CIF 도구부터 v3.4 통합 워크벤치까지 아래 다섯 가지 원칙을 일관되게 유지하고 있습니다.</p>
+      </div>
+
+      <div class="principle-grid">
+        <article class="principle-card">
+          <span class="artifact-meta">01 · Immutable Source</span>
+          <h3>원본 구조 파일 불변성</h3>
+          <p>원본 <code>.cif</code>·<code>.xyz</code>·<code>.poscar</code> 파일은 절대 덮어쓰지 않습니다. 좌표·결합·전하·다중도를 SHA-256으로 고정하고 모든 편집과 계산 결과는 출처가 연결된 파생 리비전으로 분리 저장합니다.</p>
+        </article>
+
+        <article class="principle-card">
+          <span class="artifact-meta">02 · Zero Silent Fallback</span>
+          <h3>미지원 옵션 조용한 대체 금지</h3>
+          <p>엔진이 지원하지 않는 방법·기저·ECP·원소·스핀 요청을 임의로 비슷한 설정으로 바꿔 실행하지 않습니다. 누락되거나 확인되지 않은 값은 <code>0.0</code>으로 채우지 않고 명시적 <code>Unknown</code>으로 보존합니다.</p>
+        </article>
+
+        <article class="principle-card">
+          <span class="artifact-meta">03 · Method Guard</span>
+          <h3>이종 계산 방법 에너지 혼합 차단</h3>
+          <p>역장(MMFF/UFF), 반경험적 xTB, 서로 다른 DFT 범함수·기저·용매 조건에서 나온 에너지를 같은 순위표에 섞어 비교하지 못하도록 프로토콜 수준에서 차단합니다.</p>
+        </article>
+
+        <article class="principle-card">
+          <span class="artifact-meta">04 · Evidence Separation</span>
+          <h3>종료 ≠ 수렴 ≠ 전역 최소점</h3>
+          <p>프로세스 정상 종료, SCF 수렴, 구조 최적화 수렴, 그리고 진동수(Hessian)로 검증된 국소 최소점 상태를 엄격히 구분하며, 모든 수치를 원본 로그의 정확한 행 번호에 연결합니다.</p>
+        </article>
+
+        <article class="principle-card">
+          <span class="artifact-meta">05 · Offline-First &amp; Honest Limits</span>
+          <h3>오프라인 우선 &amp; 한계의 투명 공개</h3>
+          <p>명시적 승인 없이 네트워크 전송·SSH 연결·외부 API 호출을 수행하지 않습니다. 검증에서도 통과 수치뿐 아니라 실패 사례와 분포 밖 오차 한계를 함께 공개합니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="research-roadmap" data-reveal="up">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">03 — Research Direction</p>
+          <h2>현재 집중하고 있는<br>4가지 핵심 연구 방향.</h2>
+        </div>
+        <p>CalcLens는 단순한 GUI 뷰어를 넘어, 계산화학 워크플로우에서 실제로 발생하는 수치적·탐색적 병목을 해결하는 연구 플랫폼으로 발전하고 있습니다.</p>
+      </div>
+
+      <div class="research-tracks">
+        <article class="research-track-card">
+          <span class="artifact-meta">Track A · Multi-Fidelity PES &amp; Conformer Search</span>
+          <h3>다충실도 이형태체 탐색과 분지 붕괴(Basin Collapse) 연구</h3>
+          <p>저비용 대리 모델(역장 · GFN2-xTB · MLIP)로 사전 스크리닝한 뒤 고정밀 DFT로 재최적화하는 표준 이형태체 워크플로우에서는, 서로 다른 실제 DFT 국소 최소점이 저비용 퍼텐셜 표면에서 하나의 분지로 합쳐져 영구히 소실되는 <strong>분지 붕괴(basin collapse) 및 경로 의존성</strong> 문제가 발생합니다.</p>
+          <ul>
+            <li>고정된 DFT 기울기·Hessian 예산 안에서 소실된 국소 최소점을 진단하고 복구할 수 있는 차세대 다차원 PES 탐색 워크플로우 연구</li>
+            <li>부정적 실험 결과와 비용 비대칭까지 투명하게 기록하는 사전 등록(preregistered) 벤치마크 설계</li>
+            <li><em>비공개 경계:</em> 세부 알고리즘과 미공개 검증(holdout) 분자 집합은 공식 논문 발표 전까지 별도 무료 학술 Research 트랙으로 분리·봉인하여 관리합니다.</li>
+          </ul>
+        </article>
+
+        <article class="research-track-card">
+          <span class="artifact-meta">Track B · Independent Scientific Qualification</span>
+          <h3>독립 엔진 교차 검증과 재현 가능한 벤치마크 아카이브</h3>
+          <p>소프트웨어 자체 테스트만으로는 과학적 신뢰성을 입증할 수 없습니다. CalcLens는 ORCA, PySCF, Quantum ESPRESSO, CP2K, ASE, Critic2, BoltzTraP2, LAMMPS 등 독립 계산기 및 해석적 기준식과 교차 검증하는 체계를 구축하고 있습니다.</p>
+          <ul>
+            <li>사전 보류(held-out) 검증으로 회전 삼사정계 좌표 변환·최소 이미지 처리 같은 미묘한 수치 버그를 조기에 포착</li>
+            <li>표준계 원본 CSV/JSON, 입력 파일, 독립 Python 재현 스크립트와 확인된 한계를 <a href="validation.html">검증 아카이브</a>에 지속 공개</li>
+          </ul>
+        </article>
+
+        <article class="research-track-card">
+          <span class="artifact-meta">Track C · Local MCP Bridge &amp; Offline-First AI</span>
+          <h3>승인 기반 로컬 MCP 브리지 &amp; 근거 중심 오프라인 과학 AI</h3>
+          <p>AI 에이전트가 계산화학 연구를 도울 때 가장 큰 위험은 근거 없는 환각(hallucination)과 무단 파일 수정·명령 실행입니다. CalcLens는 <strong>읽기 전용 근거 조회와 명시적 사용자 승인</strong>을 전제로 한 안전한 AI 협업을 연구합니다.</p>
+          <ul>
+            <li>외부 AI 클라이언트(Claude, Codex, Cursor 등)와 프로필별 권한 정책·즉시 회수로 연동하는 로컬 MCP 브리지</li>
+            <li>활성 구조·계산 출력 ID와 버전별 문서에만 근거해 답하고, 승인 없이 구조 편집·서버 제출을 실행하지 않는 오프라인 우선 AI 스튜디오(Research 트랙)</li>
+          </ul>
+        </article>
+
+        <article class="research-track-card">
+          <span class="artifact-meta">Track D · High-Scale Volumetric &amp; Trajectory Interactivity</span>
+          <h3>대용량 전자밀도·MD 궤적의 로컬 스트리밍 가시화</h3>
+          <p>수 기가바이트급 3D 전자밀도 격자(<code>512³ Cube</code>)나 수만 프레임의 분자동역학 궤적(<code>10 GB XYZ</code>)을 클라우드 업로드나 메모리 폭주 없이 연구자의 노트북에서 바로 탐색할 수 있는 스트리밍 아키텍처를 고도화하고 있습니다.</p>
+          <ul>
+            <li>원본 파일 전체 로드 없이 바이트 오프셋 스트리밍 색인 및 O(1) 랜덤 프레임 탐색</li>
+            <li>전자장 2D 단면·3D 이중 로브 오비탈 등가면·논문 품질 도판 출력 파이프라인 고도화</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="open-data-banner">
+        <div>
+          <span class="bento-tag">Academic Collaboration &amp; Closed Beta</span>
+          <h3>공동 연구 · Research 트랙 평가 · 피드백을 환영합니다</h3>
+          <p>계산화학 연구실에서의 워크플로우 평가, 다차원 PES 연구 트랙 참여, 또는 검증 데이터에 대한 과학적 피드백은 Closed Beta 신청서나 GitHub Issues를 통해 언제든 전달해 주세요.</p>
+        </div>
+        <div class="open-data-actions">
+          <a class="button" href="index.html#closed-beta">Closed Beta (Standard / Research) 신청 <span aria-hidden="true">→</span></a>
+          <div class="text-links">
+            <a href="validation.html">검증 데이터·스크립트 보기 ↗</a>
+            <a href="https://github.com/a123qsd/calclens-showcase/issues" target="_blank" rel="noopener noreferrer">GitHub Issues ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="shell footer-inner">
+    <a class="brand" href="index.html">CalcLens</a>
+    <div class="footer-right">
+      <div class="footer-links">
+        <a href="https://github.com/a123qsd">a123qsd</a>
+        <a href="https://github.com/a123qsd/calclens-showcase">공개 저장소</a>
+        <a href="https://github.com/a123qsd/calclens-showcase/issues">문제 제보</a>
+        <a href="validation.html">검증·데이터</a>
+        <a href="about.html">연구·개발자</a>
+        <a href="guide.html">가이드</a>
+        <a href="history.html">연혁</a>
+        <a href="licenses.html">라이선스</a>
+        <a href="index.html#support">Support</a>
+      </div>
+      <a class="bmc-button compact" href="https://buymeacoffee.com/calclens" target="_blank" rel="noopener noreferrer"><svg class="bmc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg><span>Buy Me a Coffee</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
