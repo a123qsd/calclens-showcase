@@ -5,6 +5,7 @@
   const historyIds = /^(?:history-(?:macos|windows)|history-tab-(?:macos|windows)|(?:macos|windows)-v[0-9-]+|download-notes)$/;
   const guideIds = new Set([
     "project",
+    "workspace-3-4-0",
     "gaussian-advanced",
     "geometry-formats",
     "external-inputs",
@@ -39,6 +40,250 @@
   resolveHash();
   window.addEventListener("hashchange", resolveHash);
 
+  /* ── Apple-Style Scroll Progress, Hero 3D Entrance & Reveal Choreography ── */
+  const prefersReducedMotion =
+    typeof window.matchMedia === "function" &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function clamp(value, min, max) {
+    return Math.min(max, Math.max(min, value));
+  }
+
+  function easeOutCubic(t) {
+    return 1 - Math.pow(1 - t, 3);
+  }
+
+  let progressBar = document.querySelector(".scroll-progress");
+  if (!prefersReducedMotion) {
+    document.documentElement.classList.add("js-motion");
+
+    if (!progressBar && document.body) {
+      progressBar = document.createElement("div");
+      progressBar.className = "scroll-progress";
+      progressBar.setAttribute("aria-hidden", "true");
+      document.body.prepend(progressBar);
+    }
+  }
+
+  const heroFrame = document.querySelector("[data-hero-frame]");
+  const revealNodes = Array.from(document.querySelectorAll("[data-reveal]"));
+
+  function revealVisibleNow() {
+    if (prefersReducedMotion || !revealNodes.length) return;
+    const vh = window.innerHeight || 900;
+    revealNodes.forEach((node) => {
+      if (node.classList.contains("is-visible")) return;
+      const rect = node.getBoundingClientRect();
+      if (rect.width === 0 && rect.height === 0) return;
+      if (rect.top < vh * 0.96 && rect.bottom > 0) {
+        node.classList.add("is-visible");
+      }
+    });
+  }
+
+  if (!prefersReducedMotion && revealNodes.length) {
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: "0px 0px -60px 0px" }
+      );
+
+      revealNodes.forEach((node) => revealObserver.observe(node));
+      requestAnimationFrame(() => {
+        revealVisibleNow();
+      });
+    } else {
+      revealNodes.forEach((node) => node.classList.add("is-visible"));
+    }
+
+    document.querySelectorAll("[data-history-tab]").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        requestAnimationFrame(revealVisibleNow);
+      });
+    });
+  }
+
+  /* ── Interactive Sticky Feature Spotlight ── */
+  const spotlight = document.querySelector("[data-spotlight]");
+  let syncSpotlightOnScroll = null;
+
+  if (spotlight) {
+    const steps = Array.from(spotlight.querySelectorAll("[data-spotlight-step]"));
+    const layers = Array.from(spotlight.querySelectorAll("[data-spotlight-layer]"));
+    const pills = Array.from(spotlight.querySelectorAll("[data-spotlight-pill]"));
+    const stageTitle = spotlight.querySelector("[data-spotlight-title]");
+    const stageCaption = spotlight.querySelector("[data-spotlight-caption]");
+    const stageLink = spotlight.querySelector("[data-spotlight-link]");
+    const stageBodyLink = spotlight.querySelector("[data-spotlight-stage-link]");
+
+    let activeIndex = 0;
+
+    function activateStep(index) {
+      if (index < 0 || index >= steps.length) return;
+      activeIndex = index;
+
+      steps.forEach((step, i) => {
+        const isCurrent = i === index;
+        step.classList.toggle("is-active", isCurrent);
+        if (isCurrent) {
+          step.setAttribute("aria-current", "step");
+        } else {
+          step.removeAttribute("aria-current");
+        }
+      });
+
+      layers.forEach((layer, i) => {
+        layer.classList.toggle("is-active", i === index);
+      });
+
+      pills.forEach((pill, i) => {
+        const isCurrent = i === index;
+        pill.classList.toggle("is-active", isCurrent);
+        pill.setAttribute("aria-pressed", String(isCurrent));
+      });
+
+      const currentStep = steps[index];
+      const title = currentStep.getAttribute("data-title") || "";
+      const caption = currentStep.getAttribute("data-caption") || "";
+      const href = currentStep.getAttribute("data-href") || "";
+
+      if (stageTitle && title) stageTitle.textContent = title;
+      if (stageCaption && caption) stageCaption.textContent = caption;
+      if (stageLink && href) stageLink.setAttribute("href", href);
+      if (stageBodyLink && href) {
+        stageBodyLink.setAttribute("href", href);
+        if (title) {
+          stageBodyLink.setAttribute(
+            "aria-label",
+            english ? `View ${title} at full size` : `${title} 원본 크기로 보기`
+          );
+        }
+      }
+    }
+
+    steps.forEach((step, idx) => {
+      step.addEventListener("click", () => activateStep(idx));
+      step.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          activateStep(idx);
+        }
+      });
+    });
+
+    pills.forEach((pill, idx) => {
+      pill.addEventListener("click", () => {
+        activateStep(idx);
+        if (window.innerWidth > 900 && steps[idx]) {
+          steps[idx].scrollIntoView({
+            behavior: prefersReducedMotion ? "auto" : "smooth",
+            block: "center"
+          });
+        }
+      });
+    });
+
+    if ("IntersectionObserver" in window && steps.length) {
+      const spotlightObserver = new IntersectionObserver(
+        (entries) => {
+          if (window.innerWidth <= 900) return;
+          let bestEntry = null;
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              if (!bestEntry || entry.intersectionRatio > bestEntry.intersectionRatio) {
+                bestEntry = entry;
+              }
+            }
+          });
+          if (bestEntry) {
+            const idx = steps.indexOf(bestEntry.target);
+            if (idx !== -1 && idx !== activeIndex) {
+              activateStep(idx);
+            }
+          }
+        },
+        { rootMargin: "-35% 0px -45% 0px", threshold: [0, 0.25, 0.5] }
+      );
+
+      steps.forEach((step) => spotlightObserver.observe(step));
+    }
+
+    syncSpotlightOnScroll = () => {
+      if (window.innerWidth <= 900 || !steps.length) return;
+      const targetY = (window.innerHeight || 900) * 0.42;
+      let closestIdx = activeIndex;
+      let minDist = Infinity;
+      steps.forEach((step, idx) => {
+        const rect = step.getBoundingClientRect();
+        const center = rect.top + rect.height / 2;
+        const dist = Math.abs(center - targetY);
+        if (dist < minDist) {
+          minDist = dist;
+          closestIdx = idx;
+        }
+      });
+      const firstRect = steps[0].getBoundingClientRect();
+      const lastRect = steps[steps.length - 1].getBoundingClientRect();
+      if (firstRect.top <= window.innerHeight && lastRect.bottom >= 0 && closestIdx !== activeIndex) {
+        activateStep(closestIdx);
+      }
+    };
+
+    activateStep(0);
+  }
+
+  /* ── rAF Scroll Loop: Progress Bar + Hero 3D Frame + Spotlight Sync ── */
+  let scrollTicking = false;
+
+  function updateScrollEffects() {
+    scrollTicking = false;
+
+    if (!prefersReducedMotion) {
+      if (progressBar) {
+        const doc = document.documentElement;
+        const scrollable = Math.max(1, doc.scrollHeight - window.innerHeight);
+        const ratio = clamp(window.scrollY / scrollable, 0, 1);
+        progressBar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+      }
+
+      if (heroFrame) {
+        const progress = clamp(window.scrollY / 340, 0, 1);
+        const eased = easeOutCubic(progress);
+        const scale = 0.95 + 0.05 * eased;
+        const rotateX = 4 * (1 - eased);
+        const translateY = 14 * (1 - eased);
+        const glow = 0.18 + 0.2 * eased;
+
+        heroFrame.classList.add("hero-frame-ready");
+        heroFrame.style.transform = `perspective(1200px) rotateX(${rotateX.toFixed(3)}deg) translateY(${translateY.toFixed(2)}px) scale(${scale.toFixed(4)})`;
+        heroFrame.style.setProperty("--hero-glow", glow.toFixed(3));
+      }
+    }
+
+    if (syncSpotlightOnScroll) {
+      syncSpotlightOnScroll();
+    }
+  }
+
+  function requestScrollUpdate() {
+    if (!scrollTicking) {
+      scrollTicking = true;
+      requestAnimationFrame(updateScrollEffects);
+    }
+  }
+
+  window.addEventListener("scroll", requestScrollUpdate, { passive: true });
+  window.addEventListener("resize", requestScrollUpdate, { passive: true });
+  updateScrollEffects();
+
+  /* ── Closed Beta Live Application Form ── */
   const form = document.getElementById("beta-apply-form");
   if (!form) return;
 

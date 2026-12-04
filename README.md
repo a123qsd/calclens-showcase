@@ -1,21 +1,22 @@
-# CalcLens v3.4 Showcase
+# CalcLens v3.4.0 Showcase
 
-CalcLens is a native desktop workbench for atomic and crystal modeling, Materials & Solid-State Studio workflows, local calculations & ORCA GOAT preparation, integrated HPC SSH/SFTP, and provenance-linked electronic structure analysis — built on **Tauri v2**, a **Three.js 3D engine**, and a **native Python 3.12 scientific backend**.
+CalcLens is a native desktop workbench for atomic and crystal modeling, Materials & Solid-State Studio workflows, local calculations & ORCA GOAT preparation, integrated HPC SSH/SFTP, and provenance-linked electronic structure analysis — rebuilt on **Tauri v2**, **React 19 + Three.js 3D engine**, and a **Cython-compiled native Python 3.12 scientific backend**.
 
-> **Closed Beta Notice:** Public CalcLens binary downloads are closed. CalcLens v3.4 operates as an **invite-only Closed Beta** targeting macOS Apple Silicon (Tauri v2). Approved participants receive a personal activation code and a short-lived private download link (with SHA-256) for either the **Standard (Public)** or **Research** edition. After one-time activation, the personal Ed25519 signed license is stored in macOS Keychain for 100% offline operation. Structures, calculation inputs/outputs, projects, SSH credentials, and AI keys are **never sent to the auth server**. Apply directly via the embedded form on the showcase site. The application development repository remains private.
+> **Closed Beta Notice:** Public CalcLens binary downloads are closed. CalcLens v3.4.0 operates as an **invite-only Closed Beta** targeting macOS Apple Silicon (Tauri v2 + Native Python 3.12 · local RDKit & GFN2-xTB, external ORCA 6.1.1+ / Gaussian integration). Approved participants receive a personal activation code and a short-lived private download link (with SHA-256) for either the **Standard (Public)** or **Research** edition. After one-time activation, the personal Ed25519 signed license is stored in macOS Keychain for 100% offline operation. Structures, calculation inputs/outputs, projects, SSH credentials, and AI keys are **never sent to the auth server**. Apply directly via the embedded form on the showcase site. The application development repository remains private.
 
-[한국어 쇼케이스](https://a123qsd.github.io/calclens-showcase/) · [English Showcase](https://a123qsd.github.io/calclens-showcase/en.html) · [Apply for Closed Beta](https://a123qsd.github.io/calclens-showcase/en.html#closed-beta) · [Features & Guide](https://a123qsd.github.io/calclens-showcase/guide-en.html) · [Platform History](https://a123qsd.github.io/calclens-showcase/history-en.html) · [Licenses & LGPL Compliance](https://a123qsd.github.io/calclens-showcase/licenses-en.html)
+[한국어 쇼케이스](https://a123qsd.github.io/calclens-showcase/) · [English Showcase](https://a123qsd.github.io/calclens-showcase/en.html) · [Apply for Closed Beta](https://a123qsd.github.io/calclens-showcase/en.html#closed-beta) · [v3.4.0 Screens & Guide](https://a123qsd.github.io/calclens-showcase/guide-en.html#workspace-3-4-0) · [Platform History](https://a123qsd.github.io/calclens-showcase/history-en.html#macos-v3-4-0) · [Licenses & LGPL Compliance](https://a123qsd.github.io/calclens-showcase/licenses-en.html)
 
 ---
 
-## CalcLens v3.4 Highlights & Verification
+## CalcLens v3.4.0 Highlights, Authentic Captures & Verification
 
-- **3D Structure Viewer & Volumetric Rendering:** Interactive Three.js 3D viewport, FCHK/Cube isosurfaces, molecular orbitals, 2D slice planes, Publication Studio, and Path Tracer.
-- **Materials & Solid-State Studio:** Crystals & simulated XRD, Miller slab/surface builder, adsorption & point defects, Band/DOS, Bader charges & work function, phonons, elasticity, and phase diagrams.
-- **Local Calculations & ORCA GOAT:** RDKit UFF/MMFF94s and GFN2-xTB local CPU calculations, ORCA 6.1.1+ & GOAT conformer workflows, and Gaussian 16 input/checkpoint preparation.
-- **Integrated HPC SSH Terminal & SFTP:** Single persistent SSH terminal surviving tab switches, remote SFTP file browser, explicit connection lobby, and job monitoring.
-- **Advanced Electronic Structure Analysis:** ELF, NCI, QTAIM, NTO, EDA, Structure Diff, and Gaussian/ORCA/VASP output parsers preserving exact source-line links.
-- **Scientific Integrity & Offline-First Architecture:** Immutable original structure files (`AtomicDocument` SHA-256), no silent option substitution, cross-method energy comparison guards, and 100% offline operation after activation.
+- **6 Public Workspaces in One Window:** 3D Viewer, Materials & Solid-State Studio, Server, Compute, GOAT, and Analysis — with instant Korean/English switching and dark/light themes.
+- **3D Structure Viewer & Volumetric Rendering:** Interactive Three.js 3D viewport (`MoS₂ 3×3×1` crystal & cell parameters inspector), FCHK/Cube isosurfaces, molecular orbitals, 2D slice planes, Publication Studio, and Path Tracer ([English UI](assets/calclens-v34-viewer-en.png) · [Korean UI](assets/calclens-v34-viewer-ko.png)).
+- **Materials & Solid-State Studio:** 10 standard crystal prototypes & custom JSON sites, live Bragg-Brentano Powder XRD simulation, Miller slab/surface builder, adsorption & point defects, Band/DOS, Bader charges & work function, phonons, elasticity, and phase diagrams ([Materials & XRD capture](assets/calclens-v34-materials-ko.png)).
+- **Compute Workbench & ORCA GOAT:** RDKit UFF/MMFF94s and GFN2-xTB local CPU calculations, ORCA 6.1.1+ & GOAT conformer workflows, and lossless Gaussian 16 `.gjf` preview with offline bundle export and SHA-256 original-file guard ([Compute Workbench capture](assets/calclens-v34-compute-ko.png)).
+- **Integrated HPC SSH Terminal & SFTP:** Single persistent SSH terminal surviving tab switches, remote SFTP file browser, explicit connection lobby, and unified job queue monitoring.
+- **Advanced Electronic Structure Analysis (Pillar 4):** ELF, NCI/RDG, QTAIM, Mayer/Wiberg bond orders, TD-DFT/NTO, Politzer ESP, EDA, Kabsch Structure Diff, and Gaussian/ORCA/VASP output parsers preserving exact source-line links ([Electronic Analysis capture](assets/calclens-v34-analysis-ko.png)).
+- **Scientific Integrity & Offline Ed25519 Activation:** Immutable original structure files (`AtomicDocument` SHA-256), no silent option substitution, cross-method energy comparison guards, and 100% offline operation via invite code or offline signed token stored in macOS Keychain ([Closed Beta Activation capture](assets/calclens-v34-activation-ko.png)).
 - **Current Automated Verification:** Local E2E Ed25519 license & auth-outage offline tests passing, 192 project compatibility tests, 136 desktop UI tests, and 9 Tauri Rust tests.
 
 ---

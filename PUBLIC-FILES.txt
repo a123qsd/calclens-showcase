@@ -40,3 +40,9 @@ assets/calclens-viewport-1.2.3-after.png
 assets/calclens-macos-1.3.0-ko.png
 assets/calclens-macos-1.3.0-en.png
 assets/calclens-gaussian-results-1.3.0.png
+assets/calclens-v34-viewer-ko.png
+assets/calclens-v34-viewer-en.png
+assets/calclens-v34-materials-ko.png
+assets/calclens-v34-compute-ko.png
+assets/calclens-v34-analysis-ko.png
+assets/calclens-v34-activation-ko.png
