@@ -256,14 +256,12 @@
       if (heroFrame) {
         const progress = clamp(window.scrollY / 340, 0, 1);
         const eased = easeOutCubic(progress);
-        const scale = 0.95 + 0.05 * eased;
-        const rotateX = 4 * (1 - eased);
-        const translateY = 14 * (1 - eased);
-        const glow = 0.18 + 0.2 * eased;
+        const scale = 0.965 + 0.035 * eased;
+        const rotateX = 2.5 * (1 - eased);
+        const translateY = 12 * (1 - eased);
 
         heroFrame.classList.add("hero-frame-ready");
         heroFrame.style.transform = `perspective(1200px) rotateX(${rotateX.toFixed(3)}deg) translateY(${translateY.toFixed(2)}px) scale(${scale.toFixed(4)})`;
-        heroFrame.style.setProperty("--hero-glow", glow.toFixed(3));
       }
     }
 

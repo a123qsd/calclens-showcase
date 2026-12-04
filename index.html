@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#070b12">
+<meta name="theme-color" content="#09090b">
 <meta name="description" content="CalcLens v3.4.0 Closed Beta — Tauri v2, Three.js 3D 엔진, Materials Studio·분말 XRD, ORCA 6.1.1+ GOAT, 고급 전자구조 분석(ELF·NCI·QTAIM·EDA)을 하나의 네이티브 워크벤치에서.">
 <link rel="icon" href="data:,">
 <title>CalcLens v3.4 · 결정·분자 모델링과 HPC 계산을 하나의 네이티브 워크벤치에서</title>
-<link rel="stylesheet" href="site.css?v=3.4.1">
+<link rel="stylesheet" href="site.css?v=3.5.0">
 <link rel="alternate" hreflang="ko" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
-<script src="site.js?v=3.4.1" defer></script>
+<script src="site.js?v=3.5.0" defer></script>
 </head>
 <body class="landing">
 <div class="scroll-progress" aria-hidden="true"></div>
@@ -20,10 +20,9 @@
   <div class="shell mast-inner">
     <a href="index.html" class="brand" aria-label="CalcLens 홈">
       <svg class="brand-mark-svg" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect x="1" y="1" width="30" height="30" rx="8" fill="rgba(16,185,129,0.12)" stroke="rgba(52,211,153,0.45)" stroke-width="1.5"/>
-        <path d="M5 23 13.5 12c1.8-2.2 3.2-2.2 4.8 0.4l2.4 3.4c1.1 1.6 2.6 1.6 4.1 0.3L27 14" stroke="url(#cl-grad)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="15.8" cy="11.2" r="2" fill="#34d399"/>
-        <defs><linearGradient id="cl-grad" x1="5" y1="23" x2="27" y2="12" gradientUnits="userSpaceOnUse"><stop stop-color="#10b981"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+        <rect x="1" y="1" width="30" height="30" rx="8" fill="rgba(255,255,255,0.035)" stroke="rgba(255,255,255,0.18)" stroke-width="1.25"/>
+        <path d="M5.5 22.5 13.5 12c1.7-2.1 3.1-2.1 4.6 0.4l2.3 3.3c1.1 1.5 2.5 1.5 4 0.3L26.5 14" stroke="#f4f4f5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="15.8" cy="11.2" r="1.8" fill="#fafafa"/>
       </svg>
       <span>CalcLens</span>
     </a>
@@ -33,6 +32,7 @@
       <a href="guide.html">가이드</a>
       <a href="history.html">연혁</a>
       <a href="licenses.html">라이선스</a>
+      <a href="index.html#support">Support</a>
     </nav>
     <div class="mast-actions">
       <nav class="locale" aria-label="언어 전환">
@@ -47,7 +47,7 @@
 <main id="content">
   <section class="hero shell" id="product">
     <div class="hero-header">
-      <div class="hero-badge" data-reveal="fade" data-delay="0"><span class="status-dot" aria-hidden="true"></span>CalcLens v3.4.0 · Closed Beta</div>
+      <div class="hero-badge" data-reveal="fade" data-delay="0">CALCLENS 3.4 · CLOSED BETA</div>
       <h1 data-reveal="up" data-delay="80">결정·분자 모델링부터 HPC 계산·전자구조 분석까지, 하나의 네이티브 워크벤치.</h1>
       <p class="hero-sub" data-reveal="up" data-delay="160">Tauri v2 네이티브 데스크톱 셸, React 19 + Three.js 3D 가시화 엔진, 네이티브 Cython Python 3.12 과학 백엔드로 완전히 새롭게 구축했습니다. 6개 통합 워크스페이스, 원본 구조 불변성, 활성화 이후 100% 오프라인 실행을 원칙으로 설계했습니다.</p>
       <div class="buttonrow hero-actions" data-reveal="up" data-delay="240">
@@ -55,26 +55,26 @@
         <a class="button secondary" href="guide.html#workspace-3-4-0">v3.4 화면·가이드 보기 <span aria-hidden="true">↗</span></a>
       </div>
       <div class="metric-strip" aria-label="핵심 사양 요약" data-reveal="fade" data-delay="320">
-        <span class="metric-pill"><strong>6</strong> Public Workspaces</span>
+        <span class="metric-pill"><strong>06</strong> Public Workspaces</span>
         <span class="metric-pill"><strong>Three.js</strong> 3D Engine</span>
-        <span class="metric-pill"><strong>Ed25519</strong> 오프라인 라이선스</span>
-        <span class="metric-pill"><strong>macOS Apple Silicon</strong> (Tauri v2)</span>
+        <span class="metric-pill"><strong>Ed25519</strong> Offline License</span>
+        <span class="metric-pill"><strong>macOS Apple Silicon</strong> · Tauri v2</span>
       </div>
     </div>
 
     <figure class="hero-stage">
       <div class="window-frame" data-hero-frame>
-        <div class="window-chrome">
-          <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="window-title">CalcLens v3.4.0 — Tauri v2 · Three.js 3D 뷰어 · MoS₂ 3×3×1 결정 &amp; 셀 파라미터</span>
-        </div>
-        <a class="window-body" href="assets/calclens-v34-viewer-ko.png" aria-label="CalcLens v3.4.0 한국어 3D 뷰어 화면 원본 크기로 보기">
-          <img width="1024" height="637" src="assets/calclens-v34-viewer-ko.png" alt="CalcLens v3.4.0 Tauri v2 한국어 3D 뷰어 실제 화면. Three.js 다크 스튜디오에서 MoS2 3x3x1 결정(27원자)과 최소 주기 거리, 원자핵 두께, 진공 간격 및 오른쪽 셀 파라미터 인스펙터를 표시합니다." fetchpriority="high">
+        <a class="window-body" href="assets/calclens-v34-viewer-en.png" aria-label="CalcLens v3.4.0 3D 뷰어 화면 원본 크기로 보기">
+          <img width="1024" height="637" src="assets/calclens-v34-viewer-en.png" alt="CalcLens v3.4.0 Tauri v2 영문 다크 UI 3D 뷰어 실제 화면. Three.js 뷰포트에서 MoS2 3x3x1 결정과 최소 주기 거리, 원자핵 두께, 진공 간격 및 오른쪽 셀 파라미터 인스펙터를 표시합니다." fetchpriority="high">
         </a>
+        <div class="frame-meta-bar">
+          <span class="frame-title">CALCLENS 3.4.0 · 3D VIEWER · MoS₂ 3×3×1 CRYSTAL &amp; CELL PARAMETERS</span>
+          <a href="assets/calclens-v34-viewer-en.png">원본 크기로 보기 <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
       <figcaption class="shot-caption">
-        <span>실제 앱 캡처 · CalcLens v3.4.0 (Tauri v2 · Three.js 3D 뷰어 · MoS₂ 3×3×1 결정 · 셀 파라미터 인스펙터)</span>
-        <a href="assets/calclens-v34-viewer-ko.png">원본 크기로 보기 <span aria-hidden="true">↗</span></a>
+        <span>실제 앱 캡처 · CalcLens v3.4.0 (Tauri v2 · Three.js 3D 뷰어 · MoS₂ 3×3×1 결정 · 영문 다크 UI)</span>
+        <a href="guide.html#workspace-3-4-0">v3.4.0 캡처 6종 모두 보기 <span aria-hidden="true">↗</span></a>
       </figcaption>
     </figure>
   </section>
@@ -84,90 +84,90 @@
     <div class="shell">
       <div class="section-header split" data-reveal="up">
         <div>
-          <p class="eyebrow">Interactive Tour · CalcLens v3.4.0</p>
+          <p class="eyebrow">01 — Interactive Tour</p>
           <h2>스크롤하며 따라가는<br>v3.4.0 실제 워크스페이스.</h2>
         </div>
-        <p class="section-desc">아래 5개 챕터를 스크롤하거나 클릭하면 오른쪽 스테이지에서 CalcLens v3.4.0의 실제 캡처 화면이 실시간으로 전환됩니다. 가공 없는 실제 데스크톱 화면을 그대로 담았습니다.</p>
+        <p class="section-desc">아래 5개 챕터를 스크롤하거나 클릭하면 오른쪽 스테이지에서 CalcLens v3.4.0의 실제 데스크톱 캡처가 부드럽게 전환됩니다. 3D 결정 뷰어부터 분말 XRD, 주기 PBC Gaussian 입력, 전자장 단면·3D 오비탈, 오프라인 베타 활성화까지 한눈에 확인하세요.</p>
       </div>
 
       <div class="spotlight-grid">
         <div class="spotlight-steps" role="list" aria-label="CalcLens v3.4.0 주요 화면 챕터">
           <article class="spotlight-step is-active" role="listitem" tabindex="0" data-spotlight-step="0"
-            data-title="CalcLens v3.4.0 — 3D 뷰어 (Three.js · MoS₂ 3×3×1)"
-            data-caption="실제 캡처 · v3.4.0 3D 뷰어 — MoS₂ 3×3×1 결정, 최소 주기 거리·층 두께·진공 간격 및 셀 파라미터 인스펙터"
-            data-href="assets/calclens-v34-viewer-ko.png">
+            data-title="01 / 3D VIEWER — MoS₂ 3×3×1 CRYSTAL"
+            data-caption="실제 캡처 · Three.js 3D 뷰어 — MoS₂ 3×3×1 결정, 최소 주기 거리·원자핵 두께·진공 간격 및 셀 파라미터 인스펙터"
+            data-href="assets/calclens-v34-viewer-en.png">
             <span class="spotlight-step-num">01 / 3D VIEWER</span>
             <h3>인터랙티브 Three.js 3D 결정·분자 엔진</h3>
             <p>MoS₂ 3×3×1 초격자부터 유한 분자까지 다크 스튜디오 3D 뷰포트에서 매끄럽게 회전·측정·편집합니다. 최소 주기 거리(2.409 Å), 원자핵 두께(3.120 Å), 진공 간격(16.880 Å)과 셀 파라미터(a, b, c, α, β, γ, 부피)를 실시간으로 확인합니다.</p>
             <div class="spotlight-step-meta"><span>Three.js 3D</span><span>Cell Inspector</span><span>13+ Formats</span><span>Supercell</span></div>
             <figure class="spotlight-mobile-shot">
               <div class="window-frame compact">
-                <div class="window-chrome"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="window-title">01 / 3D Viewer · v3.4.0</span></div>
-                <a class="window-body" href="assets/calclens-v34-viewer-ko.png"><img src="assets/calclens-v34-viewer-ko.png" width="1024" height="637" alt="CalcLens v3.4.0 한국어 3D 뷰어 MoS2 3x3x1 결정 화면" loading="lazy"></a>
+                <a class="window-body" href="assets/calclens-v34-viewer-en.png"><img src="assets/calclens-v34-viewer-en.png" width="1024" height="637" alt="CalcLens v3.4.0 3D 뷰어 MoS2 3x3x1 결정 화면" loading="lazy"></a>
+                <div class="frame-meta-bar"><span class="frame-title">01 / 3D VIEWER · v3.4.0</span><a href="assets/calclens-v34-viewer-en.png">원본 ↗</a></div>
               </div>
             </figure>
           </article>
 
           <article class="spotlight-step" role="listitem" tabindex="0" data-spotlight-step="1"
-            data-title="CalcLens v3.4.0 — 재료·고체 스튜디오 (결정 설계 &amp; 분말 XRD)"
-            data-caption="실제 캡처 · v3.4.0 재료·고체 스튜디오 — 10종 결정 프로토타입 생성기 및 MoS₂ Bragg-Brentano 분말 XRD 시뮬레이션"
-            data-href="assets/calclens-v34-materials-ko.png">
-            <span class="spotlight-step-num">02 / MATERIALS STUDIO</span>
+            data-title="02 / MATERIALS STUDIO — MoS₂ POWDER XRD (40 PEAKS · 1.518 g/cm³)"
+            data-caption="실제 캡처 · Materials &amp; Solid-State Studio — 시뮬레이션 MoS₂ 분말 XRD (40개 Bragg 피크, 1.518 g/cm³) 및 10종 결정 프로토타입"
+            data-href="assets/calclens-v34-materials-en.png">
+            <span class="spotlight-step-num">02 / MATERIALS &amp; POWDER XRD</span>
             <h3>결정 프로토타입, Miller 슬랩 &amp; 실시간 분말 XRD</h3>
-            <p>FCC·BCC·HCP·페로브스카이트·그래핀·MoS₂·h-BN 등 10종 표준 결정 프로토타입과 사용자 정의 Sites를 즉시 생성합니다. Cu/Mo/Co Kα 파장별 Bragg-Brentano 분말 XRD 시뮬레이션, Niggli 환원셀, 표면 슬랩·흡착·결함·Band/DOS·Bader·포논까지 한 스튜디오에 모았습니다.</p>
-            <div class="spotlight-step-meta"><span>10 Prototypes</span><span>Powder XRD</span><span>Miller Slab</span><span>Band · Bader · Phonon</span></div>
+            <p>FCC·BCC·HCP·페로브스카이트·그래핀·MoS₂·h-BN 등 10종 표준 결정 프로토타입과 사용자 정의 Sites를 즉시 생성합니다. MoS₂ 시뮬레이션 분말 XRD(40개 Bragg 피크, 이론 밀도 1.518 g/cm³), Niggli 환원셀, Miller 슬랩·흡착·결함·Band/DOS·Bader·포논까지 한 스튜디오에 통합했습니다.</p>
+            <div class="spotlight-step-meta"><span>10 Prototypes</span><span>40 Bragg Peaks</span><span>1.518 g/cm³</span><span>Band · Bader · Phonon</span></div>
             <figure class="spotlight-mobile-shot">
               <div class="window-frame compact">
-                <div class="window-chrome"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="window-title">02 / Materials Studio · v3.4.0</span></div>
-                <a class="window-body" href="assets/calclens-v34-materials-ko.png"><img src="assets/calclens-v34-materials-ko.png" width="1024" height="637" alt="CalcLens v3.4.0 재료·고체 스튜디오 결정 프로토타입 빌더와 MoS2 분말 XRD 시뮬레이션 화면" loading="lazy"></a>
+                <a class="window-body" href="assets/calclens-v34-materials-en.png"><img src="assets/calclens-v34-materials-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Materials & Solid-State Studio 시뮬레이션 MoS2 분말 XRD 40개 Bragg 피크 화면" loading="lazy"></a>
+                <div class="frame-meta-bar"><span class="frame-title">02 / MATERIALS &amp; XRD · v3.4.0</span><a href="assets/calclens-v34-materials-en.png">원본 ↗</a></div>
               </div>
             </figure>
           </article>
 
           <article class="spotlight-step" role="listitem" tabindex="0" data-spotlight-step="2"
-            data-title="CalcLens v3.4.0 — 계산 작업 (무손실 Gaussian .gjf &amp; ORCA/xTB/RDKit)"
-            data-caption="실제 캡처 · v3.4.0 계산 작업 — ORCA·xTB·RDKit 상태 표시, 무손실 Gaussian .gjf 실시간 미리보기 및 오프라인 번들 내보내기"
-            data-href="assets/calclens-v34-compute-ko.png">
-            <span class="spotlight-step-num">03 / COMPUTE WORKBENCH</span>
-            <h3>무손실 Gaussian .gjf 미리보기 &amp; ORCA·xTB·GOAT</h3>
-            <p>ORCA 6.1.1+, GFN2-xTB, RDKit 엔진 상태를 즉시 감지하고 로컬 분자 계산과 GOAT 이형태체 탐색을 준비합니다. 방법론·기저함수·SMD 용매·GD3BJ 분산 보정을 설정하면 무손실 <code>.gjf</code> 입력을 실시간으로 확인하고, 원본 SHA-256을 보존한 채 오프라인 실행 번들로 내보냅니다.</p>
-            <div class="spotlight-step-meta"><span>Lossless .gjf</span><span>ORCA 6.1.1+ / GOAT</span><span>xTB · RDKit</span><span>SHA-256 Guard</span></div>
+            data-title="03 / COMPUTE — GAUSSIAN PBC INPUT &amp; ORCA/xTB/RDKIT"
+            data-caption="실제 캡처 · Compute Workspace — Gaussian 입력·작업, 주기 단일점(PBC) 백엔드 검증 .gjf 미리보기 및 ORCA·xTB·RDKit 상태"
+            data-href="assets/calclens-v34-compute-en.png">
+            <span class="spotlight-step-num">03 / COMPUTE &amp; GAUSSIAN / ORCA</span>
+            <h3>백엔드 검증 Gaussian .gjf (PBC) &amp; ORCA·xTB·GOAT</h3>
+            <p>ORCA 6.1.1+, GFN2-xTB, RDKit 엔진 상태를 즉시 감지하고 로컬 분자 계산과 GOAT 이형태체 탐색을 준비합니다. 주기 단일점(PBC)을 포함한 Gaussian 입력을 설정하면 백엔드 검증 <code>.gjf</code> 미리보기를 실시간으로 확인하고, 원본 SHA-256을 보존한 채 오프라인 번들로 내보냅니다.</p>
+            <div class="spotlight-step-meta"><span>Verified .gjf</span><span>Periodic PBC</span><span>ORCA 6.1.1+ / GOAT</span><span>SHA-256 Guard</span></div>
             <figure class="spotlight-mobile-shot">
               <div class="window-frame compact">
-                <div class="window-chrome"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="window-title">03 / Compute Workbench · v3.4.0</span></div>
-                <a class="window-body" href="assets/calclens-v34-compute-ko.png"><img src="assets/calclens-v34-compute-ko.png" width="1024" height="637" alt="CalcLens v3.4.0 계산 작업 화면의 무손실 Gaussian gjf 입력 미리보기와 ORCA xTB RDKit 상태 표시" loading="lazy"></a>
+                <a class="window-body" href="assets/calclens-v34-compute-en.png"><img src="assets/calclens-v34-compute-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace 주기 단일점 PBC 백엔드 검증 Gaussian gjf 미리보기 화면" loading="lazy"></a>
+                <div class="frame-meta-bar"><span class="frame-title">03 / COMPUTE WORKSPACE · v3.4.0</span><a href="assets/calclens-v34-compute-en.png">원본 ↗</a></div>
               </div>
             </figure>
           </article>
 
           <article class="spotlight-step" role="listitem" tabindex="0" data-spotlight-step="3"
-            data-title="CalcLens v3.4.0 — 고급 전자구조 분석 스튜디오 (Pillar 4)"
-            data-caption="실제 캡처 · v3.4.0 고급 전자구조 분석 — ELF, NCI/RDG, QTAIM, Mayer/Wiberg 결합차수, NTO, Politzer ESP 및 EDA"
-            data-href="assets/calclens-v34-analysis-ko.png">
-            <span class="spotlight-step-num">04 / ELECTRONIC ANALYSIS</span>
-            <h3>ELF·NCI/RDG·QTAIM·결합차수·NTO·ESP·EDA</h3>
-            <p>VASP ELFCAR·CHGCAR, Gaussian FCHK·Cube, Molden 파동함수에서 전자 국소화 함수(ELF), 비공유 상호작용(NCI/RDG), QTAIM, Mayer/Wiberg 결합차수, TD-DFT/NTO, Politzer ESP와 EDA를 정밀하게 분석하고 논문 도판(PNG/SVG/PDF)으로 출력합니다.</p>
-            <div class="spotlight-step-meta"><span>ELF · NCI/RDG</span><span>QTAIM · Bond Order</span><span>NTO · ESP · EDA</span><span>Kabsch Diff</span></div>
+            data-title="04 / ELECTRONIC FIELDS — H₂O HOMO 2D SLICE &amp; 3D ORBITALS"
+            data-caption="실제 캡처 · Electronic Fields — H₂O HOMO(homo.cube) 2D Volume Slice RdBu 히트맵 및 Planar Average 프로파일"
+            data-href="assets/calclens-v34-analysis-en.png">
+            <span class="spotlight-step-num">04 / ELECTRONIC FIELDS &amp; 2D/3D ORBITALS</span>
+            <h3>전자장 2D 단면 슬라이스, 3D 오비탈 등가면 &amp; 결합 분석</h3>
+            <p>Gaussian Cube(<code>homo.cube</code>), FCHK, VASP ELFCAR·CHGCAR, Molden 파동함수에서 2D Volume Slice(RdBu 히트맵)와 평면 평균 프로파일(Planar Average Profile), 그리고 3D 뷰어의 이중 로브 HOMO 등가면까지 유기적으로 탐색합니다. ELF, NCI/RDG, QTAIM, Mayer/Wiberg 결합차수, NTO, Politzer ESP와 EDA도 지원합니다.</p>
+            <div class="spotlight-step-meta"><span>2D RdBu Slice</span><span>Planar Profile</span><span>3D HOMO Isosurface</span><span>ELF · NCI · QTAIM</span></div>
             <figure class="spotlight-mobile-shot">
               <div class="window-frame compact">
-                <div class="window-chrome"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="window-title">04 / Electronic Analysis · v3.4.0</span></div>
-                <a class="window-body" href="assets/calclens-v34-analysis-ko.png"><img src="assets/calclens-v34-analysis-ko.png" width="1024" height="956" alt="CalcLens v3.4.0 고급 전자구조 분석 스튜디오 ELF NCI RDG QTAIM 결합차수 NTO ESP EDA 화면" loading="lazy"></a>
+                <a class="window-body" href="assets/calclens-v34-analysis-en.png"><img src="assets/calclens-v34-analysis-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields H2O HOMO homo.cube 2D Volume Slice RdBu 히트맵과 Planar Average Profile 화면" loading="lazy"></a>
+                <div class="frame-meta-bar"><span class="frame-title">04 / ELECTRONIC FIELDS · v3.4.0</span><a href="assets/calclens-v34-analysis-en.png">원본 ↗</a></div>
               </div>
             </figure>
           </article>
 
           <article class="spotlight-step" role="listitem" tabindex="0" data-spotlight-step="4"
-            data-title="CalcLens v3.4.0 — 클로즈드 베타 활성화 &amp; 오프라인 라이선스"
-            data-caption="실제 캡처 · v3.4.0 클로즈드 베타 활성화 — 초대 코드(CLB-...) 및 오프라인 Ed25519 서명 토큰 · macOS Keychain 저장"
-            data-href="assets/calclens-v34-activation-ko.png">
-            <span class="spotlight-step-num">05 / CLOSED BETA &amp; OFFLINE LICENSE</span>
+            data-title="05 / CLOSED BETA — INVITE CODE &amp; OFFLINE ED25519 TOKEN"
+            data-caption="실제 캡처 · Closed Beta 활성화 — 개인 초대 코드 및 오프라인 Ed25519 서명 토큰 · macOS Keychain 저장"
+            data-href="assets/calclens-v34-activation-en.png">
+            <span class="spotlight-step-num">05 / CLOSED BETA OFFLINE LICENSING</span>
             <h3>초대 전용 활성화 &amp; Ed25519 완전 오프라인 라이선스</h3>
             <p>개인 초대 코드(<code>CLB-XXXX-XXXX-XXXX</code>) 또는 오프라인 서명 토큰으로 1회 활성화하면 Ed25519 서명 라이선스가 macOS Keychain에 저장됩니다. 이후 인터넷 없이도 100% 로컬 실행되며, 분자 구조·계산 출력·SSH 자격 증명은 외부로 일절 전송되지 않습니다.</p>
             <div class="spotlight-step-meta"><span>Invite Code</span><span>Ed25519 Token</span><span>macOS Keychain</span><span>Zero-Upload</span></div>
             <figure class="spotlight-mobile-shot">
               <div class="window-frame compact">
-                <div class="window-chrome"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="window-title">05 / Closed Beta Activation · v3.4.0</span></div>
-                <a class="window-body" href="assets/calclens-v34-activation-ko.png"><img src="assets/calclens-v34-activation-ko.png" width="1024" height="637" alt="CalcLens v3.4.0 클로즈드 베타 초대 코드 및 오프라인 Ed25519 토큰 활성화 화면" loading="lazy"></a>
+                <a class="window-body" href="assets/calclens-v34-activation-en.png"><img src="assets/calclens-v34-activation-en.png" width="1024" height="637" alt="CalcLens v3.4.0 클로즈드 베타 초대 코드 및 오프라인 Ed25519 토큰 활성화 화면" loading="lazy"></a>
+                <div class="frame-meta-bar"><span class="frame-title">05 / BETA ACTIVATION · v3.4.0</span><a href="assets/calclens-v34-activation-en.png">원본 ↗</a></div>
               </div>
             </figure>
           </article>
@@ -175,21 +175,20 @@
 
         <div class="spotlight-stage-col">
           <div class="window-frame spotlight-stage">
-            <div class="window-chrome">
-              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="window-title" data-spotlight-title>CalcLens v3.4.0 — 3D 뷰어 (Three.js · MoS₂ 3×3×1)</span>
-            </div>
-            <a class="window-body spotlight-stage-body" href="assets/calclens-v34-viewer-ko.png" data-spotlight-stage-link aria-label="CalcLens v3.4.0 3D 뷰어 원본 크기로 보기">
-              <img class="spotlight-layer is-active" data-spotlight-layer="0" src="assets/calclens-v34-viewer-ko.png" width="1024" height="637" alt="CalcLens v3.4.0 한국어 3D 뷰어 — MoS2 3x3x1 결정 및 셀 파라미터">
-              <img class="spotlight-layer" data-spotlight-layer="1" src="assets/calclens-v34-materials-ko.png" width="1024" height="637" alt="CalcLens v3.4.0 재료·고체 스튜디오 — 결정 프로토타입 빌더와 MoS2 분말 XRD 시뮬레이션" loading="lazy">
-              <img class="spotlight-layer" data-spotlight-layer="2" src="assets/calclens-v34-compute-ko.png" width="1024" height="637" alt="CalcLens v3.4.0 계산 작업 — 무손실 Gaussian gjf 입력 미리보기와 ORCA xTB RDKit 엔진 표시" loading="lazy">
-              <img class="spotlight-layer" data-spotlight-layer="3" src="assets/calclens-v34-analysis-ko.png" width="1024" height="956" alt="CalcLens v3.4.0 고급 전자구조 분석 스튜디오 — ELF, NCI/RDG, QTAIM, 결합차수, NTO, ESP, EDA" loading="lazy">
-              <img class="spotlight-layer" data-spotlight-layer="4" src="assets/calclens-v34-activation-ko.png" width="1024" height="637" alt="CalcLens v3.4.0 클로즈드 베타 활성화 화면 — 초대 코드 및 오프라인 Ed25519 토큰" loading="lazy">
+            <a class="window-body spotlight-stage-body" href="assets/calclens-v34-viewer-en.png" data-spotlight-stage-link aria-label="CalcLens v3.4.0 3D 뷰어 원본 크기로 보기">
+              <img class="spotlight-layer is-active" data-spotlight-layer="0" src="assets/calclens-v34-viewer-en.png" width="1024" height="637" alt="CalcLens v3.4.0 3D 뷰어 — MoS2 3x3x1 결정 및 셀 파라미터">
+              <img class="spotlight-layer" data-spotlight-layer="1" src="assets/calclens-v34-materials-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Materials Studio — MoS2 분말 XRD 40개 Bragg 피크 및 1.518 g/cm3 이론 밀도" loading="lazy">
+              <img class="spotlight-layer" data-spotlight-layer="2" src="assets/calclens-v34-compute-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Compute Workspace — Gaussian PBC 백엔드 검증 gjf 미리보기" loading="lazy">
+              <img class="spotlight-layer" data-spotlight-layer="3" src="assets/calclens-v34-analysis-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Electronic Fields — H2O HOMO 2D Volume Slice RdBu 히트맵 및 Planar Average Profile" loading="lazy">
+              <img class="spotlight-layer" data-spotlight-layer="4" src="assets/calclens-v34-activation-en.png" width="1024" height="637" alt="CalcLens v3.4.0 Closed Beta 활성화 — 초대 코드 및 오프라인 Ed25519 토큰" loading="lazy">
             </a>
             <div class="spotlight-stage-footer">
               <div class="spotlight-caption-row">
-                <span data-spotlight-caption>실제 캡처 · v3.4.0 3D 뷰어 — MoS₂ 3×3×1 결정, 최소 주기 거리·층 두께·진공 간격 및 셀 파라미터 인스펙터</span>
-                <a href="assets/calclens-v34-viewer-ko.png" data-spotlight-link>원본 보기 <span aria-hidden="true">↗</span></a>
+                <div>
+                  <span class="spotlight-stage-title" data-spotlight-title>01 / 3D VIEWER — MoS₂ 3×3×1 CRYSTAL</span>
+                  <span class="spotlight-caption-text" data-spotlight-caption>실제 캡처 · Three.js 3D 뷰어 — MoS₂ 3×3×1 결정, 최소 주기 거리·원자핵 두께·진공 간격 및 셀 파라미터 인스펙터</span>
+                </div>
+                <a href="assets/calclens-v34-viewer-en.png" data-spotlight-link>원본 보기 <span aria-hidden="true">↗</span></a>
               </div>
               <div class="spotlight-pills" role="group" aria-label="v3.4.0 화면 빠른 전환">
                 <button type="button" class="spotlight-pill is-active" data-spotlight-pill="0" aria-pressed="true">01 3D 뷰어</button>
@@ -209,7 +208,7 @@
     <div class="shell">
       <div class="section-header split" data-reveal="up">
         <div>
-          <p class="eyebrow">CalcLens v3.4 Capabilities</p>
+          <p class="eyebrow">02 — Capabilities</p>
           <h2>하나의 창에서 이어지는<br>6가지 핵심 과학 워크플로우.</h2>
         </div>
         <p class="section-desc">구조 편집기, 결정·표면 빌더, 로컬 양자화학 엔진, 원격 HPC SSH 터미널, 고급 전자구조 파서를 흩어진 스크립트 없이 한곳에 통합했습니다.</p>
@@ -218,17 +217,17 @@
       <div class="bento-grid">
         <article class="bento-card" data-reveal="up" data-delay="0">
           <div class="bento-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="M3 7l9 5 9-5"/><path d="M12 22V12"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="M3 7l9 5 9-5"/><path d="M12 22V12"/></svg>
           </div>
           <span class="bento-tag">01 · 3D Engine</span>
           <h3>3D 구조 뷰어 &amp; Volumetric 가시화</h3>
-          <p>Three.js 기반 인터랙티브 3D 렌더링으로 결정과 분자를 탐색하고 편집합니다. FCHK·Cube 등가면, 분자 오비탈, 2D 단면 슬라이스부터 Publication Studio와 Path Tracer 고품질 출력까지 지원합니다.</p>
+          <p>Three.js 기반 인터랙티브 3D 렌더링으로 결정과 분자를 탐색하고 편집합니다. FCHK·Cube 이중 로브 오비탈 등가면, 2D 단면 슬라이스부터 Publication Studio와 Path Tracer 고품질 출력까지 지원합니다.</p>
           <div class="bento-chips"><span>Three.js 3D</span><span>FCHK / Cube</span><span>2D Slice</span><span>Path Tracer</span></div>
         </article>
 
         <article class="bento-card" data-reveal="up" data-delay="80">
           <div class="bento-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
           </div>
           <span class="bento-tag">02 · Solid-State</span>
           <h3>Materials &amp; Solid-State Studio</h3>
@@ -238,17 +237,17 @@
 
         <article class="bento-card" data-reveal="up" data-delay="160">
           <div class="bento-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
           </div>
           <span class="bento-tag">03 · Compute</span>
           <h3>로컬 계산 &amp; ORCA GOAT</h3>
-          <p>RDKit UFF/MMFF94s 역장과 GFN2-xTB 로컬 계산으로 구조를 빠르게 검토합니다. ORCA 6.1.1+ 및 GOAT 이형태체 탐색과 무손실 Gaussian 16 <code>.gjf</code> 입력·체크포인트 후처리 워크플로우를 체계적으로 준비합니다.</p>
+          <p>RDKit UFF/MMFF94s 역장과 GFN2-xTB 로컬 계산으로 구조를 빠르게 검토합니다. ORCA 6.1.1+ 및 GOAT 이형태체 탐색과 백엔드 검증 Gaussian 16 <code>.gjf</code> 입력·체크포인트 후처리 워크플로우를 체계적으로 준비합니다.</p>
           <div class="bento-chips"><span>RDKit / GFN2-xTB</span><span>ORCA 6.1.1+</span><span>GOAT</span><span>Gaussian 16</span></div>
         </article>
 
         <article class="bento-card" data-reveal="up" data-delay="240">
           <div class="bento-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
           </div>
           <span class="bento-tag">04 · Remote HPC</span>
           <h3>통합 HPC SSH 터미널 &amp; SFTP</h3>
@@ -258,17 +257,17 @@
 
         <article class="bento-card" data-reveal="up" data-delay="320">
           <div class="bento-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
           </div>
-          <span class="bento-tag">05 · Pillar 4 Analysis</span>
+          <span class="bento-tag">05 · Electronic Structure</span>
           <h3>고급 전자구조 분석</h3>
-          <p>ELF, NCI/RDG, QTAIM, Mayer/Wiberg 결합차수, NTO, Politzer ESP, EDA와 Kabsch 구조 Diff를 직관적으로 해석합니다. Gaussian·ORCA·VASP 결과 파서는 모든 수치를 원본 로그의 정확한 행 번호에 연결해 근거를 보존합니다.</p>
+          <p>2D Volume Slice, 3D 오비탈 등가면, ELF, NCI/RDG, QTAIM, Mayer/Wiberg 결합차수, NTO, Politzer ESP, EDA와 Kabsch 구조 Diff를 직관적으로 해석합니다. Gaussian·ORCA·VASP 결과 파서는 모든 수치를 원본 로그의 정확한 행 번호에 연결해 근거를 보존합니다.</p>
           <div class="bento-chips"><span>ELF · NCI · QTAIM</span><span>Bond Order · NTO</span><span>ESP · EDA</span><span>Source-Line Links</span></div>
         </article>
 
         <article class="bento-card" data-reveal="up" data-delay="400">
           <div class="bento-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
           </div>
           <span class="bento-tag">06 · Scientific Rigor</span>
           <h3>과학적 무결성 &amp; 오프라인 우선 설계</h3>
@@ -283,7 +282,7 @@
     <div class="shell">
       <div class="section-header split" data-reveal="up">
         <div>
-          <p class="eyebrow">Latest Milestone · v3.4.0</p>
+          <p class="eyebrow">03 — Architecture Milestone</p>
           <h2>CalcLens v3.4.0 · Closed Beta<br>v1.3 Qt/Cocoa에서 Tauri v2로의 도약.</h2>
         </div>
         <p class="section-desc">v1.3.0 Qt/Cocoa 데스크톱 기준선에서 검증한 과학적 무결성 원칙을 그대로 계승하면서, 차세대 네이티브 셸·3D 엔진·고체/전자구조 스튜디오로 전면 확장했습니다.</p>
@@ -291,7 +290,7 @@
 
       <div class="release-leap-grid">
         <article class="release-leap-card accent-card" data-reveal="up" data-delay="0">
-          <span class="version-pill">Architecture</span>
+          <span class="version-pill">01 · Architecture</span>
           <h3>Tauri v2 + React 19 + Three.js + Native Python 3.12</h3>
           <p>기존 Qt/Cocoa 단일 셸에서 경량 Tauri v2 네이티브 셸, React 19 UI, Three.js 3D 엔진, 그리고 Cython으로 컴파일된 네이티브 Python 3.12 과학 사이드카로 아키텍처를 전환했습니다.</p>
           <ul>
@@ -301,18 +300,18 @@
         </article>
 
         <article class="release-leap-card" data-reveal="up" data-delay="160">
-          <span class="version-pill">Scientific Expansion</span>
-          <h3>Materials Studio, ORCA GOAT &amp; Pillar 4 전자구조</h3>
+          <span class="version-pill">02 · Scientific Scope</span>
+          <h3>Materials Studio, ORCA GOAT &amp; 전자구조 분석</h3>
           <p>분자·결정 편집을 넘어 고체물리·촉매 표면·고급 결합 해석까지 하나의 오프라인 워크벤치에서 이어갑니다.</p>
           <ul>
             <li>결정 프로토타입 10종, Miller 슬랩, 분말 XRD, Band/DOS, Bader·일함수, 포논·상평형도</li>
-            <li>ORCA 6.1.1+ &amp; GOAT 이형태체, 무손실 Gaussian <code>.gjf</code> 미리보기 및 오프라인 번들</li>
-            <li>Pillar 4: ELF, NCI/RDG, QTAIM, Mayer/Wiberg 결합차수, NTO, ESP, EDA</li>
+            <li>ORCA 6.1.1+ &amp; GOAT 이형태체, 백엔드 검증 Gaussian <code>.gjf</code> 미리보기 및 오프라인 번들</li>
+            <li>전자장 2D 단면·3D 오비탈 등가면, ELF, NCI/RDG, QTAIM, Mayer/Wiberg 결합차수, NTO, ESP, EDA</li>
           </ul>
         </article>
 
         <article class="release-leap-card" data-reveal="up" data-delay="320">
-          <span class="version-pill">Offline Licensing</span>
+          <span class="version-pill">03 · Offline Licensing</span>
           <h3>Ed25519 오프라인 라이선스 &amp; 이전 기준선 보존</h3>
           <p>초대 코드 또는 오프라인 서명 토큰 1회 활성화 후 macOS Keychain에 저장되어 네트워크 없이 계속 실행됩니다.</p>
           <ul>
@@ -332,7 +331,7 @@
     <div class="shell">
       <div class="section-header split" data-reveal="up">
         <div>
-          <p class="eyebrow">Verification &amp; Scientific Honesty</p>
+          <p class="eyebrow">04 — Verification &amp; Scope</p>
           <h2>검증된 테스트와 투명한 범위로<br>신뢰할 수 있는 계산 환경을 만듭니다.</h2>
         </div>
         <p class="section-desc">과장된 마케팅 수치 대신 실제 자동화 테스트 스위트, 오프라인 라이선스 장애 복원 시험, 그리고 과거 공개 릴리스의 검증 기록을 투명하게 공개합니다.</p>
@@ -355,7 +354,7 @@
           <div class="trust-sub">워크벤치 인터랙션, 파일 선택기, 분석 뷰 및 편집 흐름 검증</div>
         </div>
         <div class="trust-stat" data-reveal="up" data-delay="240">
-          <div class="trust-value">9</div>
+          <div class="trust-value">09</div>
           <div class="trust-label">Tauri Rust 런타임 테스트</div>
           <div class="trust-sub">네이티브 셸 브리지, Keychain 저장소 및 프로세스 경계 검증</div>
         </div>
@@ -376,7 +375,7 @@
     <div class="shell">
       <div class="section-header split" data-reveal="up">
         <div>
-          <p class="eyebrow">Invite-Only Closed Beta</p>
+          <p class="eyebrow">05 — Invite-Only Closed Beta</p>
           <h2>CalcLens v3.4.0 Closed Beta에<br>지금 참여 신청하세요.</h2>
         </div>
         <p class="section-desc">공개 바이너리 배포를 종료하고 초대 기반 Closed Beta로 전환했습니다. 신청이 승인되면 개인 활성화 코드와 유효기간이 제한된 비공개 다운로드 링크(SHA-256 검증 포함)를 이메일로 전달합니다.</p>
@@ -397,7 +396,7 @@
                 <li>Three.js 3D 구조 편집·Volumetric 가시화</li>
                 <li>Materials &amp; Solid-State Studio · 분말 XRD</li>
                 <li>로컬 계산(RDKit·GFN2-xTB) 및 ORCA 6.1.1+ / Gaussian 준비</li>
-                <li>통합 SSH 터미널·SFTP 및 Pillar 4 전자구조 분석</li>
+                <li>통합 SSH 터미널·SFTP 및 고급 전자구조 분석</li>
               </ul>
             </div>
 
@@ -417,7 +416,7 @@
 
           <div class="privacy-box">
             <div class="privacy-head">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
               <span>엄격한 무전송(Zero-Upload) &amp; 오프라인 서명 라이선스</span>
             </div>
             <p>분자·결정 구조 파일, 계산 입력 및 출력, 프로젝트 데이터, SSH 자격 증명, AI API 키는 <strong>인증 서버로 절대 전송되지 않습니다.</strong></p>
@@ -491,16 +490,42 @@
     </div>
   </section>
 
+  <section class="section support-section" id="support">
+    <div class="shell">
+      <div class="support-panel" data-reveal="up">
+        <div class="support-top">
+          <div>
+            <p class="eyebrow">06 — Support CalcLens</p>
+            <h2>CalcLens의 독립적인 개발을 후원할 수 있습니다.</h2>
+            <p class="support-lead">CalcLens의 독립적인 개발을 후원할 수 있습니다. 자발적인 후원은 학생과 연구자를 위한 과학 가시화, 소프트웨어 안정성, 문서화 및 접근성 개선에 사용됩니다.</p>
+          </div>
+          <div class="support-cta-col">
+            <a class="bmc-button" href="https://buymeacoffee.com/calclens" target="_blank" rel="noopener noreferrer">
+              <svg class="bmc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+              <span>Buy Me a Coffee</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <span class="support-cta-note">buymeacoffee.com/calclens</span>
+          </div>
+        </div>
+        <div class="support-notes">
+          <p>후원은 전적으로 자발적이며 유료 계산 서비스나 제3자 소프트웨어 라이선스를 제공하지 않습니다. 모든 외부 소프트웨어는 각 원저작자의 라이선스 조건을 따릅니다.</p>
+          <p>후원 여부에 따른 기능 차이, 우선 승인 또는 접근 권한 차등은 일절 적용되지 않습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="docs">
     <div class="shell">
       <div class="section-header" data-reveal="up">
-        <p class="eyebrow">Documentation &amp; Compliance</p>
+        <p class="eyebrow">07 — Documentation &amp; Compliance</p>
         <h2>더 자세히 살펴보기</h2>
       </div>
       <div class="resource-grid">
         <a class="resource" href="guide.html" data-reveal="up" data-delay="0">
           <h3>기능과 사용 안내 <span aria-hidden="true">↗</span></h3>
-          <p>CalcLens v3.4.0 실제 화면 5종과 13가지 구조 형식, Gaussian·ORCA 입력 준비, 과거 기준선 참고 가이드.</p>
+          <p>CalcLens v3.4.0 실제 화면 6종(3D HOMO 오비탈 등가면 포함)과 13가지 구조 형식, Gaussian·ORCA 입력 준비, 과거 기준선 참고 가이드.</p>
         </a>
         <a class="resource" href="history.html" data-reveal="up" data-delay="80">
           <h3>운영체제별 연혁 <span aria-hidden="true">↗</span></h3>
@@ -518,13 +543,17 @@
 <footer class="footer">
   <div class="shell footer-inner">
     <a class="brand" href="index.html">CalcLens</a>
-    <div class="footer-links">
-      <a href="https://github.com/a123qsd">a123qsd</a>
-      <a href="https://github.com/a123qsd/calclens-showcase">공개 저장소</a>
-      <a href="https://github.com/a123qsd/calclens-showcase/issues">문제 제보</a>
-      <a href="guide.html">가이드</a>
-      <a href="history.html">연혁</a>
-      <a href="licenses.html">라이선스</a>
+    <div class="footer-right">
+      <div class="footer-links">
+        <a href="https://github.com/a123qsd">a123qsd</a>
+        <a href="https://github.com/a123qsd/calclens-showcase">공개 저장소</a>
+        <a href="https://github.com/a123qsd/calclens-showcase/issues">문제 제보</a>
+        <a href="guide.html">가이드</a>
+        <a href="history.html">연혁</a>
+        <a href="licenses.html">라이선스</a>
+        <a href="index.html#support">Support</a>
+      </div>
+      <a class="bmc-button compact" href="https://buymeacoffee.com/calclens" target="_blank" rel="noopener noreferrer"><svg class="bmc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg><span>Buy Me a Coffee</span></a>
     </div>
   </div>
 </footer>
