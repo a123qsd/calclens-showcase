@@ -289,8 +289,8 @@
         </div>
         <div class="trust-stat" data-reveal="up" data-delay="240">
           <div class="trust-value">721 / 721</div>
-          <div class="trust-label">6h Stability &amp; Offline E2E</div>
-          <div class="trust-sub">6-hour continuous health checks (721/721), frozen-build 1h live checks (121/121) &amp; Ed25519 offline resilience</div>
+          <div class="trust-label">6h Stability &amp; Session Auth E2E</div>
+          <div class="trust-sub">6-hour continuous health checks (721/721), frozen-build 1h live checks (121/121) &amp; quantum-safe 256-bit server session auth</div>
         </div>
       </div>
 
@@ -335,9 +335,9 @@
               <td>Out-of-distribution compression errors are explicitly recorded to prevent overconfidence outside trained domains.</td>
             </tr>
             <tr>
-              <td>v3.4 Compatibility &amp; Offline Auth</td>
-              <td>Projects <strong>192 / 192</strong> · UI <strong>136 / 136</strong> · Rust <strong>9 / 9</strong><br>Ed25519 auth, race &amp; outage E2E: <strong>100% pass</strong></td>
-              <td>Verified offline continuity during server outage, 16-thread concurrent invite-code race lock, and 0 private-module leaks in Public builds.</td>
+              <td>v3.4 Compatibility &amp; Quantum-Safe Auth</td>
+              <td>Projects <strong>192 / 192</strong> · UI <strong>142 / 142</strong> · Rust <strong>10 / 10</strong><br>ID/PW 256-bit session &amp; dynamic edition E2E: <strong>52 / 52 pass</strong></td>
+              <td>Verified dynamic Standard/Research switching in one unified app, instant revocation, and scrypt + 256-bit SHA-256 session verification.</td>
             </tr>
           </tbody>
         </table>
@@ -546,9 +546,9 @@
         </article>
 
         <article class="release-leap-card" data-reveal="up" data-delay="320">
-          <span class="version-pill">03 · Offline Licensing</span>
-          <h3>Ed25519 Offline Licensing &amp; Preserved Baselines</h3>
-          <p>One-time activation with an invite code or offline signed token seals the Ed25519 license in macOS Keychain for offline-first daily use.</p>
+          <span class="version-pill">03 · Quantum-Safe Account Auth</span>
+          <h3>Unified ID/PW Licensing &amp; Preserved Baselines</h3>
+          <p>Sign in to a single unified app with your approved account using quantum-safe scrypt + 256-bit SHA-256 server sessions and optional macOS Keychain auto-login.</p>
           <ul>
             <li>Historical macOS 1.3.0 (Qt/Cocoa) and Windows 0.17.1 captures and validation records remain fully documented</li>
             <li>All historical LGPL/Qt corresponding source archives and license texts remain preserved</li>
@@ -592,8 +592,8 @@
 
         <div class="faq-list" data-reveal="up" data-delay="120">
           <details class="faq-item" open>
-            <summary>Is CalcLens really 100% free? Why is there an invite code?</summary>
-            <p>Yes — <strong>CalcLens is completely free with no paid tiers, subscriptions, or paywalls.</strong> The v3.4.0 Closed Beta uses invite codes solely to manage early testing feedback and platform compatibility after our Tauri v2 + Three.js + Native Python 3.12 rebuild.</p>
+            <summary>Is CalcLens really 100% free? Why is account approval required?</summary>
+            <p>Yes — <strong>CalcLens is completely free with no paid tiers, subscriptions, or paywalls.</strong> The v3.4.0 Closed Beta uses account-based approval solely to manage early testing feedback and platform compatibility after our Tauri v2 + Three.js + Native Python 3.12 rebuild. Once approved, sign in directly inside the unified CalcLens app with your ID and password.</p>
           </details>
           <details class="faq-item">
             <summary>Do I need separate licenses for Gaussian, ORCA, or VASP?</summary>
@@ -601,7 +601,7 @@
           </details>
           <details class="faq-item">
             <summary>Are my structures, outputs, or SSH credentials ever uploaded?</summary>
-            <p><strong>Never.</strong> After one-time beta activation, your Ed25519 license is stored in macOS Keychain for 100% offline execution. Atomic structures, job files, logs, SSH credentials, and API keys never leave your machine.</p>
+            <p><strong>Never.</strong> The authentication server handles only account login and 256-bit SHA-256 session verification. Atomic structures, job files, logs, SSH credentials, and API keys never leave your machine.</p>
           </details>
           <details class="faq-item">
             <summary>Is CalcLens open source? What license does it use?</summary>
@@ -621,10 +621,10 @@
     <div class="shell">
       <div class="section-header split" data-reveal="up">
         <div>
-          <p class="eyebrow">06 — Free Invite-Only Closed Beta</p>
-          <h2>Apply for Free CalcLens v3.4.0<br>Closed Beta Access.</h2>
+          <p class="eyebrow">06 — Free Account-Based Closed Beta</p>
+          <h2>Create Your Free CalcLens v3.4.0<br>Closed Beta Account.</h2>
         </div>
-        <p class="section-desc"><strong>CalcLens is completely free to use</strong> — there are no paid tiers, subscriptions, or paywalls. Access is invite-only solely to manage orderly v3.4 beta testing and feedback. Approved participants receive a personal activation code and a SHA-256 verified private download link by email.</p>
+        <p class="section-desc"><strong>CalcLens is completely free to use</strong> — there are no paid tiers, subscriptions, or paywalls. Create your account below; once an administrator assigns your Standard or Research license, sign in directly inside the <strong>single unified CalcLens app</strong> with your ID and password.</p>
       </div>
 
       <div class="beta-grid">
@@ -663,10 +663,10 @@
           <div class="privacy-box">
             <div class="privacy-head">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-              <span>Strict Zero-Upload Guarantee &amp; Offline Ed25519 License</span>
+              <span>Strict Zero-Upload Guarantee &amp; Quantum-Safe Server Session</span>
             </div>
             <p>Your atomic structures, calculation inputs/outputs, projects, SSH credentials, and AI API keys are <strong>NEVER sent to the authentication server.</strong></p>
-            <p>After one-time activation, your personal Ed25519 signed offline license is stored securely in macOS Keychain — enabling 100% offline operation with zero telemetry.</p>
+            <p>Passwords are stored exclusively as <code>scrypt</code> hashes. Instead of elliptic-curve signatures, login issues a quantum-safe <strong>256-bit opaque session token (SHA-256 verified on the server)</strong> with optional macOS Keychain auto-login and instant license sync.</p>
           </div>
 
           <p class="platform-footnote">
@@ -675,24 +675,41 @@
         </div>
 
         <div class="beta-card form-card" data-reveal="up" data-delay="160">
-          <h3>Free Closed Beta Application</h3>
-          <p>No payment or credit card required. Submit this form directly to the official CalcLens Closed Beta endpoint.</p>
+          <h3>Create Free Closed Beta Account</h3>
+          <p>No payment or credit card required. Choose your ID and password to register directly on the official CalcLens authentication server.</p>
 
           <form class="beta-form" id="beta-apply-form" novalidate>
             <div class="form-row-2">
               <div class="field">
-                <label for="beta-name">Full Name <span class="req" aria-hidden="true">*</span></label>
-                <input id="beta-name" name="name" type="text" required maxlength="120" autocomplete="name" placeholder="Jane Doe">
+                <label for="beta-username">Account ID (Username) <span class="req" aria-hidden="true">*</span></label>
+                <input id="beta-username" name="username" type="text" required minlength="2" maxlength="64" autocomplete="username" placeholder="e.g. researcher_jane">
               </div>
+              <div class="field">
+                <label for="beta-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="beta-name" name="display_name" type="text" required maxlength="120" autocomplete="name" placeholder="Jane Doe">
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="beta-password">Password (8+ chars) <span class="req" aria-hidden="true">*</span></label>
+                <input id="beta-password" name="password" type="password" required minlength="8" maxlength="256" autocomplete="new-password" placeholder="At least 8 characters">
+              </div>
+              <div class="field">
+                <label for="beta-password-confirm">Confirm Password <span class="req" aria-hidden="true">*</span></label>
+                <input id="beta-password-confirm" name="password_confirm" type="password" required minlength="8" maxlength="256" autocomplete="new-password" placeholder="Re-enter password">
+              </div>
+            </div>
+
+            <div class="form-row-2">
               <div class="field">
                 <label for="beta-email">Email <span class="req" aria-hidden="true">*</span></label>
                 <input id="beta-email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="researcher@university.edu">
               </div>
-            </div>
-
-            <div class="field">
-              <label for="beta-affiliation">Affiliation / Research Group <span class="req" aria-hidden="true">*</span></label>
-              <input id="beta-affiliation" name="affiliation" type="text" required maxlength="200" autocomplete="organization" placeholder="e.g. Department of Chemistry, Computational Materials Lab">
+              <div class="field">
+                <label for="beta-affiliation">Affiliation / Research Group <span class="req" aria-hidden="true">*</span></label>
+                <input id="beta-affiliation" name="affiliation" type="text" required maxlength="200" autocomplete="organization" placeholder="e.g. Department of Chemistry / Independent">
+              </div>
             </div>
 
             <div class="field">
@@ -720,18 +737,18 @@
               <textarea id="beta-purpose" name="purpose" required maxlength="1000" placeholder="Share your platform (e.g. macOS Apple Silicon), primary quantum/materials codes (ORCA, Gaussian, VASP, etc.), and intended workflows."></textarea>
             </div>
 
-            <p class="privacy-form-note"><strong>Application Privacy Notice:</strong> Your name, email, affiliation, and intended purpose are used strictly to review your beta request and send your invite code / private download link. We never sell, share, or use your data for marketing. Request deletion anytime via <a href="https://github.com/a123qsd/calclens-showcase/issues">GitHub Issues</a>.</p>
+            <p class="privacy-form-note"><strong>Account Privacy Notice:</strong> Your password is stored exclusively as a one-way <code>scrypt</code> hash and never kept in plaintext. Account details are used strictly to approve your beta access and assign a license. Request deletion anytime via <a href="https://github.com/a123qsd/calclens-showcase/issues">GitHub Issues</a>.</p>
 
             <div class="form-submit-row">
-              <button type="submit" class="button">Submit Beta Application <span aria-hidden="true">→</span></button>
+              <button type="submit" class="button">Create Closed Beta Account <span aria-hidden="true">→</span></button>
             </div>
 
             <div id="beta-form-status" class="form-status" role="status" aria-live="polite"></div>
           </form>
 
           <div class="form-fallback">
-            <span>Submitted details are used solely to review and issue Closed Beta access.</span>
-            <a href="https://github.com/a123qsd/calclens-showcase/issues/new?title=%5BClosed+Beta%5D+Access+Request&amp;body=Name%3A+%0AEmail%3A+%0AAffiliation%3A+%0ARequested+Edition+%28Standard+%2F+Research%29%3A+%0APurpose%3A+" target="_blank" rel="noopener noreferrer">GitHub Issue fallback ↗</a>
+            <span>Once approved by an administrator, sign in directly inside CalcLens with your ID and password.</span>
+            <a href="https://github.com/a123qsd/calclens-showcase/issues/new?title=%5BClosed+Beta%5D+Account+Access+Request&amp;body=Preferred+ID%3A+%0AName%3A+%0AEmail%3A+%0AAffiliation%3A+%0ARequested+Edition+%28Standard+%2F+Research%29%3A+%0APurpose%3A+" target="_blank" rel="noopener noreferrer">GitHub Issue fallback ↗</a>
           </div>
         </div>
       </div>
